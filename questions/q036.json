@@ -1,0 +1,104 @@
+{
+ "no": 36,
+ "type": "order",
+ "src": "2021 고1 6월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "People spend much of their time interacting with media, but that does not mean that people <b class=\"s k\">have the critical skills</b> to analyze and understand it.",
+ "A": "Research from New York University found that <b class=\"s k\">people over 65</b> shared seven times as much misinformation as their younger counterparts. All of this raises a question: <b class=\"s k\">What's the solution to the misinformation problem?</b>",
+ "B": "One well-known study from Stanford University in 2016 demonstrated that <b class=\"s k\">youth are easily fooled</b> by misinformation, especially when it comes through social media channels. <b class=\"s k\">This weakness is not found only in youth</b>, <b class=\"s c\">however</b>.",
+ "C": "Governments and tech platforms certainly have a role to play in blocking misinformation. <b class=\"s c\">However</b>, <b class=\"s k\">every individual needs to take responsibility</b> for combating this threat by becoming more information literate.",
+ "note": "* counterpart: 상대방",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 주장을 <span class=\"nb\">(B)가</span> 스탠퍼드 연구(청년들이 쉽게 속는다)로 뒷받침한다"
+  ],
+  [
+   "A",
+   "<span class=\"nb\">(B)의</span> <em>not found only in youth</em>를 (A) <em>people over 65</em>가 이어받고, 끝에서 해결책을 묻는다"
+  ],
+  [
+   "C",
+   "<span class=\"nb\">(A)의</span> 질문 <em>What's the solution?</em>에 <span class=\"nb\">(C)가</span> 답한다 — 질문 → 답 패턴"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "not only A = A만이 아니다",
+   "d": "not found only in youth: 다음 단락에 젊은이 말고 다른 대상(노인)이 나온다."
+  },
+  {
+   "t": "질문 → 답 패턴",
+   "d": "What's the solution? 뒤에는 해결책을 말하는 단락이 온다."
+  },
+  {
+   "t": "misinformation = 잘못된 정보",
+   "d": "information literate = 정보를 판별할 줄 아는."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "36번, 글의 순서 문제예요. 2021년 고1 6월 모의고사고, 정답은 2번이에요. B, A, C 순서예요. 잘못된 정보와 미디어 문해력에 관한 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "have the critical skills",
+   "tip": "주장을 뒷받침하는 연구는?",
+   "say": "주어진 글이에요. 사람들은 미디어를 쓰며 많은 시간을 보내지만, 그렇다고 사람들이 have the critical skills, 미디어를 분석하고 이해하는 비판적 능력을 가진 건 아니래요. 이 주장을 뒷받침할 근거가 다음에 나올 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "youth are easily fooled",
+    "This weakness is not found only in youth"
+   ],
+   "say": "첫 번째는 B예요. 스탠퍼드 대학의 연구가 youth are easily fooled, 젊은이들이 잘못된 정보에 쉽게 속는다는 걸 보여 줬대요. 주어진 글의 주장을 연구로 뒷받침하죠. 그리고 끝에 This weakness is not found only in youth, however, 하지만 이 약점은 젊은이에게만 있는 게 아니라고 해요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "people over 65",
+    "What's the solution to the misinformation problem?"
+   ],
+   "say": "두 번째는 A예요. A에서는 people over 65, 65세 이상의 사람들이 젊은 사람보다 잘못된 정보를 일곱 배나 더 공유했대요. B의 젊은이에게만 있는 게 아니라는 말을 노인으로 이어받은 거예요. 그리고 마지막에 잘못된 정보 문제의 해결책은 무엇일까 하고 질문을 던져요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "However",
+    "every individual needs to take responsibility"
+   ],
+   "say": "마지막은 C예요. 정부와 기술 플랫폼도 역할이 있지만, However, 그러나 every individual needs to take responsibility, 모든 개인이 정보 문해력을 키워 책임을 져야 한다고 해요. A의 질문에 대한 답이 바로 C예요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "not only A = A만이 아니다",
+     "d": "not found only in youth: 다음 단락에 젊은이 말고 다른 대상(노인)이 나온다."
+    },
+    {
+     "t": "질문 → 답 패턴",
+     "d": "What's the solution? 뒤에는 해결책을 말하는 단락이 온다."
+    },
+    {
+     "t": "misinformation = 잘못된 정보",
+     "d": "information literate = 정보를 판별할 줄 아는."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, not found only in youth처럼 A만이 아니라는 말 뒤에는 다른 대상이 나와요. 둘째, 해결책을 묻는 질문 뒤에는 답하는 단락이 와요. 셋째, misinformation은 잘못된 정보, information literate는 정보를 판별할 줄 안다는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 젊은이들의 약점을 보여 주는 B, 노인으로 넓히고 해결책을 묻는 A, 개인의 책임으로 답하는 C. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

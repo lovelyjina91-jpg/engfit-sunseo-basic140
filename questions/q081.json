@@ -1,0 +1,77 @@
+{
+ "no": 81,
+ "type": "insert",
+ "src": "2020 고1 3월",
+ "ans": 4,
+ "given": "In the U.S. we have so many metaphors for time and its passing that we think of time as “a thing,” that is “the weekend is almost gone,” or “I haven’t got the time.”",
+ "passage": "There are some cultures that can be referred to as “people who live outside of time.” The Amondawa tribe, living in Brazil, does not have a concept of time that can be measured or counted. ( ① ) Rather they live in a world of serial events, rather than seeing events as being rooted in time. ( ② ) Researchers also found that no one had an age. ( ③ ) Instead, they change their names to reflect their stage of life and position within their society, so a little child will give up their name to a newborn sibling and take on a new one. ( ④ ) We think such statements are objective, but they aren’t. ( ⑤ ) We create these metaphors, but the Amondawa don’t talk or think in metaphors for time.",
+ "note": "* metaphor: 은유 ** sibling: 형제자매",
+ "chain": [
+  "주어진 문장: 미국에서는 시간을 '물건'처럼 표현하는 은유가 많다 (예: the weekend is almost gone) → 아몬다와족 이야기 뒤, 우리(We) 이야기의 시작",
+  "④ 앞: 아몬다와족은 나이가 없고 이름을 바꾼다 (아몬다와족 이야기)",
+  "④ 뒤: such statements = 주어진 문장의 예시 표현들, these metaphors = 시간에 대한 은유 → 그래서 ④번"
+ ],
+ "notes": [
+  {
+   "t": "such + 명사 = 앞에 나온 그런 것",
+   "d": "such statements가 가리킬 '말(표현)'이 바로 앞에 있어야 한다."
+  },
+  {
+   "t": "대조: 아몬다와족 vs 미국(We)",
+   "d": "아몬다와족 이야기에서 우리 이야기로 바뀌는 곳이 삽입 자리."
+  },
+  {
+   "t": "어휘: metaphor, objective",
+   "d": "metaphor 은유, objective 객관적인. 고1 필수 어휘."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "81번, 문장 삽입 문제예요. 2020년 고1 3월 모의고사고, 정답은 4번이에요. 시간 개념이 없는 아몬다와 부족에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "[[In the U.S.]] we have so many [[metaphors for time]] and its passing that we think of time as “a thing,” that is [[“the weekend is almost gone,” or “I haven’t got the time.”]]",
+   "why": "[[In the U.S.]] → 우리 이야기 / 구체적인 '표현 예시' → 뒤에서 가리킬 대상",
+   "say": "주어진 문장은 미국에서는 시간과 그 흐름에 대한 은유가 너무 많아서 시간을 하나의 물건처럼 생각한다. 예를 들면 the weekend is almost gone, 주말이 거의 가 버렸다, I have not got the time, 시간이 없다 같은 말이에요. 단서는 두 개. In the U.S., 미국 이야기라는 것, 그리고 구체적인 표현 예시가 나온다는 거예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "Researchers also found that [[no one had an age]]. ( ③ ) Instead, they [[change their names]] to reflect their stage of life ... so a little child will give up their name to a newborn sibling and take on a new one. ##( ④ )##",
+   "why": "④ 앞: 아몬다와족의 나이·이름 이야기",
+   "say": "지문을 보세요. 브라질의 아몬다와족은 재거나 셀 수 있는 시간 개념이 없다. 나이도 없다. 대신 인생 단계에 따라 이름을 바꿔서, 어린아이는 갓 태어난 동생에게 이름을 넘겨주고 새 이름을 받는다. 4번 앞까지 계속 아몬다와족 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## We think {{such statements}} are objective, but they aren’t. ( ⑤ ) We create {{these metaphors}}, but the Amondawa don’t talk or think in metaphors for time.",
+   "why": "{{such statements}}, {{these metaphors}} = 주어진 문장의 표현들 → ④번!",
+   "say": "4번 뒤를 보세요. We think such statements are objective, 우리는 그런 말들이 객관적이라고 생각하지만 그렇지 않다. such statements, 그런 말들이 가리킬 표현이 앞에 있어야 하는데, 아몬다와족 이야기에는 없어요. 주어진 문장의 주말이 가 버렸다 같은 표현이 바로 그거예요. 다음 문장의 these metaphors도 마찬가지예요. 그래서 정답은 4번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "such + 명사 = 앞에 나온 그런 것",
+     "d": "such statements가 가리킬 '말(표현)'이 바로 앞에 있어야 한다."
+    },
+    {
+     "t": "대조: 아몬다와족 vs 미국(We)",
+     "d": "아몬다와족 이야기에서 우리 이야기로 바뀌는 곳이 삽입 자리."
+    },
+    {
+     "t": "어휘: metaphor, objective",
+     "d": "metaphor 은유, objective 객관적인. 고1 필수 어휘."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, such 더하기 명사는 앞에 나온 그런 것을 가리켜요. 둘째, 아몬다와족과 미국의 대조. 이야기의 주인공이 바뀌는 곳을 찾으세요. 셋째, 어휘. metaphor는 은유, objective는 객관적인. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 4번 앞은 아몬다와족의 이름 이야기, 4번 뒤는 such statements와 these metaphors. 그 말들의 정체인 미국식 시간 표현이 4번에 들어가요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

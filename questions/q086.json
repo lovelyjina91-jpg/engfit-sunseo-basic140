@@ -1,0 +1,77 @@
+{
+ "no": 86,
+ "type": "insert",
+ "src": "2020 고1 9월",
+ "ans": 3,
+ "given": "However, we live in a society where gender roles and boundaries are not as strict as in prior generations.",
+ "passage": "Gender research shows a complex relationship between gender and conflict styles. ( ① ) Some research suggests that women from Western cultures tend to be more caring than men. ( ② ) This tendency may result from socialization processes in which women are encouraged to care for their families and men are encouraged to be successful in competitive work environments. ( ③ ) There is significant variability in assertiveness and cooperation among women, as well as among men. ( ④ ) Although conflict resolution experts should be able to recognize cultural and gender differences, they should also be aware of within-group variations and the risks of stereotyping. ( ⑤ ) Culture and gender may affect the way people perceive, interpret, and respond to conflict; however, we must be careful to avoid overgeneralizations and to consider individual differences.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 However: 앞은 '전통적인 성 역할', 뒤는 '그렇게 엄격하지 않다'로 반대 전환",
+  "③ 앞: 여성은 가족을 돌보도록, 남성은 경쟁에서 성공하도록 길러진다 (정해진 성 역할)",
+  "③ 뒤: 여성끼리, 남성끼리도 차이가 크다(significant variability) = 역할이 엄격하지 않다 → 그래서 ③번"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환",
+   "d": "앞(전통적 성 역할)과 뒤(역할이 느슨하다)가 정반대로 바뀌는 자리를 찾는다."
+  },
+  {
+   "t": "재진술: not as strict = 차이 큼",
+   "d": "역할이 엄격하지 않다 = 같은 성별 안에서도 차이가 크다."
+  },
+  {
+   "t": "not as A as B = B만큼 A하지 않다",
+   "d": "원급 비교. not as strict as ~ = ~만큼 엄격하지 않다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "86번, 문장 삽입 문제예요. 2020년 고1 9월 모의고사고, 정답은 3번이에요. 성별과 갈등 해결 방식의 관계에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, we live in a society where [[gender roles and boundaries are not as strict]] as in prior generations.",
+   "why": "{{However}} → 앞은 '정해진 성 역할'! / [[not as strict]] → 뒤는 '차이가 크다'",
+   "say": "주어진 문장은 하지만 우리는 성 역할과 경계가 이전 세대만큼 엄격하지 않은 사회에 살고 있다. 단서는 However, 하지만이에요. 앞에는 반대 내용, 즉 성 역할이 정해져 있다는 이야기가 와야 해요. 그리고 not as strict, 그렇게 엄격하지 않다는 내용이 뒤에서 이어지겠죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "This tendency may result from socialization processes in which [[women are encouraged]] to care for their families and [[men are encouraged]] to be successful in competitive work environments. ##( ③ )##",
+   "why": "③ 앞: 남녀 역할이 딱 정해진 이야기",
+   "say": "지문을 보세요. 서양 여성들은 남성보다 더 배려하는 경향이 있다는 연구가 있다. 이건 사회화 과정 때문일 수 있다. 여성은 가족을 돌보도록 격려받고, 남성은 경쟁적인 직장에서 성공하도록 격려받는다. 3번 앞은 이렇게 남녀 역할이 딱 정해진 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## There is [[significant variability]] in assertiveness and cooperation [[among women, as well as among men]]. ( ④ ) Although conflict resolution experts ...",
+   "why": "③ 뒤: 같은 성별 안에서도 차이가 크다 = 역할이 엄격하지 않다 → ③번!",
+   "say": "3번 뒤를 보세요. 여성들 사이에서도, 남성들 사이에서도 자기주장과 협력에 significant variability, 상당한 차이가 있다. 갑자기 정해진 역할과 반대되는 이야기가 나왔죠. 역할이 엄격하지 않으니까 같은 성별 안에서도 차이가 크다는 거예요. 이 전환을 However 문장이 이어 줘요. 그래서 정답은 3번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환",
+     "d": "앞(전통적 성 역할)과 뒤(역할이 느슨하다)가 정반대로 바뀌는 자리를 찾는다."
+    },
+    {
+     "t": "재진술: not as strict = 차이 큼",
+     "d": "역할이 엄격하지 않다 = 같은 성별 안에서도 차이가 크다."
+    },
+    {
+     "t": "not as A as B = B만큼 A하지 않다",
+     "d": "원급 비교. not as strict as ~ = ~만큼 엄격하지 않다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However는 반대 전환이에요. 앞뒤가 정반대로 바뀌는 곳을 찾으세요. 둘째, 재진술. 엄격하지 않다가 같은 성별 안의 큰 차이로 이어져요. 셋째, not as A as B는 B만큼 A하지 않다는 원급 비교예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞은 정해진 남녀 역할, 3번 뒤는 같은 성별 안에서도 큰 차이. 그 사이를 However 문장이 뒤집어 줘요. 정답은 3번이에요. 오늘도 수고했어요!"
+  }
+ ]
+}

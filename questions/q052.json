@@ -1,0 +1,105 @@
+{
+ "no": 52,
+ "type": "order",
+ "src": "2023 고1 6월",
+ "ans": 5,
+ "order": "C - B - A",
+ "given": "Managers are always looking for ways to increase productivity, which is the ratio of costs to output in production. Adam Smith, writing when the manufacturing industry was new, described a way that production could be made more efficient, known as <b class=\"s k\">the \"division of labor.\"</b>",
+ "A": "Because <b class=\"s k\">each worker specializes in one job</b>, he or she can work much faster without changing from one task to another. Now 10 workers can produce <b class=\"s k\">thousands of pins in a day</b>—a huge increase in productivity from the 200 they would have produced before.",
+ "B": "<b class=\"s k\">One worker could do all these tasks</b>, and make 20 pins in a day. <b class=\"s c\">But</b> this work can be <b class=\"s k\">divided into its separate processes</b>, with a number of workers each performing one task.",
+ "C": "Making most manufactured goods involves <b class=\"s k\">several different processes</b> using different skills. Smith's example was the manufacture of pins: <b class=\"s k\">the wire is straightened, sharpened, a head is put on, and then it is polished</b>.",
+ "note": "* ratio: 비율",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>division of labor</em>를 (C) <em>several different processes</em>가 부연하고 핀 제조 공정을 든다 — G→S"
+  ],
+  [
+   "B",
+   "(C)의 공정들을 (B) <em>all these tasks</em>가 지시어로 묶어 받는다"
+  ],
+  [
+   "A",
+   "(B)의 <em>divided into its separate processes</em>가 낳는 효과를 (A)가 수치로 보여준다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "일반 → 구체 (G-S)",
+   "d": "division of labor(개념) → 핀 만드는 공정(구체적 예)."
+  },
+  {
+   "t": "all these + 복수 명사",
+   "d": "all these tasks = 앞에 나열된 공정들. 나열이 먼저 나와야 한다."
+  },
+  {
+   "t": "productivity = 생산성",
+   "d": "specialize in = ~을 전문으로 하다. 분업의 핵심 어휘."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "52번, 글의 순서 문제예요. 2023년 고1 6월 모의고사고, 정답은 5번이에요. C, B, A 순서예요. 애덤 스미스의 노동 분업을 다룬 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "division of labor",
+   "tip": "노동 분업을 풀어 주는 곳은?",
+   "say": "주어진 글이에요. 관리자들은 늘 생산성을 높일 방법을 찾는대요. 애덤 스미스는 생산을 더 효율적으로 만드는 방법을 설명했는데, 그게 바로 division of labor, 노동 분업이에요. 분업이 무엇인지 풀어 주는 단락을 찾아봐요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "several different processes",
+    "the wire is straightened, sharpened, a head is put on, and then it is polished"
+   ],
+   "say": "첫 번째는 C예요. 대부분의 제품을 만드는 데는 several different processes, 여러 다른 공정이 필요하대요. 주어진 글의 분업을 풀어 주는 말이에요. 스미스는 핀 만드는 예를 들었어요. 철사를 곧게 펴고, 뾰족하게 갈고, 머리를 달고, 마지막에 광을 낸대요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "B",
+   "hl": [
+    "One worker could do all these tasks",
+    "But",
+    "divided into its separate processes"
+   ],
+   "say": "두 번째는 B예요. One worker could do all these tasks, 한 사람이 이 모든 일을 할 수도 있대요. all these tasks가 C의 여러 공정을 가리키죠. 그러면 하루에 핀 20개를 만들어요. But, 하지만 이 일을 공정별로 나눠서 여러 사람이 하나씩 맡을 수도 있다고 해요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "each worker specializes in one job",
+    "thousands of pins in a day"
+   ],
+   "say": "마지막은 A예요. each worker specializes in one job, 각자 한 가지 일만 맡으니까 일을 바꿀 필요 없이 훨씬 빨리 할 수 있대요. B에서 일을 나눈 결과, 분업의 효과를 보여 주는 거예요. 이제 10명이 하루에 thousands of pins, 수천 개의 핀을 만든대요. 엄청난 생산성 증가죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "일반 → 구체 (G-S)",
+     "d": "division of labor(개념) → 핀 만드는 공정(구체적 예)."
+    },
+    {
+     "t": "all these + 복수 명사",
+     "d": "all these tasks = 앞에 나열된 공정들. 나열이 먼저 나와야 한다."
+    },
+    {
+     "t": "productivity = 생산성",
+     "d": "specialize in = ~을 전문으로 하다. 분업의 핵심 어휘."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 노동 분업이라는 개념 다음에 핀 만드는 공정이라는 구체적인 예가 와요. 둘째, all these tasks는 앞에 나열된 공정들을 묶어 받아요. 셋째, productivity는 생산성, specialize in은 전문으로 하다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 여러 공정과 핀의 예 C, 그 일을 나눌 수 있다는 B, 분업의 효과 A. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

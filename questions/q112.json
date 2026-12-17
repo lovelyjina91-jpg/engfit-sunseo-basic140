@@ -1,0 +1,77 @@
+{
+ "no": 112,
+ "type": "insert",
+ "src": "2023 고1 11월",
+ "ans": 4,
+ "given": "A few years ago, Cuba altered that uniform style, modernizing it and perhaps conforming to other countries' style; interestingly, the national team has declined since that time.",
+ "passage": "Between 1940 and 2000, Cuba ruled the world baseball scene. They won 25 of the first 28 World Cups and 3 of 5 Olympic Games. ( ① ) The Cubans were known for wearing uniforms covered in red from head to toe, a strong contrast to the more conservative North American style featuring grey or white pants. ( ② ) Not only were their athletic talents superior, the Cubans appeared even stronger from just the colour of their uniforms. ( ③ ) A game would not even start and the opposing team would already be scared. ( ④ ) The country that ruled international baseball for decades has not been on top since that uniform change. ( ⑤ ) Traditions are important for a team; while a team brand or image can adjust to keep up with present times, if it abandons or neglects its roots, negative effects can surface.",
+ "note": "* conservative: 보수적인",
+ "chain": [
+  "주어진 문장: 쿠바가 유니폼 스타일을 바꾼(altered) 뒤 대표팀이 쇠퇴했다(declined)",
+  "④ 앞: 빨간 유니폼만 봐도 상대 팀이 겁먹었다 (아직 변화 전, 강하던 시절)",
+  "④ 뒤: that uniform change(그 유니폼 변화) = 주어진 문장의 altered → 그래서 ④번"
+ ],
+ "notes": [
+  {
+   "t": "that + 명사 = 앞의 내용을 받음",
+   "d": "④ 뒤 that uniform change(그 유니폼 변화)는 주어진 문장의 altered를 받는다."
+  },
+  {
+   "t": "재진술: altered = change",
+   "d": "altered를 명사 change로, declined를 has not been on top으로 다시 말한다."
+  },
+  {
+   "t": "Not only + 동사 + 주어 (도치)",
+   "d": "Not only were their talents superior: 부정어가 앞에 오면 주어와 동사 순서가 바뀐다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "112번, 문장 삽입 문제예요. 2023년 고1 11월 모의고사고, 정답은 4번이에요. 유니폼이 바뀌기 전과 후를 나눠 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "A few years ago, Cuba [[altered that uniform style]], modernizing it and perhaps conforming to other countries' style; interestingly, [[the national team has declined since that time]].",
+   "why": "[[altered]] 유니폼을 바꿨다 + [[declined]] 쇠퇴했다 → 뒤에서 '그 변화'로 받을 거예요",
+   "say": "주어진 문장이에요. 몇 년 전 쿠바는 그 유니폼 스타일을 바꿨고, 흥미롭게도 그 이후 대표팀은 쇠퇴했다. altered, 바꿨다와 declined, 쇠퇴했다가 핵심이에요. 앞에는 바꾸기 전의 유니폼 이야기가, 뒤에는 바꾼 뒤 이야기가 와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "( ② ) Not only were their athletic talents superior, the Cubans appeared even stronger from just the colour of their uniforms. ( ③ ) A game would not even start and [[the opposing team would already be scared]]. ##( ④ )##",
+   "why": "④ 앞: 빨간 유니폼만 봐도 상대가 겁먹었다 — 아직 강하던 시절",
+   "say": "지문을 보세요. 쿠바 선수들은 머리부터 발끝까지 빨간 유니폼을 입었고, 유니폼 색깔만으로도 더 강해 보였다. 경기가 시작도 안 했는데 상대 팀은 벌써 겁을 먹었다. 여기까지는 강했던 쿠바 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## The country that ruled international baseball for decades [[has not been on top]] since {{that uniform change}}.",
+   "why": "④ 뒤: {{that uniform change}} 그 유니폼 변화 = 주어진 문장의 altered!",
+   "say": "4번 뒤를 보세요. 수십 년간 국제 야구를 지배한 나라가 그 유니폼 변화 이후로 정상에 오르지 못했다. that uniform change, 그 유니폼 변화라고 했으니 앞에 유니폼을 바꿨다는 말이 있어야 해요. 그게 바로 주어진 문장이에요. 정답은 4번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "that + 명사 = 앞의 내용을 받음",
+     "d": "④ 뒤 that uniform change(그 유니폼 변화)는 주어진 문장의 altered를 받는다."
+    },
+    {
+     "t": "재진술: altered = change",
+     "d": "altered를 명사 change로, declined를 has not been on top으로 다시 말한다."
+    },
+    {
+     "t": "Not only + 동사 + 주어 (도치)",
+     "d": "Not only were their talents superior: 부정어가 앞에 오면 주어와 동사 순서가 바뀐다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, that 더하기 명사는 앞 내용을 받아요. 그 유니폼 변화는 주어진 문장의 altered예요. 둘째, altered를 change로, declined를 정상에 오르지 못했다로 다시 말한 재진술이에요. 셋째, Not only가 앞에 오면 주어와 동사 순서가 바뀌어요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 4번 앞은 빨간 유니폼으로 강했던 쿠바, 주어진 문장에서 유니폼을 바꾸고, 4번 뒤는 그 변화 이후 정상에서 내려온 쿠바예요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "no": 123,
+ "type": "irrel",
+ "src": "2019 고1 9월",
+ "ans": 3,
+ "passage": "Many of us live our lives without examining why we habitually do what we do and think what we think. Why do we spend so much of each day working? Why do we save up our money? ① If pressed to answer such questions, we may respond by saying “because that’s what people like us do.” ② But there is nothing natural, necessary, or inevitable about any of these things; instead, we behave like this because the culture we belong to compels us to. ③ As we try to find answers to the questions of cultural diversity, we realize that cultures are not about being right or wrong. ④ The culture that we inhabit shapes how we think, feel, and act in the most pervasive ways. ⑤ It is not in spite of our culture that we are who we are, but precisely because of it.",
+ "note": "*pervasive 널리 스며있는",
+ "chain": [
+  "주제: 우리는 우리가 속한 문화가 강요하기 때문에 이렇게 행동한다(the culture we belong to compels us to)",
+  "①②④⑤: 사람들이 다 그러니까 · 자연스러운 게 아니라 문화가 강요 · 문화가 생각·감정·행동을 형성 · 문화 때문에 우리가 우리다",
+  "③: 문화적 다양성의 질문 — 문화엔 옳고 그름이 없다 → '문화'라는 소재만 같고 주제와 무관"
+ ],
+ "notes": [
+  {
+   "t": "not A; instead B = A가 아니라 B",
+   "d": "② 자연스러운 것이 아니다; instead 문화가 강요한다. instead 뒤가 핵심 주장."
+  },
+  {
+   "t": "It is not A but B that ~",
+   "d": "강조 구문. ⑤ 문화에도 불구하고가 아니라 바로 문화 때문에 우리가 우리다."
+  },
+  {
+   "t": "같은 소재, 다른 주제 = 함정",
+   "d": "③도 culture가 나오지만 '문화의 옳고 그름'이라는 다른 이야기."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "123번, 무관한 문장 문제예요. 2019년 고1 9월 모의고사고, 정답은 3번이에요. 주제부터 잡아 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Many of us live our lives without examining why we habitually do what we do ... ① If pressed to answer such questions, we may respond by saying “because that’s what people like us do.” ② But there is nothing natural, necessary, or inevitable about any of these things; {{instead}}, [[we behave like this because the culture we belong to compels us to]].",
+   "why": "주제: 우리는 [[문화가 강요하기 때문에]] 이렇게 행동한다",
+   "say": "많은 사람이 왜 습관처럼 그렇게 행동하는지 따져 보지 않고 살아요. 왜 그렇게 오래 일하고, 왜 돈을 모을까요? 1번, 대답하라고 하면 우리 같은 사람들은 다 그러니까라고 할지 몰라요. 2번, 하지만 그건 자연스러운 게 아니라, instead, 대신에 우리가 속한 문화가 그렇게 하도록 강요하기 때문이에요. 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "④ [[The culture that we inhabit shapes how we think, feel, and act]] in the most pervasive ways. ⑤ It is not in spite of our culture that we are who we are, but [[precisely because of it]].",
+   "why": "④ 문화가 생각·감정·행동을 형성 · ⑤ 문화 때문에 우리가 우리다 → 주제 재진술",
+   "say": "4번, 우리가 사는 문화가 우리의 생각, 감정, 행동을 가장 깊이 스며드는 방식으로 만들어요. 5번, 우리가 우리인 것은 문화에도 불구하고가 아니라 바로 문화 때문이에요. 2번, 4번, 5번 모두 문화가 우리의 행동을 만든다는 같은 말을 하고 있어요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##③ As we try to find answers to the questions of [[cultural diversity]], we realize that [[cultures are not about being right or wrong]].##",
+   "why": "문화의 ‘다양성, 옳고 그름’ 이야기 → 문화가 행동을 만든다는 주제와 무관",
+   "say": "그런데 3번은 문화적 다양성에 대한 질문의 답을 찾다 보면, 문화에는 옳고 그름이 없다는 걸 깨닫는다는 내용이에요. culture라는 단어는 같지만, 문화가 우리 행동을 강요하고 만든다는 주제와는 다른 이야기예요. 같은 단어로 속이는 함정이죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "not A; instead B = A가 아니라 B",
+     "d": "② 자연스러운 것이 아니다; instead 문화가 강요한다. instead 뒤가 핵심 주장."
+    },
+    {
+     "t": "It is not A but B that ~",
+     "d": "강조 구문. ⑤ 문화에도 불구하고가 아니라 바로 문화 때문에 우리가 우리다."
+    },
+    {
+     "t": "같은 소재, 다른 주제 = 함정",
+     "d": "③도 culture가 나오지만 '문화의 옳고 그름'이라는 다른 이야기."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, A가 아니다, instead B, 이렇게 instead 뒤가 핵심 주장이에요. 둘째, It is not A but B that 강조 구문을 기억하세요. 셋째, 같은 단어가 나와도 다른 주제면 무관한 문장이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 문화가 우리 행동을 만든다는 글에서, 3번만 문화의 옳고 그름 이야기로 빠졌어요. 정답은 3번이에요. 잘했어요!"
+  }
+ ]
+}

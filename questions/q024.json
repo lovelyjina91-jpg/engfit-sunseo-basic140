@@ -1,0 +1,103 @@
+{
+ "no": 24,
+ "type": "order",
+ "src": "2019 고1 11월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "Many studies have shown that people's health and subjective well-being are affected by ethnic relations. Members of minority groups in general have <b class=\"s k\">poorer health outcomes</b> than the majority group.",
+ "A": "<b class=\"s k\">One possible answer</b> is stress. From multiple physiological studies, we know that encounters with members of other ethnic-racial categories, even in the relatively safe environment of laboratories, <b class=\"s k\">trigger stress responses</b>.",
+ "B": "<b class=\"s c\">But</b> <b class=\"s d\">that difference</b> remains even when obvious factors, such as social class and access to medical services are controlled for. This suggests that dominance relations have their own effect on people's health. <b class=\"s k\">How could that be the case?</b>",
+ "C": "Minority individuals have many encounters with majority individuals, each of which may trigger <b class=\"s d\">such responses</b>. However minimal these effects may be, their frequency may increase total stress, which would account for part of the health disadvantage of minority individuals.",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 건강 격차를 (B) <em>But that difference</em>가 지시어로 받아 질문을 던진다"
+  ],
+  [
+   "A",
+   "(B)의 <em>How could that be the case?</em>에 (A) <em>One possible answer</em>(스트레스)가 답한다"
+  ],
+  [
+   "C",
+   "(A)의 <em>trigger stress responses</em>를 (C) <em>such responses</em>가 지시어로 받아 결론짓는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "질문 → 답",
+   "d": "How could that be the case? 다음에 One possible answer가 와요."
+  },
+  {
+   "t": "that, such + 명사 = 앞 내용",
+   "d": "that difference = 건강 격차, such responses = stress responses."
+  },
+  {
+   "t": "trigger = 유발하다",
+   "d": "trigger stress responses 스트레스 반응을 유발하다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "24번, 글의 순서 문제예요. 2019년 고1 11월 모의고사고, 정답은 2번이에요. B, A, C 순서입니다. 소수 집단의 건강과 스트레스에 관한 글이에요. 단서를 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "poorer health outcomes",
+   "tip": "건강 격차를 지시어로 받아요",
+   "say": "주어진 글이에요. 민족 관계가 사람들의 건강과 행복에 영향을 준다는 연구가 많대요. 소수 집단은 다수 집단보다 poorer health outcomes, 건강 결과가 더 나쁘대요. 이 건강 격차를 기억하세요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "But that difference",
+    "How could that be the case?"
+   ],
+   "say": "첫 번째는 B예요. But that difference, 그러나 그 차이는 사회 계층이나 의료 서비스 같은 요소를 통제해도 남아 있대요. that difference가 주어진 글의 건강 격차예요. 그리고 How could that be the case?, 어떻게 그럴 수 있을까? 하고 질문을 던져요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "One possible answer",
+    "trigger stress responses"
+   ],
+   "say": "두 번째는 A예요. One possible answer is stress, 한 가지 가능한 답은 스트레스래요. B의 질문에 바로 답하는 거죠. 다른 민족 사람을 만나는 것만으로도 trigger stress responses, 스트레스 반응을 일으킨대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "such responses"
+   ],
+   "say": "마지막은 C예요. 소수 집단 사람들은 다수 집단 사람들을 자주 만나고, 그때마다 such responses, 그런 반응이 일어날 수 있대요. such responses는 A의 스트레스 반응이에요. 이런 스트레스가 쌓여서 건강 격차의 일부를 설명한다고 결론 내려요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "질문 → 답",
+     "d": "How could that be the case? 다음에 One possible answer가 와요."
+    },
+    {
+     "t": "that, such + 명사 = 앞 내용",
+     "d": "that difference = 건강 격차, such responses = stress responses."
+    },
+    {
+     "t": "trigger = 유발하다",
+     "d": "trigger stress responses 스트레스 반응을 유발하다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 질문이 나오면 바로 다음에 답이 와요. 둘째, that이나 such와 명사는 앞 내용을 다시 가리키는 지시어예요. 셋째, trigger는 유발하다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 건강 격차를 that difference로 받아 질문하는 B, 스트레스라고 답하는 A, 그 반응을 such responses로 받는 C. 그래서 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

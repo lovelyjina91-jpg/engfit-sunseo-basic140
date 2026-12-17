@@ -1,0 +1,76 @@
+{
+ "no": 132,
+ "type": "irrel",
+ "src": "2021 고1 11월",
+ "ans": 3,
+ "passage": "Internet activist Eli Pariser noticed how online search algorithms encourage our human tendency to grab hold of everything that confirms the beliefs we already hold, while quietly ignoring information that doesn’t match those beliefs. ① We set up a so-called “filter-bubble” around ourselves, where we are constantly exposed only to that material that we agree with. ② We are never challenged, never giving ourselves the opportunity to acknowledge the existence of diversity and difference. ③ Creating a difference that others don’t have is a way to succeed in your field, leading to the creation of innovations. ④ In the best case, we become naive and sheltered, and in the worst, we become radicalized with extreme views, unable to imagine life outside our particular bubble. ⑤ The results are disastrous: intellectual isolation and the real distortion that comes with believing that the little world we create for ourselves is the world.",
+ "note": "*naive: 세상을 모르는 **radicalize: 과격하게 만들다 ***distortion: 왜곡",
+ "chain": [
+  "주제: 필터 버블 — 우리는 동의하는 자료에만 노출되어 다양성과 차이를 인정할 기회를 잃는다",
+  "①②④⑤: 필터 버블 속에서 동의하는 것만 봄 · 도전받지 않음 · 세상 모르거나 과격해짐 · 지적 고립과 왜곡",
+  "③: 남이 갖지 못한 차이를 만드는 것이 성공의 길 → difference라는 단어만 같고 주제와 무관"
+ ],
+ "notes": [
+  {
+   "t": "같은 단어, 다른 뜻 = 함정",
+   "d": "② difference(다른 생각의 존재) vs ③ difference(남과 다른 강점). 단어만 같고 주제가 다르다."
+  },
+  {
+   "t": "In the best case, in the worst",
+   "d": "최상의 경우 ~, 최악의 경우 ~. 필터 버블의 나쁜 결과를 단계로 보여 준다."
+  },
+  {
+   "t": "the results are disastrous",
+   "d": "⑤ 결론: 결과는 참담하다 = 지적 고립과 왜곡. 글 전체가 '부정적 결과' 방향."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "132번, 무관한 문장 문제예요. 2021년 고1 11월 모의고사고, 정답은 3번이에요. 주제부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Internet activist Eli Pariser noticed how online search algorithms encourage our human tendency to grab hold of everything that confirms the beliefs we already hold ... ① We set up a so-called [[“filter-bubble”]] around ourselves, where [[we are constantly exposed only to that material that we agree with]].",
+   "why": "주제: [[필터 버블]] — 우리가 동의하는 것만 보게 된다",
+   "say": "인터넷 활동가 Eli Pariser는 검색 알고리즘이 우리가 이미 믿는 것만 붙잡고, 안 맞는 정보는 무시하게 만든다는 걸 알아챘어요. 1번, 우리는 스스로 필터 버블을 만들고, 그 안에서 we are constantly exposed only to that material that we agree with, 동의하는 자료에만 계속 노출돼요. 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② We are [[never challenged]], never giving ourselves the opportunity to acknowledge the existence of diversity and difference. ... ④ In the best case, we become naive and sheltered, and in the worst, we become radicalized ... unable to imagine life outside our particular {{bubble}}. ⑤ The results are [[disastrous]]: intellectual isolation and the real distortion ...",
+   "why": "② 도전받지 않음 → ④ 세상 모르거나 과격해짐 → ⑤ 참담한 결과",
+   "say": "2번, 우리는 반대 의견에 부딪히지 않아서 다양성과 차이를 인정할 기회를 갖지 못해요. 4번, 최상의 경우 세상을 모르게 되고, 최악의 경우 극단적으로 변해서 버블 밖의 삶을 상상하지 못해요. 5번, 그 결과는 참담하다, 지적 고립과 왜곡이 생긴다고 해요. 모두 필터 버블의 나쁜 점이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##③ [[Creating a difference]] that others don’t have is a way to [[succeed in your field]], leading to the creation of innovations.##",
+   "why": "‘남과 다른 강점으로 성공하라’ → 필터 버블의 문제점과 무관",
+   "say": "그런데 3번은 남들이 갖지 못한 차이를 만드는 것이 자기 분야에서 성공하는 길이고 혁신으로 이어진다는 내용이에요. 2번에 나온 difference라는 단어를 그대로 가져왔지만, 뜻도 주제도 완전히 달라요. 필터 버블의 문제가 아니라 성공 비결 이야기죠. 단어만 보고 속지 마세요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "같은 단어, 다른 뜻 = 함정",
+     "d": "② difference(다른 생각의 존재) vs ③ difference(남과 다른 강점). 단어만 같고 주제가 다르다."
+    },
+    {
+     "t": "In the best case, in the worst",
+     "d": "최상의 경우 ~, 최악의 경우 ~. 필터 버블의 나쁜 결과를 단계로 보여 준다."
+    },
+    {
+     "t": "the results are disastrous",
+     "d": "⑤ 결론: 결과는 참담하다 = 지적 고립과 왜곡. 글 전체가 '부정적 결과' 방향."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 같은 단어라도 뜻과 주제가 다르면 무관한 문장이에요. 둘째, In the best case, in the worst는 최상과 최악의 경우를 나눠 보여 줘요. 셋째, 결론 문장 The results are disastrous로 글의 방향을 확인하세요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 필터 버블의 나쁜 결과를 말하는 글에서, 3번만 성공 비결 이야기를 했어요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

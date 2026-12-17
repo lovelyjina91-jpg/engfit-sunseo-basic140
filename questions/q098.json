@@ -1,0 +1,77 @@
+{
+ "no": 98,
+ "type": "insert",
+ "src": "2022 고1 3월",
+ "ans": 2,
+ "given": "Since the dawn of civilization, our ancestors created myths and told legendary stories about the night sky.",
+ "passage": "We are connected to the night sky in many ways. ( ① ) It has always inspired people to wonder and to imagine. ( ② ) Elements of those narratives became embedded in the social and cultural identities of many generations. ( ③ ) On a practical level, the night sky helped past generations to keep track of time and create calendars — essential to developing societies as aids to farming and seasonal gathering. ( ④ ) For many centuries, it also provided a useful navigation tool, vital for commerce and for exploring new worlds. ( ⑤ ) Even in modern times, many people in remote areas of the planet observe the night sky for such practical purposes.",
+ "note": "* embed: 깊이 새겨 두다  ** commerce: 무역",
+ "chain": [
+  "주어진 문장: 밤하늘에 대한 myths, legendary stories (신화와 전설 이야기)",
+  "② 앞: 밤하늘이 사람들을 상상하게(imagine) 했다 → 상상해서 이야기를 만들었다",
+  "② 뒤: those narratives(그러한 이야기들) = 주어진 문장의 myths와 legendary stories → 그래서 ②번"
+ ],
+ "notes": [
+  {
+   "t": "those + 명사 = 앞의 것을 묶어 가리킴",
+   "d": "those narratives(그러한 이야기들) = 앞의 myths와 legendary stories."
+  },
+  {
+   "t": "재진술: 다른 단어로 다시 말하기",
+   "d": "myths, legendary stories를 narratives 한 단어로 바꿔 말한다."
+  },
+  {
+   "t": "On a practical level = 화제 전환",
+   "d": "문화적 측면에서 실용적 측면(달력, 항해)으로 넘어가는 신호."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "98번, 문장 삽입 문제예요. 2022년 고1 3월 모의고사고, 정답은 2번이에요. 지시어 those가 열쇠예요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "Since the dawn of civilization, our ancestors created [[myths]] and told [[legendary stories]] about the night sky.",
+   "why": "[[myths]] 신화 + [[legendary stories]] 전설 이야기 → 뒤에서 '그 이야기들'로 받을 거예요",
+   "say": "주어진 문장이에요. 문명이 시작된 이래로, 우리 조상들은 밤하늘에 대한 신화를 만들고 전설 이야기를 했다. myths, 신화와 legendary stories, 전설 이야기. 이 두 단어를 기억해 두세요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 앞",
+   "text": "We are connected to the night sky in many ways. ( ① ) It has always inspired people to wonder and to [[imagine]]. ##( ② )##",
+   "why": "② 앞: 밤하늘은 사람들이 상상하게 했다 → 상상해서 이야기를 만들었겠죠?",
+   "say": "지문 처음이에요. 우리는 여러 방식으로 밤하늘과 연결되어 있다. 밤하늘은 사람들이 궁금해하고 상상하게 했다. 상상하게 했으니 그다음엔 그 상상으로 이야기를 만들었다는 내용이 오면 딱 맞아요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 뒤",
+   "text": "##( ② )## Elements of {{those narratives}} became embedded in the social and cultural identities of many generations. ( ③ ) On a practical level ...",
+   "why": "{{those narratives}} = myths + legendary stories! 주어진 문장이 바로 앞에 있어야 해요",
+   "say": "2번 뒤를 보세요. those narratives, 그러한 이야기들의 요소가 여러 세대의 문화에 새겨졌다. 그러한 이야기들이 뭘까요? 바로 주어진 문장의 신화와 전설이에요. 그래서 주어진 문장은 2번에 들어가요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "those + 명사 = 앞의 것을 묶어 가리킴",
+     "d": "those narratives(그러한 이야기들) = 앞의 myths와 legendary stories."
+    },
+    {
+     "t": "재진술: 다른 단어로 다시 말하기",
+     "d": "myths, legendary stories를 narratives 한 단어로 바꿔 말한다."
+    },
+    {
+     "t": "On a practical level = 화제 전환",
+     "d": "문화적 측면에서 실용적 측면(달력, 항해)으로 넘어가는 신호."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, those 더하기 명사는 앞에 나온 것을 묶어서 가리켜요. 둘째, myths와 legendary stories를 narratives 한 단어로 다시 말했어요. 재진술이에요. 셋째, On a practical level은 실용적인 측면으로 화제를 바꾸는 신호예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 밤하늘이 상상하게 했고, 그래서 신화와 전설이 생겼고, 그 이야기들이 문화에 새겨졌어요. those narratives가 결정적인 단서였어요. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

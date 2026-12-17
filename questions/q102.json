@@ -1,0 +1,77 @@
+{
+ "no": 102,
+ "type": "insert",
+ "src": "2022 고1 9월",
+ "ans": 5,
+ "given": "What we need is a reliable and reproducible method for measuring the relative hotness or coldness of objects rather than the rate of energy transfer.",
+ "passage": "We often associate the concept of temperature with how hot or cold an object feels when we touch it. In this way, our senses provide us with a qualitative indication of temperature. ( ① ) Our senses, however, are unreliable and often mislead us. ( ② ) For example, if you stand in bare feet with one foot on carpet and the other on a tile floor, the tile feels colder than the carpet even though both are at the same temperature. ( ③ ) The two objects feel different because tile transfers energy by heat at a higher rate than carpet does. ( ④ ) Your skin \"measures\" the rate of energy transfer by heat rather than the actual temperature. ( ⑤ ) Scientists have developed a variety of thermometers for making such quantitative measurements.",
+ "note": "* thermometer: 온도계",
+ "chain": [
+  "주어진 문장: 믿을 수 있는 측정 방법(a reliable method for measuring)이 필요하다",
+  "⑤ 앞: 피부는 실제 온도가 아니라 rate of energy transfer를 '측정'한다 (감각은 믿을 수 없다)",
+  "⑤ 뒤: such quantitative measurements(그런 정량적 측정) = 주어진 문장의 측정 방법 → 그래서 ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "such + 명사 = 앞 내용을 가리킴",
+   "d": "such quantitative measurements(그런 정량적 측정)는 앞의 '믿을 수 있는 측정 방법'."
+  },
+  {
+   "t": "문제 → 해결 흐름",
+   "d": "감각은 믿을 수 없다(문제) → 측정 방법이 필요하다 → 온도계를 개발했다(해결)."
+  },
+  {
+   "t": "A rather than B = B보다는 A",
+   "d": "the rate rather than the actual temperature: 실제 온도보다는 전달 속도."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "102번, 문장 삽입 문제예요. 2022년 고1 9월 모의고사고, 정답은 5번이에요. 문제와 해결의 흐름을 따라가 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "What we need is [[a reliable and reproducible method for measuring]] the relative hotness or coldness of objects rather than the rate of energy transfer.",
+   "why": "[[a reliable method]] 믿을 수 있는 측정 방법이 필요! → 앞에는 '믿을 수 없다'는 문제",
+   "say": "주어진 문장이에요. 우리에게 필요한 것은 에너지 전달 속도가 아니라, 물체가 얼마나 뜨겁고 차가운지를 재는 믿을 수 있고 반복 가능한 측정 방법이다. 필요하다고 했으니 앞에는 지금 방법은 믿을 수 없다는 문제가 나와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "( ③ ) The two objects feel different because tile transfers energy by heat at a higher rate than carpet does. ( ④ ) Your skin \"[[measures]]\" [[the rate of energy transfer]] by heat rather than the actual temperature. ##( ⑤ )##",
+   "why": "⑤ 앞: 피부는 실제 온도가 아니라 '열 전달 속도'를 잰다 — 감각은 믿을 수 없다!",
+   "say": "지문을 보세요. 타일과 카펫은 온도가 같아도 다르게 느껴진다. 타일이 열을 더 빨리 전달하기 때문이다. 즉 피부는 실제 온도가 아니라 열이 전달되는 속도를 잰다. 감각은 믿을 수 없다는 문제가 여기서 끝나요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## Scientists have developed a variety of thermometers for making {{such}} [[quantitative measurements]].",
+   "why": "{{such}} quantitative measurements = 주어진 문장의 '믿을 수 있는 측정 방법'",
+   "say": "5번 뒤를 보세요. 과학자들은 그런 정량적 측정을 위해 다양한 온도계를 개발했다. such, 그런 측정이 뭘까요? 앞에 측정 방법 이야기가 있어야 하는데, 지문에는 없어요. 그래서 주어진 문장이 5번에 들어가요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "such + 명사 = 앞 내용을 가리킴",
+     "d": "such quantitative measurements(그런 정량적 측정)는 앞의 '믿을 수 있는 측정 방법'."
+    },
+    {
+     "t": "문제 → 해결 흐름",
+     "d": "감각은 믿을 수 없다(문제) → 측정 방법이 필요하다 → 온도계를 개발했다(해결)."
+    },
+    {
+     "t": "A rather than B = B보다는 A",
+     "d": "the rate rather than the actual temperature: 실제 온도보다는 전달 속도."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, such 더하기 명사는 앞 내용을 가리켜요. 그런 측정은 주어진 문장의 측정 방법이에요. 둘째, 문제에서 해결로 가는 흐름. 감각은 믿을 수 없다, 그래서 측정 방법이 필요하다, 온도계를 만들었다. 셋째, A rather than B는 B보다는 A예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 감각을 믿을 수 없다는 문제, 주어진 문장은 측정 방법이 필요하다, 5번 뒤는 온도계라는 해결이에요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "no": 89,
+ "type": "insert",
+ "src": "2021 고1 3월",
+ "ans": 2,
+ "given": "Meanwhile, improving by 1 percent isn’t particularly notable, but it can be far more meaningful in the long run.",
+ "passage": "It is so easy to overestimate the importance of one defining moment and underestimate the value of making small improvements on a daily basis. Too often, we convince ourselves that massive success requires massive action. ( ① ) Whether it is losing weight, winning a championship, or achieving any other goal, we put pressure on ourselves to make some earthshaking improvement that everyone will talk about. ( ② ) The difference this tiny improvement can make over time is surprising. ( ③ ) Here’s how the math works out: if you can get 1 percent better each day for one year, you’ll end up thirty-seven times better by the time you’re done. ( ④ ) Conversely, if you get 1 percent worse each day for one year, you’ll decline nearly down to zero. ( ⑤ ) What starts as a small win or a minor failure adds up to something much more.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 Meanwhile: 앞의 '엄청난 개선(earthshaking improvement)'과 대조되는 '1퍼센트 개선'을 꺼낸다",
+  "② 앞: 모두가 이야기할 만한 엄청난 개선을 하려고 스스로를 압박한다",
+  "② 뒤: this tiny improvement = 주어진 문장의 improving by 1 percent → 그래서 ②번"
+ ],
+ "notes": [
+  {
+   "t": "Meanwhile = 한편(대조)",
+   "d": "앞 내용(엄청난 개선)과 다른 쪽(작은 개선)을 꺼낼 때 쓴다."
+  },
+  {
+   "t": "재진술: 1 percent = tiny",
+   "d": "'이 작은 개선'이 가리킬 1퍼센트 개선이 바로 앞에 있어야 한다."
+  },
+  {
+   "t": "far + 비교급 = 훨씬 더",
+   "d": "far more meaningful = 훨씬 더 의미 있는. much, even도 같은 역할."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "89번, 문장 삽입 문제예요. 2021년 고1 3월 모의고사고, 정답은 2번이에요. 매일의 작은 개선이 얼마나 큰 차이를 만드는지에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Meanwhile}}, improving [[by 1 percent]] isn’t particularly notable, but it can be far more meaningful in the long run.",
+   "why": "{{Meanwhile}} = 한편 → 앞과 대조! / [[1 percent]] → 작은 개선 첫 등장",
+   "say": "주어진 문장은 한편, 1퍼센트 나아지는 것은 그다지 눈에 띄지 않지만, 장기적으로는 훨씬 더 의미 있을 수 있다. 단서는 Meanwhile, 한편이에요. 앞의 내용과 대조되는 다른 쪽 이야기를 꺼내요. 그리고 improving by 1 percent, 1퍼센트 개선이라는 작은 개선이 처음 등장해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 앞",
+   "text": "Too often, we convince ourselves that [[massive success requires massive action]]. ( ① ) Whether it is losing weight, winning a championship, or achieving any other goal, we put pressure on ourselves to make some [[earthshaking improvement]] that everyone will talk about. ##( ② )##",
+   "why": "② 앞: 엄청난 개선(earthshaking) 이야기",
+   "say": "지문을 보세요. 우리는 결정적인 한순간을 과대평가하고, 매일의 작은 개선은 과소평가한다. 큰 성공에는 큰 행동이 필요하다고 믿는다. 살을 빼든, 우승을 하든, 모두가 이야기할 earthshaking improvement, 세상을 뒤흔들 만한 엄청난 개선을 하려고 스스로를 압박한다. 2번 앞은 엄청난 개선 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 뒤",
+   "text": "##( ② )## The difference {{this}} [[tiny improvement]] can make over time is surprising. ( ③ ) Here’s how the math works out: if you can get 1 percent better each day ...",
+   "why": "{{this}} tiny improvement = 1퍼센트 개선 → ②번!",
+   "say": "2번 뒤를 보세요. this tiny improvement, 이 작은 개선이 시간이 지나며 만드는 차이는 놀랍다. 이 작은 개선이 뭘까요? 앞의 엄청난 개선은 작지 않죠. 이건 주어진 문장의 1퍼센트 개선이에요. 그 뒤로 매일 1퍼센트씩 나아지면 1년 후 37배가 된다는 계산이 이어져요. 그래서 정답은 2번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Meanwhile = 한편(대조)",
+     "d": "앞 내용(엄청난 개선)과 다른 쪽(작은 개선)을 꺼낼 때 쓴다."
+    },
+    {
+     "t": "재진술: 1 percent = tiny",
+     "d": "'이 작은 개선'이 가리킬 1퍼센트 개선이 바로 앞에 있어야 한다."
+    },
+    {
+     "t": "far + 비교급 = 훨씬 더",
+     "d": "far more meaningful = 훨씬 더 의미 있는. much, even도 같은 역할."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Meanwhile은 한편이라는 대조의 연결어예요. 둘째, 재진술. by 1 percent가 this tiny improvement로 바뀌어 나와요. 셋째, far 더하기 비교급은 훨씬 더라는 뜻이에요. much, even도 같은 역할을 해요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 2번 앞은 엄청난 개선, 2번 뒤는 this tiny improvement. 그 사이에 한편 1퍼센트 개선은 의미가 크다는 문장이 들어가요. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

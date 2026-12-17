@@ -1,0 +1,105 @@
+{
+ "no": 37,
+ "type": "order",
+ "src": "2021 고1 9월",
+ "ans": 5,
+ "order": "C - B - A",
+ "given": "Understanding how to develop respect for and a knowledge of other cultures begins with reexamining <b class=\"s k\">the golden rule</b>: \"I treat others in the way I want to be treated.\"",
+ "A": "It <b class=\"s c\">can also</b> create <b class=\"s k\">a frustrating situation</b> where we believe we are doing what is right, but what we are doing is not being interpreted in the way in which it was meant. This miscommunication can lead to problems.",
+ "B": "In a <b class=\"s k\">multicultural setting</b>, <b class=\"s c\">however</b>, where words, gestures, beliefs, and views may have different meanings, this rule has an <b class=\"s k\">unintended result</b>; it can send a message that my culture is better than yours.",
+ "C": "<b class=\"s d\">This rule</b> makes sense on some level; if we treat others as well as we want to be treated, we will be treated well in return. This rule works well in a <b class=\"s k\">monocultural setting</b>, where everyone is working within the same cultural framework.",
+ "note": "",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>the golden rule</em>을 (C) <em>This rule</em>이 지시어로 받고, 단일 문화에서는 잘 통한다고 말한다"
+  ],
+  [
+   "B",
+   "<span class=\"nb\">(C)의</span> <em>monocultural</em>에 (B) <em>multicultural, however</em>가 대조로 맞선다 — 의도치 않은 결과"
+  ],
+  [
+   "A",
+   "<span class=\"nb\">(B)의</span> 첫 번째 부작용에 (A) <em>It can also create</em>가 두 번째 부작용을 추가한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "however = 반대(대조)",
+   "d": "monocultural ↔ multicultural. 대조되는 짝이 보이면 바로 이어 붙인다."
+  },
+  {
+   "t": "also = 추가형",
+   "d": "also가 있는 단락 앞에는 같은 종류의 내용(첫 번째 부작용)이 먼저 있어야 한다."
+  },
+  {
+   "t": "접두사 mono- / multi-",
+   "d": "mono- = 하나의, multi- = 여럿의. 단일 문화 / 다문화."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "37번, 글의 순서 문제예요. 2021년 고1 9월 모의고사고, 정답은 5번이에요. C, B, A 순서예요. 황금률과 다문화를 다룬 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "the golden rule",
+   "tip": "the golden rule을 받는 지시어는?",
+   "say": "주어진 글이에요. 다른 문화를 존중하고 아는 방법은 the golden rule, 황금률을 다시 살펴보는 데서 시작한대요. 황금률은 내가 대접받고 싶은 대로 남을 대하라는 말이에요. 이 규칙을 받는 단락을 찾아봐요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "This rule",
+    "monocultural setting"
+   ],
+   "say": "첫 번째는 C예요. This rule, 이 규칙은 어느 정도 일리가 있대요. 주어진 글의 the golden rule을 this로 받은 거예요. 남을 잘 대하면 나도 잘 대접받으니까요. 그리고 이 규칙은 monocultural setting, 모두가 같은 문화 안에 있는 단일 문화 환경에서는 잘 통한다고 해요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "B",
+   "hl": [
+    "multicultural setting",
+    "however",
+    "unintended result"
+   ],
+   "say": "두 번째는 B예요. In a multicultural setting, however, 그러나 다문화 환경에서는 말이나 몸짓의 의미가 다를 수 있어서 이 규칙이 unintended result, 의도하지 않은 결과를 낳는대요. C의 단일 문화와 B의 다문화가 대조를 이루죠. 내 문화가 더 낫다는 메시지를 줄 수 있다는 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "can also",
+    "a frustrating situation"
+   ],
+   "say": "마지막은 A예요. It can also create, 그것은 또한 만들 수 있다고 하죠. also가 있으니 앞에 부작용이 하나 먼저 나와야 해요. B의 의도치 않은 결과에 이어서 a frustrating situation, 답답한 상황이라는 두 번째 부작용을 더해요. 옳은 일을 한다고 믿는데 상대는 다르게 받아들이는 상황이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "however = 반대(대조)",
+     "d": "monocultural ↔ multicultural. 대조되는 짝이 보이면 바로 이어 붙인다."
+    },
+    {
+     "t": "also = 추가형",
+     "d": "also가 있는 단락 앞에는 같은 종류의 내용(첫 번째 부작용)이 먼저 있어야 한다."
+    },
+    {
+     "t": "접두사 mono- / multi-",
+     "d": "mono- = 하나의, multi- = 여럿의. 단일 문화 / 다문화."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, however는 대조의 연결어예요. 단일 문화와 다문화처럼 대조되는 짝을 찾으세요. 둘째, also가 있으면 앞에 같은 종류의 내용이 먼저 있어야 해요. 셋째, mono는 하나, multi는 여럿이라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 황금률을 This rule로 받는 C, however로 다문화의 문제를 말하는 B, also로 부작용을 더하는 A. 그래서 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

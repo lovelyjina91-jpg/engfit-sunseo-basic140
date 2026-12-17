@@ -1,0 +1,77 @@
+{
+ "no": 96,
+ "type": "insert",
+ "src": "2021 고1 11월",
+ "ans": 5,
+ "given": "But after this brief moment of rest, the pendulum swings back again and therefore part of the total energy is then given in the form of kinetic energy.",
+ "passage": "In general, kinetic energy is the energy associated with motion, while potential energy represents the energy which is \"stored\" in a physical system. Moreover, the total energy is always conserved. ( ① ) But while the total energy remains unchanged, the kinetic and potential parts of the total energy can change all the time. ( ② ) Imagine, for example, a pendulum which swings back and forth. ( ③ ) When it swings, it sweeps out an arc and then slows down as it comes closer to its highest point, where the pendulum does not move at all. ( ④ ) So at this point, the energy is completely given in terms of potential energy. ( ⑤ ) So as the pendulum swings, kinetic and potential energy constantly change into each other.",
+ "note": "* pendulum: 추(錘)  ** arc: 호(弧)",
+ "chain": [
+  "주어진 문장의 this brief moment of rest: 앞에 추가 '잠깐 멈춘 순간'이 나와야 한다",
+  "⑤ 앞: 최고점에서 추가 멈춤 → 에너지가 완전히 potential energy(위치 에너지)",
+  "⑤ 뒤: 다시 kinetic energy(운동 에너지)가 생겨야 '서로 바뀐다'는 결론이 나온다 → 그래서 ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "this + 명사 = 바로 앞 내용을 가리킴",
+   "d": "this brief moment of rest(이 짧은 멈춤) = 앞의 '추가 전혀 움직이지 않는 최고점'."
+  },
+  {
+   "t": "But = 반대 전환",
+   "d": "'완전히 위치 에너지'(멈춤)에서 '다시 운동 에너지'(움직임)로 바뀐다."
+  },
+  {
+   "t": "kinetic / potential energy",
+   "d": "kinetic 운동 에너지, potential 위치 에너지. 둘의 합(총에너지)은 보존된다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "96번, 문장 삽입 문제예요. 2021년 고1 11월 모의고사고, 정답은 5번이에요. 과학 지문이지만 단서만 잡으면 쉬워요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "But after [[this brief moment of rest]], the pendulum swings back again and therefore part of the total energy is then given in the form of [[kinetic energy]].",
+   "why": "[[this brief moment of rest]] → 앞에 추가 '멈춘 순간'이 있어야 해요 / 멈춤 뒤 다시 움직임 = 운동 에너지",
+   "say": "주어진 문장이에요. 하지만 이 짧은 멈춤 뒤에 추는 다시 흔들리고, 총에너지의 일부가 운동 에너지가 된다. 단서는 this brief moment of rest, 이 짧은 멈춤이에요. this가 있으니까 바로 앞에 추가 멈췄다는 이야기가 있어야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "When it swings, it sweeps out an arc and then slows down as it comes closer to its highest point, where the pendulum [[does not move at all]]. ( ④ ) So at this point, [[the energy is completely given in terms of potential energy]]. ##( ⑤ )##",
+   "why": "멈춤(does not move at all) → 이 지점에서 에너지는 '완전히 위치 에너지'",
+   "say": "지문을 보세요. 추는 최고점에 가까워지면서 느려지고, 그 지점에서 전혀 움직이지 않는다. 그래서 이 지점에서 에너지는 완전히 위치 에너지다. 4번 자리도 멈춤 뒤지만, 4번 다음 문장이 아직 멈춘 지점 이야기를 하니까 4번에 넣으면 흐름이 끊겨요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## {{So}} as the pendulum swings, [[kinetic and potential energy constantly change into each other]].",
+   "why": "위치 에너지 → 다시 운동 에너지, 그래서(So) 둘이 서로 바뀐다는 결론!",
+   "say": "5번 뒤는 결론이에요. So, 그래서 추가 흔들리면서 운동 에너지와 위치 에너지는 끊임없이 서로 바뀐다. 위치 에너지가 다시 운동 에너지로 바뀌는 주어진 문장이 앞에 있어야 서로 바뀐다는 결론이 나와요. 정답은 5번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "this + 명사 = 바로 앞 내용을 가리킴",
+     "d": "this brief moment of rest(이 짧은 멈춤) = 앞의 '추가 전혀 움직이지 않는 최고점'."
+    },
+    {
+     "t": "But = 반대 전환",
+     "d": "'완전히 위치 에너지'(멈춤)에서 '다시 운동 에너지'(움직임)로 바뀐다."
+    },
+    {
+     "t": "kinetic / potential energy",
+     "d": "kinetic 운동 에너지, potential 위치 에너지. 둘의 합(총에너지)은 보존된다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, this 더하기 명사는 바로 앞 내용을 가리켜요. 이 짧은 멈춤은 앞의 최고점이에요. 둘째, But은 반대 전환이에요. 멈춤에서 다시 움직임으로 바뀌죠. 셋째, kinetic energy는 운동 에너지, potential energy는 위치 에너지예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 멈춰서 완전히 위치 에너지, 주어진 문장은 다시 운동 에너지, 그리고 5번 뒤는 둘이 서로 바뀐다는 결론이에요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

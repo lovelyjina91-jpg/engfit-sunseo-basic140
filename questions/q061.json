@@ -1,0 +1,77 @@
+{
+ "no": 61,
+ "type": "insert",
+ "src": "2017 고1 9월",
+ "ans": 5,
+ "given": "So skin cells, hair cells, and nail cells no longer produce new cells.",
+ "passage": "Do hair and fingernails continue to grow after a person dies? The short answer is no, though it may not seem that way to the casual observer. ( ① ) That’s because after death, the human body dehydrates, causing the skin to shrink, or become smaller. ( ② ) This shrinking exposes the parts of the nails and hair that were once under the skin, causing them to appear longer than before. ( ③ ) Typically, fingernails grow about 0.1 millimeters a day, but in order to grow, they need glucose — a simple sugar that helps to power the body. ( ④ ) Once the body dies, there’s no more glucose. ( ⑤ ) Moreover, a complex hormonal regulation directs the growth of hair and nails, none of which is possible once a person dies.",
+ "note": "* dehydrate: 수분이 빠지다",
+ "chain": [
+  "주어진 문장의 So(그래서): 앞에 '세포를 못 만드는 원인'이 와야 한다",
+  "⑤ 앞: 몸이 죽으면 글루코오스가 더 이상 없다 (원인)",
+  "⑤ 뒤: Moreover로 두 번째 이유(호르몬 조절)를 추가 → 그래서 ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "So = 인과형 연결어 (원인 → 결과)",
+   "d": "So 앞에는 원인, 뒤에는 결과. 글루코오스가 없다 → 그래서 세포를 못 만든다."
+  },
+  {
+   "t": "Moreover = 추가형 연결어",
+   "d": "같은 방향의 이유를 하나 더 보탤 때. 첫 번째 이유가 끝난 뒤에 온다."
+  },
+  {
+   "t": "재진술: no more ↔ no longer",
+   "d": "no more glucose와 no longer produce. '더 이상 ~않다'가 짝을 이룬다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "61번, 문장 삽입 문제예요. 2017년 고1 9월 모의고사고, 정답은 5번이에요. 죽은 뒤에도 머리카락과 손톱이 자랄까, 라는 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{So}} skin cells, hair cells, and nail cells [[no longer produce]] new cells.",
+   "why": "{{So}} → 앞에 원인이 있어야! / [[no longer produce]] → 왜 더 이상 못 만들까?",
+   "say": "주어진 문장은, 그래서 피부 세포, 머리카락 세포, 손톱 세포는 더 이상 새 세포를 만들지 않는다, 예요. 단서는 So, 그래서. 결과를 말하는 연결어니까, 앞에는 왜 세포를 못 만드는지 그 원인이 나와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "Typically, fingernails grow about 0.1 millimeters a day, but in order to grow, they [[need glucose]] ... ( ④ ) Once the body dies, there’s [[no more glucose]]. ##( ⑤ )##",
+   "why": "⑤ 앞: 자라려면 글루코오스 필요 → 죽으면 글루코오스가 없다 = 원인!",
+   "say": "지문을 보세요. 손톱은 하루에 0.1밀리미터쯤 자라는데, 자라려면 glucose, 글루코오스라는 당분이 필요해요. 그런데 몸이 죽으면 there is no more glucose, 글루코오스가 더 이상 없어요. 바로 이게 세포를 못 만드는 원인이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## {{Moreover}}, a complex hormonal regulation directs the growth of hair and nails, none of which is possible once a person dies.",
+   "why": "{{Moreover}} → 이유를 하나 더 추가! 첫 번째 이유와 결과가 끝난 뒤에 와요",
+   "say": "5번 뒤는 Moreover, 게다가. 호르몬 조절도 사람이 죽으면 불가능하다며 이유를 하나 더 보태요. 그러니까 글루코오스가 없다, 그래서 세포를 못 만든다, 게다가 호르몬도 멈춘다. 이 순서가 가장 자연스러워요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "So = 인과형 연결어 (원인 → 결과)",
+     "d": "So 앞에는 원인, 뒤에는 결과. 글루코오스가 없다 → 그래서 세포를 못 만든다."
+    },
+    {
+     "t": "Moreover = 추가형 연결어",
+     "d": "같은 방향의 이유를 하나 더 보탤 때. 첫 번째 이유가 끝난 뒤에 온다."
+    },
+    {
+     "t": "재진술: no more ↔ no longer",
+     "d": "no more glucose와 no longer produce. '더 이상 ~않다'가 짝을 이룬다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, So는 인과형 연결어예요. 앞은 원인, 뒤는 결과. 둘째, Moreover는 추가형 연결어로 같은 방향의 이유를 하나 더 보태요. 셋째, no more와 no longer는 둘 다 더 이상 아니다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 글루코오스가 없다는 원인 뒤에 So 결과 문장이 오고, Moreover가 이유를 하나 더 보태요. 정답은 5번이에요. 오늘도 수고했어요!"
+  }
+ ]
+}

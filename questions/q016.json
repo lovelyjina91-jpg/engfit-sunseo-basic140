@@ -1,0 +1,104 @@
+{
+ "no": 16,
+ "type": "order",
+ "src": "2018 고1 11월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "Ethical and moral systems are different for every culture. According to cultural relativism, all of these systems are equally valid, and <b class=\"s k\">no system is better than another</b>.",
+ "A": "There exists an inherent <b class=\"s k\">logical inconsistency</b> in cultural relativism, <b class=\"s c\">however</b>. If one accepts the idea that there is no right or wrong, then there exists no way to make judgments in the first place. To deal with this inconsistency, cultural relativism creates <b class=\"s k\">\"tolerance.\"</b>",
+ "B": "The basis of cultural relativism is the notion that <b class=\"s k\">no true standards of good and evil actually exist</b>. Therefore, judging whether something is right or wrong is based on individual societies' beliefs, and any moral or ethical opinions are affected by an individual's cultural perspective.",
+ "C": "<b class=\"s c\">However</b>, with <b class=\"s k\">tolerance</b> comes intolerance, which means that tolerance must imply some sort of ultimate good. Thus, tolerance also goes against the very notion of cultural relativism, and the boundaries of logic make cultural relativism impossible.",
+ "note": "* tolerance: 관용",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>no system is better</em>를 (B)가 <em>no true standards ~ exist</em>로 재진술하며 근거를 편다"
+  ],
+  [
+   "A",
+   "(A) <em>however</em> — 문화상대주의의 <em>logical inconsistency</em>(모순)를 지적하며 흐름을 꺾는다"
+  ],
+  [
+   "C",
+   "(A) 끝에 소개된 <em>tolerance</em>를 (C) <em>However, with tolerance ~</em>가 이어받아 반박을 완성한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "재진술: 같은 뜻 다른 말",
+   "d": "no system is better = no true standards exist. 우열이 없다는 뜻."
+  },
+  {
+   "t": "문장 중간의 however",
+   "d": "logical inconsistency ~, however. 위치가 어디든 흐름을 꺾어요."
+  },
+  {
+   "t": "앞 단락 끝 → 다음 단락 첫머리",
+   "d": "A 끝의 tolerance를 C가 with tolerance로 이어받아요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "16번, 글의 순서 문제예요. 2018년 고1 11월 모의고사고, 정답은 2번이에요. B, A, C 순서입니다. 문화 상대주의를 비판하는 글이에요. 단서를 차근차근 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "no system is better than another",
+   "tip": "같은 뜻을 다른 말로 한 단락은?",
+   "say": "주어진 글이에요. 윤리와 도덕 체계는 문화마다 다르대요. 문화 상대주의에 따르면 모든 체계가 똑같이 타당하고, no system is better than another, 어떤 체계도 다른 것보다 낫지 않대요. 이 말을 기억하세요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "no true standards of good and evil actually exist"
+   ],
+   "say": "첫 번째는 B예요. 문화 상대주의의 바탕은 no true standards of good and evil actually exist, 선과 악의 진짜 기준은 없다는 생각이래요. 주어진 글의 어떤 체계도 더 낫지 않다는 말을 다른 말로 다시 설명한 재진술이에요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "logical inconsistency",
+    "however",
+    "tolerance"
+   ],
+   "say": "두 번째는 A예요. logical inconsistency in cultural relativism, however, 하지만 문화 상대주의에는 논리적 모순이 있대요. however가 문장 중간에 있지만 흐름을 확 꺾죠. 옳고 그름이 없다면 판단할 방법도 없으니까요. 그래서 tolerance, 관용이라는 걸 만든대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "However",
+    "with tolerance"
+   ],
+   "say": "마지막은 C예요. However, with tolerance comes intolerance, 하지만 관용에는 불관용이 따라온대요. A의 맨 끝에서 소개된 tolerance를 C가 바로 이어받아 반박하죠. 결국 문화 상대주의는 논리적으로 불가능하다고 결론 내려요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "재진술: 같은 뜻 다른 말",
+     "d": "no system is better = no true standards exist. 우열이 없다는 뜻."
+    },
+    {
+     "t": "문장 중간의 however",
+     "d": "logical inconsistency ~, however. 위치가 어디든 흐름을 꺾어요."
+    },
+    {
+     "t": "앞 단락 끝 → 다음 단락 첫머리",
+     "d": "A 끝의 tolerance를 C가 with tolerance로 이어받아요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 같은 뜻을 다른 말로 바꾼 재진술을 찾으세요. 둘째, however는 문장 중간에 있어도 흐름을 꺾는 역접이에요. 셋째, 앞 단락 끝에 나온 새 개념은 다음 단락 첫머리에서 이어받아요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 주어진 글을 재진술한 B, however로 모순을 지적하는 A, 관용을 이어받아 반박하는 C. 그래서 정답은 2번이에요. 어려운 글인데 잘했어요!"
+  }
+ ]
+}

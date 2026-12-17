@@ -1,0 +1,76 @@
+{
+ "no": 133,
+ "type": "irrel",
+ "src": "2022 고1 3월",
+ "ans": 4,
+ "passage": "Who hasn’t used a cup of coffee to help themselves stay awake while studying? Mild stimulants commonly found in tea, coffee, or sodas possibly make you more attentive and, thus, better able to remember. ① However, you should know that stimulants are as likely to have negative effects on memory as they are to be beneficial. ② Even if they could improve performance at some level, the ideal doses are currently unknown. ③ If you are wide awake and well-rested, mild stimulation from caffeine can do little to further improve your memory performance. ④ In contrast, many studies have shown that drinking tea is healthier than drinking coffee. ⑤ Indeed, if you have too much of a stimulant, you will become nervous, find it difficult to sleep, and your memory performance will suffer.",
+ "note": "*stimulant: 자극제 **dose: 복용량",
+ "chain": [
+  "주제: 자극제(카페인)는 기억력에 이로운 만큼 부정적인 영향을 줄 수도 있다",
+  "①②③⑤: However 부정적 영향 가능 · 이상적 복용량은 모름 · 잘 쉬었으면 효과가 거의 없음 · Indeed 너무 많으면 기억력이 떨어짐",
+  "④: In contrast, 차가 커피보다 건강에 좋다 → 기억력이 아니라 '건강' 비교. 주제와 무관"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환, 주제 등장",
+   "d": "앞(자극제는 기억에 도움) → ① However, 부정적일 수도. 반전 뒤가 글의 진짜 주제."
+  },
+  {
+   "t": "as likely to A as to B",
+   "d": "B할 가능성만큼 A할 가능성도 있다. 이로운 만큼 해로울 수도 있다는 뜻."
+  },
+  {
+   "t": "In contrast로 시작해도 무관할 수 있다",
+   "d": "연결어는 그럴듯해도 차와 커피의 건강 비교는 '기억력'이라는 핵심어와 무관."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "133번, 무관한 문장 문제예요. 2022년 고1 3월 모의고사고, 정답은 4번이에요. 주제부터 잡아 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Who hasn’t used a cup of coffee to help themselves stay awake while studying? Mild stimulants commonly found in tea, coffee, or sodas possibly make you more attentive and, thus, better able to remember. ① {{However}}, [[you should know that stimulants are as likely to have negative effects on memory]] as they are to be beneficial.",
+   "why": "주제: 자극제는 [[기억력에 부정적 영향]]을 줄 수도 있다",
+   "say": "공부할 때 깨어 있으려고 커피 한 잔 마셔 본 적 있죠? 차, 커피, 탄산음료 속 가벼운 자극제는 주의력을 높여 기억을 도울 수 있어요. 그런데 1번 However, 하지만 자극제는 기억력에 이로운 만큼 부정적인 영향도 줄 수 있다는 걸 알아야 해요. 반전 뒤의 이 문장이 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② Even if they could improve performance at some level, [[the ideal doses are currently unknown]]. ③ If you are wide awake and well-rested, mild stimulation from caffeine [[can do little to further improve your memory performance]]. ... ⑤ {{Indeed}}, if you have too much of a stimulant, ... [[your memory performance will suffer]].",
+   "why": "② 적정량을 모름 · ③ 효과 거의 없음 · ⑤ Indeed 너무 많으면 기억력 저하 → 모두 ‘기억력’의 한계",
+   "say": "2번, 어느 정도 도움이 된다 해도 이상적인 양은 아직 몰라요. 3번, 이미 잘 쉬어서 정신이 맑다면 카페인이 기억력을 더 높여 주지 못해요. 5번 Indeed, 실제로 자극제를 너무 많이 먹으면 예민해지고 잠을 못 자서 기억력이 떨어져요. 모두 memory, 기억력 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ {{In contrast}}, many studies have shown that [[drinking tea is healthier than drinking coffee]].##",
+   "why": "기억력이 아니라 차와 커피의 ‘건강’ 비교 → 주제 이탈",
+   "say": "그런데 4번은 In contrast, 반면에 많은 연구에서 차가 커피보다 건강에 좋다고 밝혀졌다는 내용이에요. 차와 커피라는 소재는 첫 문장에 나왔지만, 자극제가 기억력에 주는 영향과는 관계가 없어요. 건강 비교로 빠진 문장이죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환, 주제 등장",
+     "d": "앞(자극제는 기억에 도움) → ① However, 부정적일 수도. 반전 뒤가 글의 진짜 주제."
+    },
+    {
+     "t": "as likely to A as to B",
+     "d": "B할 가능성만큼 A할 가능성도 있다. 이로운 만큼 해로울 수도 있다는 뜻."
+    },
+    {
+     "t": "In contrast로 시작해도 무관할 수 있다",
+     "d": "연결어는 그럴듯해도 차와 커피의 건강 비교는 '기억력'이라는 핵심어와 무관."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However로 반전되는 곳에 진짜 주제가 있어요. 둘째, as likely to A as to B는 B만큼 A할 가능성도 있다는 뜻이에요. 셋째, In contrast로 시작해도 핵심어와 상관없으면 무관한 문장이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 자극제와 기억력의 관계를 말하는 글에서, 4번만 차와 커피의 건강 비교로 빠졌어요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

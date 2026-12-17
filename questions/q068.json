@@ -1,0 +1,77 @@
+{
+ "no": 68,
+ "type": "insert",
+ "src": "2018 고1 6월",
+ "ans": 5,
+ "given": "Yet libraries must still provide quietness for study and reading, because many of our students want a quiet study environment.",
+ "passage": "Acoustic concerns in school libraries are much more important and complex today than they were in the past. ( ① ) Years ago, before electronic resources were such a vital part of the library environment, we had only to deal with noise produced by people. ( ② ) Today, the widespread use of computers, printers, and other equipment has added machine noise. ( ③ ) People noise has also increased, because group work and instruction are essential parts of the learning process. ( ④ ) So, the modern school library is no longer the quiet zone it once was. ( ⑤ ) Considering this need for library surroundings, it is important to design spaces where unwanted noise can be eliminated or at least kept to a minimum.",
+ "note": "* acoustic: 소리의",
+ "chain": [
+  "⑤ 앞: 요즘 학교 도서관은 더 이상 조용한 곳이 아니다 (no longer the quiet zone)",
+  "주어진 문장: Yet, 그래도 조용함을 제공해야 한다 · 학생들이 조용한 환경을 원한다",
+  "⑤ 뒤: this need = 학생들이 조용한 환경을 원하는 것 → ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "Yet = 양보·반대 (그래도)",
+   "d": "시끄러워졌다(X) → 그래도 조용해야 한다(Y). still과 함께 '그럼에도'의 느낌."
+  },
+  {
+   "t": "this + 명사 = 앞 내용을 한 단어로",
+   "d": "this need는 주어진 문장의 students want a quiet study environment."
+  },
+  {
+   "t": "어휘: eliminate / at least",
+   "d": "eliminate 제거하다, at least 적어도, kept to a minimum 최소한으로 유지되는."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "68번, 문장 삽입 문제예요. 2018년 고1 6월 모의고사고, 정답은 5번이에요. 학교 도서관의 소음 문제에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Yet}} libraries [[must still provide quietness]] for study and reading, because many of our students [[want a quiet study environment]].",
+   "why": "{{Yet}} → 앞은 '시끄럽다', 뒤는 '그래도 조용해야'! / [[want]] → 학생들의 바람",
+   "say": "주어진 문장은, 그래도 도서관은 공부와 독서를 위해 여전히 조용함을 제공해야 한다, 많은 학생이 조용한 공부 환경을 원하기 때문이다, 예요. 단서는 Yet, 그래도. 앞에는 반대로 도서관이 시끄러워졌다는 이야기가 와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "Today, the widespread use of computers, printers ... has added machine noise. ( ③ ) People noise has also increased ... ( ④ ) So, the modern school library is [[no longer the quiet zone]] it once was. ##( ⑤ )##",
+   "why": "⑤ 앞: 기계 소음 + 사람 소음 → 도서관은 더 이상 조용하지 않다",
+   "say": "지문을 보세요. 요즘은 컴퓨터, 프린터 같은 기계 소음이 더해졌고, 모둠 활동 때문에 사람 소음도 늘었어요. 그래서 4번 뒤에서, 요즘 학교 도서관은 더 이상 예전처럼 조용한 곳이 아니다, 라고 정리해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## Considering {{this need}} for library surroundings, it is important to design spaces where unwanted noise can be eliminated ...",
+   "why": "{{this need}} = 학생들이 원하는 '조용한 환경'! 주어진 문장에만 나와요",
+   "say": "이제 5번 뒤를 보세요. Considering this need, 이 요구를 고려하면, 원치 않는 소음을 없애는 공간을 설계하는 게 중요하다. 이 요구가 무엇일까요? 앞 지문에는 요구가 없어요. 주어진 문장의 학생들이 조용한 환경을 원한다, 가 바로 this need예요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Yet = 양보·반대 (그래도)",
+     "d": "시끄러워졌다(X) → 그래도 조용해야 한다(Y). still과 함께 '그럼에도'의 느낌."
+    },
+    {
+     "t": "this + 명사 = 앞 내용을 한 단어로",
+     "d": "this need는 주어진 문장의 students want a quiet study environment."
+    },
+    {
+     "t": "어휘: eliminate / at least",
+     "d": "eliminate 제거하다, at least 적어도, kept to a minimum 최소한으로 유지되는."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Yet은 그래도라는 뜻으로 앞과 반대되는 내용을 이어요. 둘째, this 더하기 명사는 앞 내용을 한 단어로 받아요. this need는 조용한 환경을 원하는 학생들의 요구예요. 셋째, eliminate는 제거하다예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 시끄러워진 도서관, 5번에 그래도 조용해야 한다는 문장, 그리고 this need가 그 요구를 받아요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

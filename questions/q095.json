@@ -1,0 +1,77 @@
+{
+ "no": 95,
+ "type": "insert",
+ "src": "2021 고1 11월",
+ "ans": 4,
+ "given": "Worse, some are contaminated with other substances and contain ingredients not listed on the label.",
+ "passage": "According to top nutrition experts, most nutrients are better absorbed and used by the body when consumed from a whole food instead of a supplement. ( ① ) However, many people feel the need to take pills, powders, and supplements in an attempt to obtain nutrients and fill the gaps in their diets. ( ② ) We hope these will give us more energy, prevent us from catching a cold in the winter, or improve our skin and hair. ( ③ ) But in reality, the large majority of supplements are artificial and may not even be completely absorbed by your body. ( ④ ) For example, a recent investigative report found heavy metals in 40 percent of 134 brands of protein powders on the market. ( ⑤ ) With little control and regulation, taking supplements is a gamble and often costly.",
+ "note": "* contaminate: 오염시키다  ** supplement: 보충제",
+ "chain": [
+  "주어진 문장의 Worse(더 나쁜 것은): 앞에 보충제의 '나쁜 점'이 이미 나와야 한다",
+  "④ 앞: not even be completely absorbed (흡수도 안 될 수 있다 — 첫 번째 문제)",
+  "④ 뒤: For example, heavy metals = 오염(contaminated)의 예 → 그래서 ④번"
+ ],
+ "notes": [
+  {
+   "t": "Worse = 추가형(더 나쁜 점 추가)",
+   "d": "Worse가 오면 앞에 이미 나쁜 점이 하나 있고, 더 심한 문제를 덧붙인다."
+  },
+  {
+   "t": "For example = 예시형",
+   "d": "예시는 바로 앞 문장을 받쳐 준다. heavy metals(중금속)는 contaminated(오염)의 예."
+  },
+  {
+   "t": "some = some supplements",
+   "d": "some은 앞의 supplements 중 일부. 대명사가 가리킬 명사가 앞에 있어야 한다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "95번, 문장 삽입 문제예요. 2021년 고1 11월 모의고사고, 정답은 4번이에요. 주어진 문장의 첫 단어에 주목해 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Worse}}, {{some}} are [[contaminated]] with other substances and contain [[ingredients not listed on the label]].",
+   "why": "{{Worse}} → 앞에 이미 '나쁜 점'이 있어야 해요 / {{some}} = 보충제 중 일부",
+   "say": "주어진 문장이에요. 더 나쁜 것은, 어떤 것들은 다른 물질로 오염되어 있고 라벨에 없는 성분도 들어 있다. 단서는 Worse, 더 나쁜 것은이에요. 이 말이 오려면 앞에 나쁜 점이 하나 이미 나와 있어야 해요. 그리고 some은 보충제 중 일부를 가리켜요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "We hope these will give us more energy ... ( ③ ) But in reality, the large majority of supplements are artificial and may [[not even be completely absorbed by your body]]. ##( ④ )##",
+   "why": "④ 앞: 첫 번째 나쁜 점 — 몸에 완전히 흡수되지도 않는다",
+   "say": "지문을 볼게요. 우리는 보충제가 힘을 주고 감기도 막아 주길 바라요. 하지만 실제로는 대부분 인공적이고, 몸에 완전히 흡수되지 않을 수도 있다. 여기서 처음으로 나쁜 점이 나왔어요. 그러니 Worse로 더 나쁜 점을 덧붙이기 딱 좋은 자리예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## {{For example}}, a recent investigative report found [[heavy metals]] in 40 percent of 134 brands of protein powders on the market.",
+   "why": "[[heavy metals]] 중금속 = 오염의 예! 앞에 '오염' 이야기가 있어야 해요",
+   "say": "4번 뒤를 보세요. For example, 예를 들어, 단백질 분말 브랜드의 40퍼센트에서 중금속이 발견됐다. 중금속은 흡수 문제가 아니라 오염의 예예요. 그러니 이 앞에 오염 이야기, 즉 주어진 문장이 있어야 해요. 정답은 4번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Worse = 추가형(더 나쁜 점 추가)",
+     "d": "Worse가 오면 앞에 이미 나쁜 점이 하나 있고, 더 심한 문제를 덧붙인다."
+    },
+    {
+     "t": "For example = 예시형",
+     "d": "예시는 바로 앞 문장을 받쳐 준다. heavy metals(중금속)는 contaminated(오염)의 예."
+    },
+    {
+     "t": "some = some supplements",
+     "d": "some은 앞의 supplements 중 일부. 대명사가 가리킬 명사가 앞에 있어야 한다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Worse는 더 나쁜 점을 추가할 때 써요. 앞에 나쁜 점이 이미 있어야 해요. 둘째, For example은 바로 앞 문장의 예시예요. 중금속은 오염의 예죠. 셋째, some은 앞의 보충제 중 일부를 가리켜요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리해요. 4번 앞에는 흡수가 안 된다는 첫 번째 문제, 그 뒤에 Worse로 오염 문제를 더하고, 다음에 중금속 예시가 와요. 정답은 4번이에요. 오늘도 잘했어요!"
+  }
+ ]
+}

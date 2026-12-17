@@ -1,0 +1,77 @@
+{
+ "no": 67,
+ "type": "insert",
+ "src": "2018 고1 6월",
+ "ans": 4,
+ "given": "Dinosaurs, however, did once live.",
+ "passage": "When I was very young, I had a difficulty telling the difference between dinosaurs and dragons. ( ① ) But there is a significant difference between them. ( ② ) Dragons appear in Greek myths, legends about England's King Arthur, Chinese New Year parades, and in many tales throughout human history. ( ③ ) But even if they feature in stories created today, they have always been the products of the human imagination and never existed. ( ④ ) They walked the earth for a very long time, even if human beings never saw them. ( ⑤ ) They existed around 200 million years ago, and we know about them because their bones have been preserved as fossils.",
+ "note": "",
+ "chain": [
+  "④ 앞: 용은 상상의 산물이고 never existed(존재한 적 없다)",
+  "주어진 문장: however, 공룡은 실제로 살았다 (용 → 공룡으로 전환)",
+  "④ 뒤: They walked the earth의 They = 공룡 → ④번"
+ ],
+ "notes": [
+  {
+   "t": "however = 반대 전환",
+   "d": "존재한 적 없다(용) → 실제로 살았다(공룡). 정반대 내용이 맞닿는 곳."
+  },
+  {
+   "t": "대명사 They가 가리키는 대상 바꾸기",
+   "d": "④ 앞 they는 용, ④ 뒤 They는 공룡. 대상이 바뀌려면 새 명사가 먼저 나와야 한다."
+  },
+  {
+   "t": "강조의 do: did once live",
+   "d": "did + 동사원형 = 정말로 ~했다. never existed와 강하게 대조된다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "67번, 문장 삽입 문제예요. 2018년 고1 6월 모의고사고, 정답은 4번이에요. 공룡과 용의 차이에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "[[Dinosaurs]], {{however}}, [[did once live]].",
+   "why": "{{however}} → 앞과 반대! / [[did once live]] → 공룡은 정말로 살았다",
+   "say": "주어진 문장은, 그러나 공룡은 한때 실제로 살았다, 예요. 단서는 however, 그러나. 앞에는 반대로 존재하지 않았다는 이야기가 나와야 해요. 그리고 did once live의 did는 강조예요. 정말로 살았다는 뜻이죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "Dragons appear in Greek myths, legends about England's King Arthur ... ( ③ ) But even if {{they}} feature in stories created today, {{they}} have always been the products of the human imagination and [[never existed]]. ##( ④ )##",
+   "why": "④ 앞: 용은 상상의 산물 — 존재한 적 없다",
+   "say": "지문을 보세요. 용은 그리스 신화, 아서왕 전설, 중국 새해 행렬 등 여러 이야기에 나와요. 하지만 용은 늘 인간 상상의 산물이었고, never existed, 한 번도 존재한 적이 없어요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## {{They}} [[walked the earth]] for a very long time, even if human beings never saw them. ( ⑤ ) {{They}} existed around 200 million years ago ...",
+   "why": "{{They}} = 공룡! 용은 존재하지 않았으니 지구를 걸어 다닐 수 없어요",
+   "say": "그런데 4번 뒤는 They walked the earth, 그들은 아주 오랫동안 지구 위를 걸어 다녔다, 예요. 존재하지 않는 용이 지구를 걸었을 리 없죠. 이 They는 공룡이에요. 그래서 4번에 공룡 이야기를 시작하는 주어진 문장이 들어가야 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "however = 반대 전환",
+     "d": "존재한 적 없다(용) → 실제로 살았다(공룡). 정반대 내용이 맞닿는 곳."
+    },
+    {
+     "t": "대명사 They가 가리키는 대상 바꾸기",
+     "d": "④ 앞 they는 용, ④ 뒤 They는 공룡. 대상이 바뀌려면 새 명사가 먼저 나와야 한다."
+    },
+    {
+     "t": "강조의 do: did once live",
+     "d": "did + 동사원형 = 정말로 ~했다. never existed와 강하게 대조된다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, however는 반대 전환이에요. 존재하지 않았다와 실제로 살았다가 맞닿는 곳을 찾으세요. 둘째, 대명사 They가 가리키는 대상이 바뀌면 그 앞에 새 명사가 있어야 해요. 셋째, did 더하기 동사원형은 정말로 했다는 강조예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 4번 앞은 존재한 적 없는 용, 4번 뒤는 지구를 걸었던 공룡이에요. however 문장이 대상을 공룡으로 바꿔 줘요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

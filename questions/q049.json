@@ -1,0 +1,108 @@
+{
+ "no": 49,
+ "type": "order",
+ "src": "2023 고1 3월",
+ "ans": 4,
+ "order": "C - A - B",
+ "given": "In the Old Stone Age, <b class=\"s k\">small bands of 20 to 60 people</b> wandered from place to place in search of food. Once people began farming, they could <b class=\"s k\">settle down</b> near their farms.",
+ "A": "While <b class=\"s k\">some workers grew crops, others built new houses</b> and made tools. Village dwellers also learned to <b class=\"s k\">work together</b> to do a task faster.",
+ "B": "<b class=\"s c\">For example</b>, toolmakers could share the work of making stone axes and knives. <b class=\"s k\">By working together</b>, they could make more tools in the same amount of time.",
+ "C": "<b class=\"s c\">As a result</b>, towns and villages <b class=\"s k\">grew larger</b>. Living in communities allowed people to organize themselves more efficiently. They could <b class=\"s k\">divide up the work</b> of producing food and other things they needed.",
+ "note": "* dweller: 거주자",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>settle down</em> 뒤에 (C) <em>As a result, towns and villages grew larger</em>가 결과로 이어진다"
+  ],
+  [
+   "A",
+   "(C)의 <em>divide up the work</em>를 (A) <em>some workers grew crops, others built ~</em>가 구체적으로 보여준다 — G→S"
+  ],
+  [
+   "B",
+   "(A)의 <em>work together</em>를 (B) <em>For example ~ By working together</em>가 예시로 받는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "As a result = 인과형",
+   "d": "정착(원인) → 마을이 커짐(결과). 결과 앞에는 원인이 먼저 있어야 한다."
+  },
+  {
+   "t": "일반 → 구체 (G-S)",
+   "d": "divide up the work → 누구는 농사, 누구는 집짓기. 넓은 말 다음에 구체적 모습."
+  },
+  {
+   "t": "some ~, others ...",
+   "d": "어떤 사람들은 ~하고, 다른 사람들은 ...한다. 나누어 설명하는 구문."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "49번, 글의 순서 문제예요. 2023년 고1 3월 모의고사고, 정답은 4번이에요. C, A, B 순서예요. 정착 생활과 분업의 시작을 다룬 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": [
+    "small bands of 20 to 60 people",
+    "settle down"
+   ],
+   "tip": "정착하고 나서 생긴 일은?",
+   "say": "주어진 글이에요. 구석기 시대에는 small bands of 20 to 60 people, 20명에서 60명의 작은 무리가 먹을 것을 찾아 떠돌아다녔대요. 하지만 농사를 시작하면서 settle down, 농장 근처에 정착할 수 있게 됐어요. 정착한 결과가 다음에 나올 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "As a result",
+    "grew larger",
+    "divide up the work"
+   ],
+   "say": "첫 번째는 C예요. As a result, 그 결과 마을이 grew larger, 더 커졌대요. 주어진 글의 정착 다음에 오는 결과예요. 작은 무리가 큰 마을로 바뀐 거죠. 함께 살면서 일을 효율적으로 조직하고 divide up the work, 일을 나눌 수 있었다고 해요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "some workers grew crops, others built new houses",
+    "work together"
+   ],
+   "say": "두 번째는 A예요. some workers grew crops, others built new houses, 어떤 사람은 농사를 짓고, 다른 사람들은 집을 짓고 도구를 만들었대요. C의 divide up the work, 일을 나눈다는 말을 구체적으로 보여 주죠. 그리고 마을 사람들은 work together, 함께 일하는 법도 배웠대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "B",
+   "hl": [
+    "For example",
+    "By working together"
+   ],
+   "say": "마지막은 B예요. For example, 예를 들어 도구 만드는 사람들은 돌도끼와 칼 만드는 일을 나눠 할 수 있었대요. A의 work together를 예로 보여 주는 거예요. By working together, 함께 일해서 같은 시간에 더 많은 도구를 만들 수 있었다고 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "As a result = 인과형",
+     "d": "정착(원인) → 마을이 커짐(결과). 결과 앞에는 원인이 먼저 있어야 한다."
+    },
+    {
+     "t": "일반 → 구체 (G-S)",
+     "d": "divide up the work → 누구는 농사, 누구는 집짓기. 넓은 말 다음에 구체적 모습."
+    },
+    {
+     "t": "some ~, others ...",
+     "d": "어떤 사람들은 ~하고, 다른 사람들은 ...한다. 나누어 설명하는 구문."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, As a result는 원인 다음에 결과를 잇는 인과형 연결어예요. 둘째, 일을 나눈다는 넓은 말 다음에 누가 무엇을 하는지 구체적인 모습이 와요. 셋째, some과 others는 어떤 사람들은, 다른 사람들은 하고 나눠서 설명하는 구문이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 정착의 결과 C, 일을 나누는 모습 A, 함께 일하는 예시 B. 그래서 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

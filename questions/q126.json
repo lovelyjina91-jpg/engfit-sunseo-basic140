@@ -1,0 +1,76 @@
+{
+ "no": 126,
+ "type": "irrel",
+ "src": "2020 고1 6월",
+ "ans": 4,
+ "passage": "Given the widespread use of emoticons in electronic communication, an important question is whether they help Internet users to understand emotions in online communication. ① Emoticons, particularly character-based ones, are much more ambiguous relative to face-to-face cues and may end up being interpreted very differently by different users. ② Nonetheless, research indicates that they are useful tools in online text-based communication. ③ One study of 137 instant messaging users revealed that emoticons allowed users to correctly understand the level and direction of emotion, attitude, and attention expression and that emoticons were a definite advantage in non-verbal communication. ④ In fact, there have been few studies on the relationships between verbal and nonverbal communication. ⑤ Similarly, another study showed that emoticons were useful in strengthening the intensity of a verbal message, as well as in the expression of sarcasm.",
+ "note": "*ambiguous: 모호한 **verbal: 언어적인 ***sarcasm: 풍자",
+ "chain": [
+  "주제: 이모티콘은 온라인 의사소통에서 감정을 이해하는 데 유용한 도구다",
+  "①②③⑤: 이모티콘은 모호할 수 있지만 · Nonetheless 유용하다는 연구 · 137명 연구 · Similarly 또 다른 연구",
+  "④: 언어적·비언어적 의사소통의 관계에 관한 연구는 거의 없다 → 이모티콘의 유용성과 무관"
+ ],
+ "notes": [
+  {
+   "t": "Nonetheless = 양보(그럼에도 불구하고)",
+   "d": "① 이모티콘은 모호하다 → ② Nonetheless, 유용하다. 뒤가 글쓴이의 진짜 주장."
+  },
+  {
+   "t": "Similarly = 추가형(마찬가지로)",
+   "d": "⑤ Similarly는 같은 방향의 내용을 더한다. ③의 연구 결과와 이어진다."
+  },
+  {
+   "t": "In fact로 시작해도 무관할 수 있다",
+   "d": "연결어만 그럴듯하고 내용(연구 부족)이 주제(이모티콘의 유용성)와 다르면 정답."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "126번, 무관한 문장 문제예요. 2020년 고1 6월 모의고사고, 정답은 4번이에요. 주제부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Given the widespread use of [[emoticons]] in electronic communication, an important question is whether they help Internet users to understand emotions in online communication. ① Emoticons ... are much more ambiguous ... ② {{Nonetheless}}, research indicates that [[they are useful tools in online text-based communication]].",
+   "why": "주제: [[이모티콘]]은 온라인 의사소통에서 [[유용한 도구]]다",
+   "say": "이모티콘이 널리 쓰이니까, 이모티콘이 온라인에서 감정을 이해하는 데 도움이 되는지가 중요한 질문이라고 해요. 1번, 이모티콘은 얼굴을 보고 하는 대화보다 훨씬 모호할 수 있어요. 2번 Nonetheless, 그럼에도 불구하고 연구에 따르면 이모티콘은 유용한 도구예요. 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "③ One study of 137 instant messaging users revealed that [[emoticons allowed users to correctly understand]] the level and direction of emotion ... ⑤ {{Similarly}}, another study showed that [[emoticons were useful]] in strengthening the intensity of a verbal message ...",
+   "why": "③ 한 연구: 감정을 정확히 이해 · ⑤ Similarly 또 다른 연구: 유용 → 주제를 뒷받침",
+   "say": "3번, 137명을 대상으로 한 연구에서 이모티콘 덕분에 감정과 태도를 정확하게 이해할 수 있었대요. 5번 Similarly, 마찬가지로 또 다른 연구도 이모티콘이 메시지의 강도를 높이고 풍자를 표현하는 데 유용하다는 걸 보여 줬어요. 3번과 5번이 연구 결과로 나란히 이어지죠."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ In fact, there have been [[few studies on the relationships between verbal and nonverbal communication]].##",
+   "why": "이모티콘 이야기가 사라지고 ‘연구가 거의 없다’ → 주제 이탈",
+   "say": "그런데 4번은 In fact, 사실 언어적 의사소통과 비언어적 의사소통의 관계에 관한 연구는 거의 없었다는 내용이에요. 이모티콘이라는 핵심어가 사라졌고, 이모티콘이 유용하다는 연구 결과들과도 맞지 않아요. 3번과 5번의 연구 이야기 사이를 끊는 문장이죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Nonetheless = 양보(그럼에도 불구하고)",
+     "d": "① 이모티콘은 모호하다 → ② Nonetheless, 유용하다. 뒤가 글쓴이의 진짜 주장."
+    },
+    {
+     "t": "Similarly = 추가형(마찬가지로)",
+     "d": "⑤ Similarly는 같은 방향의 내용을 더한다. ③의 연구 결과와 이어진다."
+    },
+    {
+     "t": "In fact로 시작해도 무관할 수 있다",
+     "d": "연결어만 그럴듯하고 내용(연구 부족)이 주제(이모티콘의 유용성)와 다르면 정답."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Nonetheless는 그럼에도 불구하고, 그 뒤가 진짜 주장이에요. 둘째, Similarly는 마찬가지로, 같은 방향의 내용을 더해요. 셋째, In fact로 시작해도 내용이 주제와 다르면 무관한 문장이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 이모티콘이 유용하다는 연구들 사이에, 4번만 연구가 부족하다는 엉뚱한 말이 들어갔어요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

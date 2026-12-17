@@ -1,0 +1,76 @@
+{
+ "no": 131,
+ "type": "irrel",
+ "src": "2021 고1 9월",
+ "ans": 4,
+ "passage": "The Zeigarnik effect is commonly referred to as the tendency of the subconscious mind to remind you of a task that is incomplete until that task is complete. Bluma Zeigarnik was a Lithuanian psychologist who wrote in the 1920s about the effects of leaving tasks incomplete. ① She noticed the effect while watching waiters serve in a restaurant. ② The waiters would remember an order, however complicated, until the order was complete, but they would later find it difficult to remember the order. ③ Zeigarnik did further studies giving both adults and children puzzles to complete then interrupting them during some of the tasks. ④ They developed cooperation skills after finishing tasks by putting the puzzles together. ⑤ The results showed that both adults and children remembered the tasks that hadn’t been completed because of the interruptions better than the ones that had been completed.",
+ "note": "",
+ "chain": [
+  "주제: 자이가르닉 효과 — 끝나지 않은 일을 더 잘 기억하는 경향",
+  "①②③⑤: 식당 웨이터 관찰 · 주문이 끝날 때까지만 기억 · 퍼즐 도중 방해하는 실험 · 끝내지 못한 과업을 더 잘 기억",
+  "④: 퍼즐을 맞추며 협동 기술을 발달시켰다 → 기억과 무관. ⑤ The results는 ③ 실험의 결과로 이어져야 함"
+ ],
+ "notes": [
+  {
+   "t": "The results = 앞 실험의 결과",
+   "d": "⑤ The results는 ③ further studies의 결과. ④가 끼면 실험 → 결과 연결이 끊긴다."
+  },
+  {
+   "t": "같은 소재, 다른 주제 = 함정",
+   "d": "puzzles, tasks는 같지만 ④는 '협동 기술'. 미완성 과업의 기억과 무관."
+  },
+  {
+   "t": "however + 형용사 = 아무리 ~하더라도",
+   "d": "② an order, however complicated = 주문이 아무리 복잡하더라도."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "131번, 무관한 문장 문제예요. 2021년 고1 9월 모의고사고, 정답은 4번이에요. 주제부터 잡아 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "The Zeigarnik effect is commonly referred to as the tendency of the subconscious mind to [[remind you of a task that is incomplete]] until that task is complete. Bluma Zeigarnik was a Lithuanian psychologist who wrote in the 1920s about [[the effects of leaving tasks incomplete]].",
+   "why": "주제: 자이가르닉 효과 = [[끝나지 않은 일]]을 계속 떠올리는 경향",
+   "say": "자이가르닉 효과는 끝나지 않은 일을 끝날 때까지 계속 떠올리게 하는 마음의 경향이에요. Bluma Zeigarnik는 1920년대에 the effects of leaving tasks incomplete, 일을 끝내지 않은 채 두는 것의 효과에 대해 쓴 심리학자예요. 미완성 과업과 기억, 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "① She noticed the effect while watching waiters serve in a restaurant. ② The waiters would [[remember an order]], however complicated, [[until the order was complete]] ... ③ Zeigarnik did [[further studies]] giving both adults and children puzzles to complete then interrupting them ... ⑤ {{The results}} showed that both adults and children [[remembered the tasks that hadn’t been completed]] ...",
+   "why": "① 웨이터 관찰 → ③ 퍼즐 실험 → ⑤ The results: 끝내지 못한 과업을 더 잘 기억",
+   "say": "1번, 그녀는 식당 웨이터들을 보다가 이 효과를 알아챘어요. 2번, 웨이터들은 주문이 아무리 복잡해도 끝날 때까지는 기억했지만, 끝나고 나면 기억하기 어려워했죠. 3번, 그래서 어른과 아이들에게 퍼즐을 주고 중간에 방해하는 실험을 했어요. 5번 The results, 그 결과 방해받아 끝내지 못한 과업을 더 잘 기억했어요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ They developed [[cooperation skills]] after finishing tasks by putting the puzzles together.##",
+   "why": "‘협동 기술’ 이야기 → 미완성 과업의 기억과 무관. ③ 실험과 ⑤ 결과 사이를 끊는다",
+   "say": "그런데 4번은 퍼즐을 함께 맞추며 과업을 끝낸 뒤 협동 기술을 길렀다는 내용이에요. 퍼즐이라는 소재는 같지만, 끝나지 않은 일을 더 잘 기억한다는 주제와는 관계가 없어요. 3번 실험 바로 뒤에 5번 The results가 와야 자연스럽죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "The results = 앞 실험의 결과",
+     "d": "⑤ The results는 ③ further studies의 결과. ④가 끼면 실험 → 결과 연결이 끊긴다."
+    },
+    {
+     "t": "같은 소재, 다른 주제 = 함정",
+     "d": "puzzles, tasks는 같지만 ④는 '협동 기술'. 미완성 과업의 기억과 무관."
+    },
+    {
+     "t": "however + 형용사 = 아무리 ~하더라도",
+     "d": "② an order, however complicated = 주문이 아무리 복잡하더라도."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, The results는 바로 앞 실험의 결과예요. 둘째, 같은 소재라도 다른 주제면 무관한 문장이에요. 셋째, however 더하기 형용사는 아무리 하더라도라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 실험, 5번 그 결과로 바로 이어져야 하는데, 4번 협동 기술 이야기가 끼어들었어요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

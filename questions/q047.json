@@ -1,0 +1,106 @@
+{
+ "no": 47,
+ "type": "order",
+ "src": "2022 고1 11월",
+ "ans": 3,
+ "order": "B - C - A",
+ "given": "Things are changing. It has been reported that <b class=\"s k\">42 percent of jobs in Canada</b> are at risk, and <b class=\"s k\">62 percent of jobs in America</b> will be in danger due to advances in automation.",
+ "A": "<b class=\"s c\">However</b>, <b class=\"s k\">what's difficult to automate</b> is the ability to creatively solve problems. Whereas workers in \"doing\" roles can be replaced by robots, the role of creatively solving problems is more dependent on an irreplaceable individual.",
+ "B": "You might say that <b class=\"s k\">the numbers</b> seem a bit unrealistic, but the threat is real. One fast food franchise has a robot that can flip a burger in ten seconds. <b class=\"s k\">It is just a simple task</b> but the robot could replace an entire crew.",
+ "C": "<b class=\"s k\">Highly skilled jobs are also at risk</b>. A supercomputer, for instance, can suggest available treatments for specific illnesses in an automated way, drawing on the body of medical research and data on diseases.",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>42 percent · 62 percent</em>를 (B) <em>the numbers</em>가 한 단어로 되받는다 — 재진술"
+  ],
+  [
+   "C",
+   "(B)의 단순 업무 사례에 (C) <em>Highly skilled jobs are also at risk</em>가 고숙련 직종까지 덧붙인다"
+  ],
+  [
+   "A",
+   "(B)+(C)가 보여준 자동화의 위협을 (A) <em>However, what's difficult to automate</em>가 뒤집는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "재진술: 숫자 → the numbers",
+   "d": "구체적 수치를 한 단어로 묶어 받는다. 한 단어 축약."
+  },
+  {
+   "t": "also = 추가형",
+   "d": "단순 업무도 위험 + 전문직도 위험. also 앞에 같은 종류가 먼저 온다."
+  },
+  {
+   "t": "However는 흐름을 뒤집는다",
+   "d": "위협(B, C) 다음에 대안(A). 뒤집는 단락은 보통 끝에 온다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "47번, 글의 순서 문제예요. 2022년 고1 11월 모의고사고, 정답은 3번이에요. B, C, A 순서예요. 자동화와 일자리에 관한 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": [
+    "42 percent of jobs in Canada",
+    "62 percent of jobs in America"
+   ],
+   "tip": "두 숫자를 한 단어로 받는 곳",
+   "say": "주어진 글이에요. 세상이 변하고 있대요. 자동화 때문에 캐나다 일자리의 42퍼센트, 미국 일자리의 62퍼센트가 위험하다는 보고가 있다고 해요. 숫자 두 개가 나왔죠. 이 숫자를 받는 단락을 찾아봐요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "the numbers",
+    "It is just a simple task"
+   ],
+   "say": "첫 번째는 B예요. the numbers, 그 숫자들이 좀 비현실적으로 보일 수 있지만 위협은 진짜래요. 주어진 글의 두 숫자를 한 단어로 받은 재진술이에요. 한 패스트푸드점에는 10초 만에 햄버거를 뒤집는 로봇이 있대요. It is just a simple task, 단순한 일이지만 직원 전체를 대신할 수 있죠."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "C",
+   "hl": [
+    "Highly skilled jobs are also at risk"
+   ],
+   "say": "두 번째는 C예요. Highly skilled jobs are also at risk, 고도로 숙련된 직업도 위험하대요. also가 있으니 앞에 다른 위험한 일자리가 먼저 나와야 해요. B의 단순한 일에 이어 전문직까지 덧붙이는 거예요. 슈퍼컴퓨터가 병에 맞는 치료법을 자동으로 제안할 수 있대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "However",
+    "what's difficult to automate"
+   ],
+   "say": "마지막은 A예요. However, 하지만 자동화하기 어려운 것이 있대요. 바로 창의적으로 문제를 해결하는 능력이에요. B와 C가 보여 준 자동화의 위협을 However로 뒤집는 거예요. 로봇이 단순한 일은 대신해도, 창의적인 문제 해결은 대체할 수 없는 사람에게 달려 있다고 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "재진술: 숫자 → the numbers",
+     "d": "구체적 수치를 한 단어로 묶어 받는다. 한 단어 축약."
+    },
+    {
+     "t": "also = 추가형",
+     "d": "단순 업무도 위험 + 전문직도 위험. also 앞에 같은 종류가 먼저 온다."
+    },
+    {
+     "t": "However는 흐름을 뒤집는다",
+     "d": "위협(B, C) 다음에 대안(A). 뒤집는 단락은 보통 끝에 온다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 구체적인 숫자를 the numbers로 묶어 받는 재진술이에요. 둘째, also가 있으면 앞에 같은 종류의 내용이 먼저 있어야 해요. 셋째, However는 앞의 흐름을 뒤집어서 보통 마지막에 와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 숫자를 받는 B, also로 전문직까지 넓히는 C, However로 창의력을 말하는 A. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

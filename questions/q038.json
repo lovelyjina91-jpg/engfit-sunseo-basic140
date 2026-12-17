@@ -1,0 +1,103 @@
+{
+ "no": 38,
+ "type": "order",
+ "src": "2021 고1 9월",
+ "ans": 4,
+ "order": "C - A - B",
+ "given": "In a study, a researcher pretending to be a volunteer surveyed a California neighborhood, asking residents if they would allow <b class=\"s k\">a large sign</b> reading \"Drive Carefully\" to be displayed on their front lawns.",
+ "A": "<b class=\"s k\">The reason that they agreed</b> was this: two weeks earlier, these residents had been asked by another volunteer to make a small commitment to display <b class=\"s k\">a tiny sign</b> that read \"Be a Safe Driver\" in their windows.",
+ "B": "Since it was <b class=\"s d\">such a small and simple request</b>, nearly all of them agreed. The astonishing result was that the initial small commitment deeply influenced their willingness to accept the much larger request two weeks later.",
+ "C": "To help them understand what it would look like, the volunteer showed his participants a picture of <b class=\"s k\">the large sign</b> blocking the view of a beautiful house. Naturally, most people refused, but in one particular group, <b class=\"s k\">an incredible 76 percent actually approved</b>.",
+ "note": "",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>a large sign</em>을 (C) <em>the large sign</em>이 관사로 받고, 76%가 수락했다는 놀라운 결과를 던진다"
+  ],
+  [
+   "A",
+   "<span class=\"nb\">(C)의</span> 결과를 (A) <em>The reason that they agreed</em>가 설명한다 — 2주 전의 작은 표지판"
+  ],
+  [
+   "B",
+   "<span class=\"nb\">(A)의</span> <em>a tiny sign</em>을 (B) <em>such a small and simple request</em>가 지시어로 받아 결론을 맺는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "관사 a → the",
+   "d": "a large sign → the large sign. 처음 나온 것을 다시 말할 때 the를 쓴다."
+  },
+  {
+   "t": "결과 → 이유",
+   "d": "76퍼센트가 허락했다는 놀라운 결과 뒤에 The reason ~ 이 온다."
+  },
+  {
+   "t": "such a + 형용사 + 명사",
+   "d": "such a small and simple request = 앞의 a tiny sign 부탁."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "38번, 글의 순서 문제예요. 2021년 고1 9월 모의고사고, 정답은 4번이에요. C, A, B 순서예요. 작은 부탁이 큰 부탁을 부르는 실험 이야기예요."
+  },
+  {
+   "kind": "given",
+   "hl": "a large sign",
+   "tip": "a large sign이 the로 바뀌는 곳",
+   "say": "주어진 글이에요. 한 연구에서 자원봉사자인 척한 연구원이 캘리포니아 동네 주민들에게, 앞마당에 안전 운전이라고 적힌 a large sign, 큰 표지판을 세워도 되는지 물어봤대요. 처음 나왔으니 관사 a가 붙어 있어요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "the large sign",
+    "an incredible 76 percent actually approved"
+   ],
+   "say": "첫 번째는 C예요. 자원봉사자는 the large sign, 그 큰 표지판이 예쁜 집을 가리는 사진을 보여 줬어요. 주어진 글의 a large sign을 the로 다시 받았죠. 당연히 대부분 거절했지만, 한 집단에서는 놀랍게도 76퍼센트가 허락했대요. 왜 그랬을까요?"
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "The reason that they agreed",
+    "a tiny sign"
+   ],
+   "say": "두 번째는 A예요. The reason that they agreed, 그들이 동의한 이유가 바로 나와요. C의 놀라운 결과를 설명하는 거예요. 2주 전에 다른 자원봉사자가 창문에 a tiny sign, 아주 작은 표지판을 붙여 달라는 작은 부탁을 했었대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "B",
+   "hl": [
+    "such a small and simple request"
+   ],
+   "say": "마지막은 B예요. such a small and simple request, 그렇게 작고 간단한 부탁이라서 거의 모두 동의했대요. A의 a tiny sign을 such로 받은 거예요. 처음의 작은 약속이 2주 뒤 훨씬 큰 부탁을 받아들이는 데 큰 영향을 줬다는 결론이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "관사 a → the",
+     "d": "a large sign → the large sign. 처음 나온 것을 다시 말할 때 the를 쓴다."
+    },
+    {
+     "t": "결과 → 이유",
+     "d": "76퍼센트가 허락했다는 놀라운 결과 뒤에 The reason ~ 이 온다."
+    },
+    {
+     "t": "such a + 형용사 + 명사",
+     "d": "such a small and simple request = 앞의 a tiny sign 부탁."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, a large sign이 the large sign으로 바뀌는 관사의 변화를 보세요. 둘째, 놀라운 결과 뒤에는 The reason으로 이유가 와요. 셋째, such a small and simple request는 앞에 나온 작은 표지판 부탁을 가리켜요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. the large sign과 76퍼센트의 결과 C, 그 이유를 밝히는 A, 작은 부탁을 such로 받는 B. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

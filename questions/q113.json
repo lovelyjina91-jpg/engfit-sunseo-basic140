@@ -1,0 +1,76 @@
+{
+ "no": 113,
+ "type": "irrel",
+ "src": "2017 고1 3월",
+ "ans": 4,
+ "passage": "Today car sharing movements have appeared all over the world. In many cities, car sharing has made a strong impact on how city residents travel. ① Even in strong car-ownership cultures such as North America, car sharing has gained popularity. ② In the U.S. and Canada, membership in car sharing now exceeds one in five adults in many urban areas. ③ Strong influence on traffic jams and pollution can be felt from Toronto to New York, as each shared vehicle replaces around 10 personal cars. ④ The best thing about driverless cars is that people won’t need a license to operate them. ⑤ City governments with downtown areas struggling with traffic jams and lack of parking lots are driving the growing popularity of car sharing.",
+ "note": "",
+ "chain": [
+  "주제: 차량 공유(car sharing)가 도시 사람들의 이동 방식에 강한 영향을 주고 있다",
+  "①②③⑤: 북미에서도 인기 · 회원 수 · 교통 체증과 오염 감소 · 시 정부가 인기를 이끎 → 모두 차량 공유 이야기",
+  "④: 무인 자동차(driverless cars)는 면허가 필요 없다 → 같은 '자동차' 소재지만 차량 공유와 무관"
+ ],
+ "notes": [
+  {
+   "t": "주제문은 첫머리에서 찾는다",
+   "d": "car sharing has made a strong impact. 이 핵심어를 끝까지 들고 가며 문장을 검사한다."
+  },
+  {
+   "t": "같은 소재, 다른 주제 = 함정",
+   "d": "driverless cars도 '자동차'지만 차량 공유와는 다른 이야기. 소재가 비슷해도 주제가 다르면 무관."
+  },
+  {
+   "t": "exceed = 넘다, 초과하다",
+   "d": "membership exceeds one in five adults = 회원 수가 성인 5명 중 1명을 넘는다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "113번, 무관한 문장 문제예요. 2017년 고1 3월 모의고사고, 정답은 4번이에요. 먼저 글의 주제부터 잡아 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Today [[car sharing]] movements have appeared all over the world. In many cities, [[car sharing has made a strong impact]] on how city residents travel. ① Even in strong car-ownership cultures such as North America, [[car sharing]] has gained popularity. ...",
+   "why": "주제: [[car sharing]] 차량 공유가 도시의 이동 방식을 바꾸고 있다",
+   "say": "첫 두 문장을 보세요. 요즘 차량 공유 운동이 전 세계에 나타났고, 많은 도시에서 car sharing has made a strong impact, 차량 공유가 강한 영향을 주었다고 해요. 그러니까 이 글의 주제는 차량 공유예요. 1번도 차가 많은 북미에서조차 차량 공유가 인기를 얻었다고 이어 가죠."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② In the U.S. and Canada, [[membership in car sharing]] now exceeds one in five adults ... ③ Strong influence on traffic jams and pollution ..., as each [[shared vehicle]] replaces around 10 personal cars. ... ⑤ City governments ... are driving the growing popularity of [[car sharing]].",
+   "why": "②③⑤ 모두 [[car sharing]] 이야기 — 회원 수, 효과, 인기의 이유",
+   "say": "2번은 미국과 캐나다에서 차량 공유 회원이 성인 다섯 명 중 한 명을 넘었다는 내용이에요. 3번은 공유 차 한 대가 개인 차 약 열 대를 대신해서 교통 체증과 오염이 줄었다는 이야기고요. 5번은 교통 체증과 주차장 부족에 시달리는 시 정부가 차량 공유의 인기를 이끈다고 해요. 모두 주제와 딱 맞아요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ The best thing about [[driverless cars]] is that people won’t need a license to operate them.##",
+   "why": "[[driverless cars]] 무인 자동차 ≠ 차량 공유. ‘차’라는 소재만 같고 주제는 다르다!",
+   "say": "그런데 4번을 보세요. The best thing about driverless cars, 무인 자동차의 가장 좋은 점은 면허가 필요 없다는 것이다. 무인 자동차는 차량 공유와 상관없는 이야기예요. 자동차라는 소재만 같을 뿐 주제에서 벗어났죠. 이렇게 비슷한 단어로 속이는 문장이 무관한 문장의 대표 함정이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "주제문은 첫머리에서 찾는다",
+     "d": "car sharing has made a strong impact. 이 핵심어를 끝까지 들고 가며 문장을 검사한다."
+    },
+    {
+     "t": "같은 소재, 다른 주제 = 함정",
+     "d": "driverless cars도 '자동차'지만 차량 공유와는 다른 이야기. 소재가 비슷해도 주제가 다르면 무관."
+    },
+    {
+     "t": "exceed = 넘다, 초과하다",
+     "d": "membership exceeds one in five adults = 회원 수가 성인 5명 중 1명을 넘는다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 주제문은 글의 첫머리에서 찾고, 그 핵심어를 끝까지 들고 가요. 둘째, 같은 소재라도 다른 주제로 빠지면 무관한 문장이에요. 셋째, exceed는 넘다, 초과하다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 이 글은 처음부터 끝까지 차량 공유 이야기인데, 4번만 무인 자동차 이야기로 빠졌어요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

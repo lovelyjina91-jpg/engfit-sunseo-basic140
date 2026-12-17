@@ -1,0 +1,76 @@
+{
+ "no": 124,
+ "type": "irrel",
+ "src": "2019 고1 11월",
+ "ans": 3,
+ "passage": "Training and conditioning for baseball focuses on developing strength, power, speed, quickness and flexibility. ① Before the 1980s, strength training was not an important part of conditioning for a baseball player. ② People viewed baseball as a game of skill and technique rather than strength, and most managers and coaches saw strength training as something for bodybuilders, not baseball players. ③ Unlike more isolated bodybuilding exercises, athletic exercises train as many muscle groups and functions as possible at the same time. ④ They feared that weight lifting and building large muscles would cause players to lose flexibility and interfere with quickness and proper technique. ⑤ Today, though, experts understand the importance of strength training and have made it part of the game.",
+ "note": "",
+ "chain": [
+  "주제: 1980년대 이전에는 근력 운동이 야구 선수의 몸만들기에서 중요하지 않았다",
+  "①②④⑤: 근력 운동은 중요하지 않았음 · 보디빌더용이라 여김 · They(감독·코치)는 유연성을 잃을까 두려워함 · Today, though 지금은 중요성을 앎",
+  "③: 운동선수용 운동은 여러 근육을 동시에 훈련 → 과거의 인식 이야기가 아님. ④ They의 연결도 끊음"
+ ],
+ "notes": [
+  {
+   "t": "대명사 They가 가리키는 대상",
+   "d": "④ They = ② managers and coaches. ③이 끼면 They가 어색해진다."
+  },
+  {
+   "t": "과거 ↔ 현재: Before / Today",
+   "d": "Before the 1980s(과거 인식) → Today, though(현재). 시간 흐름 확인."
+  },
+  {
+   "t": "A rather than B = B라기보다 A",
+   "d": "a game of skill rather than strength = 힘보다는 기술의 경기."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "124번, 무관한 문장 문제예요. 2019년 고1 11월 모의고사고, 정답은 3번이에요. 주제부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Training and conditioning for baseball focuses on developing strength, power, speed, quickness and flexibility. ① [[Before the 1980s, strength training was not an important part of conditioning for a baseball player]].",
+   "why": "주제: 1980년대 이전엔 [[근력 운동]]이 야구에서 중요하지 않았다",
+   "say": "야구 훈련은 힘, 속도, 순발력, 유연성 등을 기르는 데 초점을 둬요. 1번이 핵심이에요. Before the 1980s, 1980년대 이전에는 근력 운동이 야구 선수의 몸만들기에서 중요한 부분이 아니었다. 이제 왜 그랬는지가 이어질 거예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② People viewed baseball as a game of skill and technique rather than strength, and [[most managers and coaches]] saw strength training as something for bodybuilders ... ④ {{They}} [[feared]] that weight lifting ... would cause players to lose flexibility ... ⑤ {{Today, though}}, experts understand the importance of strength training ...",
+   "why": "② 감독과 코치들 → ④ They 두려워했다 → ⑤ Today, though 지금은 다르다",
+   "say": "2번, 사람들은 야구를 힘보다 기술의 경기로 보았고, 대부분의 감독과 코치는 근력 운동을 보디빌더나 하는 것으로 여겼어요. 4번 They, 그들은 무거운 걸 들면 선수들이 유연성을 잃을까 봐 두려워했죠. 여기서 They는 2번의 감독과 코치예요. 5번 Today, though, 그런데 오늘날엔 전문가들이 근력 운동의 중요성을 알아요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##③ Unlike more isolated bodybuilding exercises, [[athletic exercises train as many muscle groups and functions as possible at the same time]].##",
+   "why": "운동 방식의 차이 설명 → 과거의 인식(왜 근력 운동을 안 했나)과 무관. ②와 ④ They 사이를 끊는다",
+   "say": "그런데 3번은 보디빌딩 운동과 달리 운동선수용 운동은 여러 근육을 한꺼번에 훈련한다는 설명이에요. bodybuilding이라는 단어는 2번과 같지만, 예전에 근력 운동을 왜 중요하게 여기지 않았는지와는 관계없는 이야기죠. 3번이 끼면 4번의 They가 누구인지도 헷갈려져요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "대명사 They가 가리키는 대상",
+     "d": "④ They = ② managers and coaches. ③이 끼면 They가 어색해진다."
+    },
+    {
+     "t": "과거 ↔ 현재: Before / Today",
+     "d": "Before the 1980s(과거 인식) → Today, though(현재). 시간 흐름 확인."
+    },
+    {
+     "t": "A rather than B = B라기보다 A",
+     "d": "a game of skill rather than strength = 힘보다는 기술의 경기."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 대명사 They가 가리키는 대상을 꼭 확인하세요. 여기선 감독과 코치예요. 둘째, Before와 Today, though로 과거와 현재를 대조해요. 셋째, A rather than B는 B라기보다 A라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 2번 감독과 코치, 4번 They가 바로 이어져야 하는데, 3번 운동 방식 설명이 끼어들었어요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

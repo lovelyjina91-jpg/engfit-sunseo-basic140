@@ -1,0 +1,77 @@
+{
+ "no": 107,
+ "type": "insert",
+ "src": "2023 고1 6월",
+ "ans": 2,
+ "given": "Yet we know that the face that stares back at us from the glass is not the same, cannot be the same, as it was 10 minutes ago.",
+ "passage": "Sometimes the pace of change is far slower. ( ① ) The face you saw reflected in your mirror this morning probably appeared no different from the face you saw the day before — or a week or a month ago. ( ② ) The proof is in your photo album: Look at a photograph taken of yourself 5 or 10 years ago and you see clear differences between the face in the snapshot and the face in your mirror. ( ③ ) If you lived in a world without mirrors for a year and then saw your reflection, you might be surprised by the change. ( ④ ) After an interval of 10 years without seeing yourself, you might not at first recognize the person peering from the mirror. ( ⑤ ) Even something as basic as our own face changes from moment to moment.",
+ "note": "* peer: 응시하다",
+ "chain": [
+  "주어진 문장의 Yet + not the same: 앞은 '달라 보이지 않는다', 뒤는 '사실 같지 않다'",
+  "② 앞: no different from the face you saw the day before (어제와 다르지 않아 보인다)",
+  "② 뒤: The proof(그 증거)는 사진 앨범 = 얼굴이 변한다는 주장의 증거 → 그래서 ②번"
+ ],
+ "notes": [
+  {
+   "t": "Yet = 반대 전환(그러나)",
+   "d": "no different(다르지 않다) → Yet ~ not the same(같지 않다). 정반대로 뒤집히는 자리."
+  },
+  {
+   "t": "The proof = 앞 주장의 증거",
+   "d": "The proof는 증명할 주장(얼굴이 변한다)이 바로 앞에 있어야 쓸 수 있다."
+  },
+  {
+   "t": "the glass = your mirror",
+   "d": "주어진 문장의 the glass는 앞의 mirror(거울)를 다른 말로 한 것이다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "107번, 문장 삽입 문제예요. 2023년 고1 6월 모의고사고, 정답은 2번이에요. no different와 not the same, 이 두 표현을 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Yet}} we know that [[the face that stares back at us from the glass is not the same]], cannot be the same, as it was 10 minutes ago.",
+   "why": "{{Yet}} + [[not the same]] → 앞에는 '다르지 않다'는 말이 있어야 해요",
+   "say": "주어진 문장이에요. 그러나 우리는 거울 속에서 우리를 쳐다보는 얼굴이 10분 전과 같지 않다는 걸 안다. Yet, 그러나와 not the same, 같지 않다가 단서예요. 그러니 앞에는 반대로 다르지 않다는 말이 와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 앞",
+   "text": "Sometimes the pace of change is far slower. ( ① ) [[The face you saw reflected in your mirror]] this morning probably appeared [[no different from the face you saw the day before]] — or a week or a month ago. ##( ② )##",
+   "why": "② 앞: no different 다르지 않아 보인다 ↔ Yet ~ not the same 같지 않다",
+   "say": "지문을 보세요. 오늘 아침 거울 속 얼굴은 아마 어제나 일주일 전 얼굴과 다르지 않아 보였을 것이다. no different, 다르지 않다. 주어진 문장의 not the same과 정반대예요. 그래서 이 뒤에 Yet 문장이 오면 딱 맞아요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 뒤",
+   "text": "##( ② )## {{The proof}} is in your photo album: Look at a photograph taken of yourself 5 or 10 years ago and you see [[clear differences]] ...",
+   "why": "{{The proof}} 그 증거 → 앞에 '얼굴이 변한다'는 주장이 있어야 해요",
+   "say": "2번 뒤를 보세요. The proof, 그 증거는 사진 앨범에 있다. 5년이나 10년 전 사진을 보면 차이가 확실히 보인다. 무엇의 증거일까요? 얼굴이 같지 않다는, 즉 변한다는 주장의 증거예요. 그 주장이 바로 주어진 문장이죠. 정답은 2번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Yet = 반대 전환(그러나)",
+     "d": "no different(다르지 않다) → Yet ~ not the same(같지 않다). 정반대로 뒤집히는 자리."
+    },
+    {
+     "t": "The proof = 앞 주장의 증거",
+     "d": "The proof는 증명할 주장(얼굴이 변한다)이 바로 앞에 있어야 쓸 수 있다."
+    },
+    {
+     "t": "the glass = your mirror",
+     "d": "주어진 문장의 the glass는 앞의 mirror(거울)를 다른 말로 한 것이다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Yet은 그러나, 정반대로 뒤집는 신호예요. 둘째, The proof는 앞에 증명할 주장이 있어야 써요. 셋째, the glass는 앞의 mirror를 다른 말로 한 재진술이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 2번 앞은 얼굴이 다르지 않아 보인다, 주어진 문장은 그래도 같지 않다, 2번 뒤는 그 증거예요. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

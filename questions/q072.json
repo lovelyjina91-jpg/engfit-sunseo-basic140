@@ -1,0 +1,77 @@
+{
+ "no": 72,
+ "type": "insert",
+ "src": "2018 고1 11월",
+ "ans": 3,
+ "given": "Such critics are usually unaware of the real nature of social science and of its special problems and basic limitations.",
+ "passage": "Some people believe that the social sciences are falling behind the natural sciences. ( ① ) They maintain that not only does social science have no exact laws, but it also has failed to eliminate great social evils such as racial discrimination, crime, poverty, and war. ( ② ) They suggest that social scientists have failed to accomplish what might reasonably have been expected of them. ( ③ ) For example, they forget that the solution to a social problem requires not only knowledge but also the ability to influence people. ( ④ ) Even if social scientists discover the procedures that could reasonably be followed to achieve social improvement, they are seldom in a position to control social action. ( ⑤ ) For that matter, even dictators find that there are limits to their power to change society.",
+ "note": "",
+ "chain": [
+  "③ 앞: 어떤 사람들은 사회 과학이 실패했다고 비판한다 = Such critics",
+  "주어진 문장: 그런 비판자들은 사회 과학의 한계를 모른다 (unaware)",
+  "③ 뒤: For example, they forget = '모른다'의 예시 → ③번"
+ ],
+ "notes": [
+  {
+   "t": "Such + 명사 = 앞 내용을 요약해 받음",
+   "d": "Such critics(그런 비판자들) = 앞에서 사회 과학을 비판한 Some people."
+  },
+  {
+   "t": "For example = 예시형 연결어",
+   "d": "일반 진술(한계를 모른다) 뒤에 구체 예시(잊고 있다)가 온다. 일반 → 구체."
+  },
+  {
+   "t": "not only A but also B",
+   "d": "A뿐만 아니라 B도. 지식뿐 아니라 사람을 움직이는 능력도 필요하다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "72번, 문장 삽입 문제예요. 2018년 고1 11월 모의고사고, 정답은 3번이에요. 사회 과학을 비판하는 사람들에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Such critics}} are usually [[unaware of]] the real nature of social science and of its special problems and basic limitations.",
+   "why": "{{Such critics}} → 앞에 '비판'이 있어야 / [[unaware of]] → 모른다! 뒤에 예시가 올 수 있어요",
+   "say": "주어진 문장은, 그런 비판자들은 대개 사회 과학의 진짜 본질과 특별한 문제, 기본적인 한계를 모른다, 예요. 단서는 Such critics, 그런 비판자들. 앞에 누군가 비판하는 내용이 있어야 해요. 그리고 unaware, 모른다는 말에 주목하세요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "Some people believe that the social sciences are falling behind ... ( ① ) They maintain that ... it also has failed to eliminate great social evils ... ( ② ) [[They suggest that social scientists have failed]] to accomplish what might reasonably have been expected of them. ##( ③ )##",
+   "why": "③ 앞: 사회 과학은 뒤처졌다, 실패했다 = 비판 → Such critics!",
+   "say": "지문을 보세요. 어떤 사람들은 사회 과학이 자연 과학에 뒤처졌다고 믿어요. 정확한 법칙도 없고, 범죄나 가난 같은 사회악도 없애지 못했다고 주장해요. 그리고 사회 과학자들이 기대만큼 해내지 못했다고 말해요. 모두 비판이죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## {{For example}}, [[they forget that]] the solution to a social problem requires not only knowledge but also the ability to influence people. ( ④ ) ...",
+   "why": "{{For example}} → '모른다(unaware)'의 구체적 예시 = 잊고 있다(forget)",
+   "say": "3번 뒤는 For example, 예를 들어, 그들은 사회 문제를 해결하려면 지식뿐 아니라 사람을 움직이는 능력도 필요하다는 걸 잊는다, 예요. 이건 비판자들이 무엇을 모르는지 보여 주는 예시예요. 그래서 모른다는 주어진 문장이 3번에 먼저 와야 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Such + 명사 = 앞 내용을 요약해 받음",
+     "d": "Such critics(그런 비판자들) = 앞에서 사회 과학을 비판한 Some people."
+    },
+    {
+     "t": "For example = 예시형 연결어",
+     "d": "일반 진술(한계를 모른다) 뒤에 구체 예시(잊고 있다)가 온다. 일반 → 구체."
+    },
+    {
+     "t": "not only A but also B",
+     "d": "A뿐만 아니라 B도. 지식뿐 아니라 사람을 움직이는 능력도 필요하다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Such 더하기 명사는 앞 내용을 요약해서 받아요. Such critics는 앞에서 비판한 사람들이에요. 둘째, For example은 예시형 연결어로 일반 진술 뒤에 구체적인 예가 와요. 셋째, not only A but also B는 A뿐만 아니라 B도예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞의 비판을 Such critics가 받고, 3번 뒤 For example이 그들이 모르는 것의 예를 들어요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

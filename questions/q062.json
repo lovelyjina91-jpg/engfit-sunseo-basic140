@@ -1,0 +1,77 @@
+{
+ "no": 62,
+ "type": "insert",
+ "src": "2017 고1 9월",
+ "ans": 3,
+ "given": "But as soon as he puts skis on his feet, it is as though he had to learn to walk all over again.",
+ "passage": "Reading is like skiing. When done well, when done by an expert, both reading and skiing are graceful, harmonious activities. When done by a beginner, both are awkward, frustrating, and slow. ( ① ) Learning to ski is one of the most embarrassing experiences an adult can undergo. ( ② ) After all, an adult has been walking for a long time; he knows where his feet are; he knows how to put one foot in front of the other in order to get somewhere. ( ③ ) He slips and slides, falls down, has trouble getting up, and generally looks — and feels — like a fool. ( ④ ) It is the same with reading. ( ⑤ ) Probably you have been reading for a long time, too, and starting to learn all over again would be humiliating.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 But: 앞은 '어른은 걷는 법을 잘 안다', 뒤는 '스키를 신으면 다시 배워야 한다'",
+  "③ 앞: he knows how to put one foot in front of the other (잘 걷는다)",
+  "③ 뒤: He slips and slides (미끄러지고 넘어진다) = 스키를 신은 뒤의 모습 → ③번"
+ ],
+ "notes": [
+  {
+   "t": "But = 반대 전환",
+   "d": "앞의 '잘한다'가 뒤에서 '못한다'로 뒤집힐 때 쓴다. 내용이 정반대로 바뀌는 틈을 찾자."
+  },
+  {
+   "t": "as soon as = ~하자마자",
+   "d": "as soon as he puts skis on = 스키를 신자마자. 시간의 순서를 알려 주는 단서."
+  },
+  {
+   "t": "as though + 과거 = 마치 ~처럼",
+   "d": "as though he had to learn = 마치 다시 배워야 하는 것처럼. 가정의 느낌."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "62번, 문장 삽입 문제예요. 2017년 고1 9월 모의고사고, 정답은 3번이에요. 읽기를 스키 타기에 비유한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{But}} [[as soon as he puts skis on his feet]], it is as though he had to [[learn to walk all over again]].",
+   "why": "{{But}} → 앞은 '잘 걷는다', 뒤는 '다시 배워야 한다'로 뒤집혀요",
+   "say": "주어진 문장은, 하지만 스키를 발에 신자마자, 마치 걷는 법을 처음부터 다시 배워야 하는 것 같다, 예요. 단서는 But, 하지만. 앞에는 반대로 잘 걷는다는 이야기가 있어야 해요. 그리고 he가 있으니 앞에 어른 한 명이 나와 있어야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "After all, an adult has been walking for a long time; he knows where his feet are; [[he knows how to put one foot]] in front of the other in order to get somewhere. ##( ③ )##",
+   "why": "③ 앞: 어른은 오래 걸어 왔고, 발을 어떻게 놓는지 잘 안다",
+   "say": "지문을 보세요. 어른은 오랫동안 걸어 왔다. 자기 발이 어디 있는지 알고, 한 발을 다른 발 앞에 어떻게 놓는지도 안다. 걷기는 아주 잘한다는 이야기죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## [[He slips and slides]], falls down, has trouble getting up, and generally looks — and feels — like a fool. ( ④ ) It is the same with reading.",
+   "why": "③ 뒤: 미끄러지고 넘어진다 = 스키 신은 뒤의 모습! 이 사이가 But 자리",
+   "say": "그런데 3번 뒤에서는 갑자기 미끄러지고, 넘어지고, 일어나지도 못하고, 바보처럼 보인다고 해요. 잘 걷던 사람이 왜 갑자기 넘어질까요? 스키를 신었기 때문이죠. 그래서 그 사이에 But 문장이 꼭 필요해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "But = 반대 전환",
+     "d": "앞의 '잘한다'가 뒤에서 '못한다'로 뒤집힐 때 쓴다. 내용이 정반대로 바뀌는 틈을 찾자."
+    },
+    {
+     "t": "as soon as = ~하자마자",
+     "d": "as soon as he puts skis on = 스키를 신자마자. 시간의 순서를 알려 주는 단서."
+    },
+    {
+     "t": "as though + 과거 = 마치 ~처럼",
+     "d": "as though he had to learn = 마치 다시 배워야 하는 것처럼. 가정의 느낌."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, But은 반대 전환이에요. 잘한다가 못한다로 뒤집히는 틈을 찾으세요. 둘째, as soon as는 하자마자라는 뜻이에요. 셋째, as though 뒤에 과거형이 오면 마치 그런 것처럼이라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞은 걷기를 잘하는 어른, 3번 뒤는 미끄러지는 스키 초보예요. 그 사이를 But 문장이 이어 줘요. 글쓴이는 읽기도 마찬가지라서, 오래 해 왔어도 처음부터 다시 배우는 건 창피할 수 있다고 말해요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

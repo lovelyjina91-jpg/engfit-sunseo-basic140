@@ -1,0 +1,104 @@
+{
+ "no": 4,
+ "type": "order",
+ "src": "2017 고1 6월",
+ "ans": 3,
+ "order": "B - C - A",
+ "given": "One of the most essential decisions any of us can make is <b class=\"s k\">how we invest our time</b>.",
+ "A": "<b class=\"s d\">During this period</b>, people worked for more than eighty hours a week in factories. But there were some who spent their few precious free hours reading books or getting involved in politics instead of following the majority into the pubs.",
+ "B": "Of course, <b class=\"s k\">how we invest time</b> is not our decision alone to make. Many factors determine what we should do either because we are members of the human race, or because we belong to a certain culture and society.",
+ "C": "<b class=\"s c\">Nevertheless</b>, there is room for personal choice, and control over time is to a certain extent in our hands. Even in the most oppressive decades of <b class=\"s k\">the Industrial Revolution</b>, people didn't give up their free will when it came to time.",
+ "note": "* oppressive: 억압적인",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>how we invest our time</em>을 (B)가 그대로 재진술하며 이어간다"
+  ],
+  [
+   "C",
+   "(C) <em>Nevertheless</em> — 그럼에도 개인 선택의 여지가 있다고 반박한다"
+  ],
+  [
+   "A",
+   "(C)의 <em>the Industrial Revolution</em>을 (A)가 <em>During this period</em>로 받는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "재진술: 같은 말 반복",
+   "d": "how we invest our time이 B에서 그대로 다시 나와요. 바로 이어진다는 신호."
+  },
+  {
+   "t": "Nevertheless = 양보",
+   "d": "그럼에도 불구하고. 앞 내용을 인정하면서 반대 의견을 말해요."
+  },
+  {
+   "t": "this + 명사 = 앞에 나온 것",
+   "d": "this period = the Industrial Revolution. 가리킬 대상 뒤에 와요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "4번, 글의 순서 문제예요. 2017년 고1 6월 모의고사고, 정답은 3번이에요. B, C, A 순서입니다. 시간을 어떻게 쓰느냐에 대한 글이에요. 하나씩 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "how we invest our time",
+   "tip": "같은 말이 반복되는 단락을 찾아요",
+   "say": "주어진 글이에요. 우리가 내릴 수 있는 가장 중요한 결정 중 하나가 how we invest our time, 시간을 어떻게 투자하느냐래요. 이 표현을 꼭 기억하세요. 다음 단락에서 똑같은 말이 다시 나오거든요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "how we invest time",
+    "not our decision alone"
+   ],
+   "say": "첫 번째는 B예요. Of course, how we invest time, 주어진 글의 말이 거의 그대로 나오죠. 물론 시간을 어떻게 쓸지는 not our decision alone, 우리 혼자 정하는 게 아니래요. 사회나 문화 같은 여러 요인이 영향을 준다는 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "C",
+   "hl": [
+    "Nevertheless",
+    "there is room for personal choice",
+    "the Industrial Revolution"
+   ],
+   "say": "두 번째는 C예요. Nevertheless, 그럼에도 불구하고로 시작하죠. B에서 우리 혼자 정할 수 없다고 했는데, 그래도 there is room for personal choice, 개인이 선택할 여지는 있다고 받아쳐요. 그리고 마지막에 the Industrial Revolution, 산업혁명 이야기가 나와요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "During this period"
+   ],
+   "say": "마지막은 A예요. During this period, 이 시기 동안이라고 시작해요. 이 시기가 언제일까요? 바로 C의 산업혁명이에요. 사람들은 일주일에 80시간 넘게 일했지만, 그 귀한 자유 시간에 책을 읽는 사람도 있었대요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "재진술: 같은 말 반복",
+     "d": "how we invest our time이 B에서 그대로 다시 나와요. 바로 이어진다는 신호."
+    },
+    {
+     "t": "Nevertheless = 양보",
+     "d": "그럼에도 불구하고. 앞 내용을 인정하면서 반대 의견을 말해요."
+    },
+    {
+     "t": "this + 명사 = 앞에 나온 것",
+     "d": "this period = the Industrial Revolution. 가리킬 대상 뒤에 와요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 앞 글의 표현이 그대로 반복되면 바로 이어지는 단락이에요. 둘째, Nevertheless는 앞 내용을 인정하면서 반대 의견을 말하는 양보의 연결어예요. 셋째, this period처럼 this와 명사가 오면 앞에서 가리키는 대상을 찾으세요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 같은 말을 반복하는 B, Nevertheless로 받아치는 C, 산업혁명을 this period로 받는 A. 그래서 정답은 3번이에요. 수고 많았어요!"
+  }
+ ]
+}

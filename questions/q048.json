@@ -1,0 +1,105 @@
+{
+ "no": 48,
+ "type": "order",
+ "src": "2022 고1 11월",
+ "ans": 5,
+ "order": "C - B - A",
+ "given": "Each beech tree grows in a particular location and <b class=\"s k\">soil conditions can vary greatly</b> in just a few yards. The soil can have a great deal of water or almost no water. It can be full of nutrients or not.",
+ "A": "<b class=\"s d\">This</b> is taking place underground through the roots. Whoever has an abundance of sugar <b class=\"s k\">hands some over</b>; whoever is running short gets help. Their network acts as a system to make sure that no trees fall too far behind.",
+ "B": "<b class=\"s c\">However</b>, <b class=\"s k\">the rate is the same</b>. Whether they are thick or thin, all the trees of the same species are using light to produce the same amount of sugar per leaf. Some trees have plenty of sugar and some have less, but the trees equalize this difference between them <b class=\"s k\">by transferring sugar</b>.",
+ "C": "<b class=\"s c\">Accordingly</b>, each tree grows more quickly or more slowly and produces more or less sugar, and thus you would expect every tree to be photosynthesizing <b class=\"s k\">at a different rate</b>.",
+ "note": "* photosynthesize: 광합성하다",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>vary greatly</em>를 (C) <em>more quickly or more slowly</em>가 이어받아 <em>at a different rate</em>로 맺는다"
+  ],
+  [
+   "B",
+   "(C)의 <em>at a different rate</em>를 (B) <em>However, the rate is the same</em>이 정면으로 뒤집는다"
+  ],
+  [
+   "A",
+   "(B)의 <em>by transferring sugar</em>를 (A) <em>This is taking place underground</em>가 지시어로 받아 설명한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "Accordingly = 인과형",
+   "d": "그에 따라. 앞의 조건(다른 토양) 때문에 생기는 결과가 뒤에 온다."
+  },
+  {
+   "t": "However로 예상 뒤집기",
+   "d": "different rate ↔ the rate is the same. 같은 단어 rate가 연결고리."
+  },
+  {
+   "t": "This = 앞 단락 내용",
+   "d": "This is taking place = 당을 옮기는 일. 지시어는 바로 앞 단락에서 찾는다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "48번, 글의 순서 문제예요. 2022년 고1 11월 모의고사고, 정답은 5번이에요. C, B, A 순서예요. 너도밤나무들이 당을 나누는 이야기예요."
+  },
+  {
+   "kind": "given",
+   "hl": "soil conditions can vary greatly",
+   "tip": "다른 토양, 다른 성장 속도?",
+   "say": "주어진 글이에요. 너도밤나무는 저마다 다른 곳에서 자라고, soil conditions can vary greatly, 토양 조건은 몇 미터만 떨어져도 크게 다를 수 있대요. 물이 많거나 거의 없을 수도 있고, 영양분이 많거나 적을 수도 있죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "Accordingly",
+    "at a different rate"
+   ],
+   "say": "첫 번째는 C예요. Accordingly, 그에 따라 나무마다 더 빨리 또는 더 느리게 자라고 당을 더 많이 또는 적게 만든대요. 주어진 글의 크게 다른 토양 조건의 결과예요. 그래서 나무마다 at a different rate, 다른 속도로 광합성할 거라고 예상하게 되죠."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "B",
+   "hl": [
+    "However",
+    "the rate is the same",
+    "by transferring sugar"
+   ],
+   "say": "두 번째는 B예요. However, the rate is the same, 하지만 그 속도는 같대요. C의 다른 속도라는 예상을 정면으로 뒤집죠. rate라는 단어가 그대로 이어져요. 같은 종의 나무는 잎마다 같은 양의 당을 만들고, by transferring sugar, 당을 옮겨서 차이를 맞춘대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "This",
+    "hands some over"
+   ],
+   "say": "마지막은 A예요. This is taking place underground, 이 일은 땅속 뿌리를 통해 일어난대요. This가 B의 당을 옮기는 일을 가리켜요. 당이 많은 나무는 hands some over, 일부를 건네주고 부족한 나무는 도움을 받아요. 어떤 나무도 너무 뒤처지지 않게 하는 네트워크래요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Accordingly = 인과형",
+     "d": "그에 따라. 앞의 조건(다른 토양) 때문에 생기는 결과가 뒤에 온다."
+    },
+    {
+     "t": "However로 예상 뒤집기",
+     "d": "different rate ↔ the rate is the same. 같은 단어 rate가 연결고리."
+    },
+    {
+     "t": "This = 앞 단락 내용",
+     "d": "This is taking place = 당을 옮기는 일. 지시어는 바로 앞 단락에서 찾는다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Accordingly는 그에 따라라는 인과형 연결어예요. 둘째, However로 예상을 뒤집을 때 rate처럼 같은 단어가 연결고리가 돼요. 셋째, This는 바로 앞 단락의 내용을 가리켜요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 다른 속도를 예상하는 C, However로 속도가 같다고 뒤집는 B, 당 나누기를 This로 받는 A. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

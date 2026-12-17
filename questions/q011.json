@@ -1,0 +1,104 @@
+{
+ "no": 11,
+ "type": "order",
+ "src": "2018 고1 6월",
+ "ans": 5,
+ "order": "C - B - A",
+ "given": "Interpersonal messages combine <b class=\"s k\">content and relationship dimensions</b>. That is, they refer to the real world, to something external to both speaker and listener; at the same time they also refer to the relationship between parties.",
+ "A": "You can appreciate this most clearly if you visualize <b class=\"s k\">the same command</b> being made <b class=\"s k\">by the trainee to the supervisor</b>. It appears awkward and out of place, because it violates the normal relationship between supervisor and trainee.",
+ "B": "It <b class=\"s c\">also</b> contains <b class=\"s k\">a relationship message</b> that says something about the connection between the supervisor and the trainee. Even the use of the simple command shows there is a status difference that allows the supervisor to command the trainee.",
+ "C": "<b class=\"s c\">For example</b>, a supervisor may say to a trainee, \"See me after the meeting.\" This simple message has <b class=\"s k\">a content message</b> that tells the trainee to see the supervisor after the meeting.",
+ "note": "",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 두 차원의 예시로 (C) <em>For example</em>이 시작된다 (content 먼저)"
+  ],
+  [
+   "B",
+   "(C)의 <em>content message</em>에 (B)가 <em>also ~ relationship message</em>를 추가한다"
+  ],
+  [
+   "A",
+   "(B)의 관계 설명을 (A)가 <em>the same command</em>를 뒤집는 상황으로 보충한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "For example = 예시의 시작",
+   "d": "content와 relationship이라는 어려운 말을 상사와 수습 직원 예로 보여 줘요."
+  },
+  {
+   "t": "also = 하나 더 추가",
+   "d": "content message 다음 also로 relationship message를 보태요. 순서 유지."
+  },
+  {
+   "t": "재진술: the same command",
+   "d": "the same command = See me after the meeting. 앞의 명령을 다시 가리켜요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "11번, 글의 순서 문제예요. 2018년 고1 6월 모의고사고, 정답은 5번이에요. C, B, A 순서죠. 메시지에 담긴 두 가지 차원에 대한 글이에요. 단서를 찾아볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "content and relationship dimensions",
+   "tip": "두 차원이 예시로 차례로 나와요",
+   "say": "주어진 글이에요. 사람 사이의 메시지에는 content and relationship dimensions, 내용 차원과 관계 차원이 결합되어 있대요. 실제 세상 일을 가리키면서, 동시에 두 사람의 관계도 가리킨다는 거예요. 좀 어렵죠? 그래서 예시가 필요해요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "For example",
+    "a content message"
+   ],
+   "say": "첫 번째는 C예요. For example, 예를 들어 상사가 수습 직원에게 회의 끝나고 나 좀 봐요라고 말해요. 이 말에는 a content message, 회의 후에 만나자는 내용 메시지가 있대요. 두 차원 중 내용이 먼저 나왔어요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "B",
+   "hl": [
+    "also",
+    "a relationship message"
+   ],
+   "say": "두 번째는 B예요. It also contains a relationship message, 그것은 또한 관계 메시지도 담고 있대요. also로 내용 메시지에 관계 메시지를 하나 더 보탠 거예요. 짧은 명령에도 상사가 지시할 수 있는 지위 차이가 드러난다는 거죠."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "the same command",
+    "by the trainee to the supervisor"
+   ],
+   "say": "마지막은 A예요. the same command, 같은 명령을 by the trainee to the supervisor, 수습 직원이 상사에게 한다고 상상해 보래요. 어색하겠죠? 관계를 어기니까요. B의 관계 이야기를 거꾸로 된 상황으로 보충하는 거예요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "For example = 예시의 시작",
+     "d": "content와 relationship이라는 어려운 말을 상사와 수습 직원 예로 보여 줘요."
+    },
+    {
+     "t": "also = 하나 더 추가",
+     "d": "content message 다음 also로 relationship message를 보태요. 순서 유지."
+    },
+    {
+     "t": "재진술: the same command",
+     "d": "the same command = See me after the meeting. 앞의 명령을 다시 가리켜요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, For example은 어려운 설명 뒤에 예시를 시작해요. 둘째, also는 앞 내용에 하나를 더 보태요. 그래서 content 다음에 relationship이 와요. 셋째, the same command는 앞의 명령을 다시 가리키는 재진술이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 예시와 내용 메시지의 C, also로 관계 메시지를 더하는 B, 같은 명령을 뒤집어 보는 A. 그래서 정답은 5번이에요. 고생 많았어요!"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "no": 74,
+ "type": "insert",
+ "src": "2019 고1 3월",
+ "ans": 3,
+ "given": "However, if you tried to copy the original rather than your imaginary drawing, you might find your drawing now was a little better.",
+ "passage": "Imagine in your mind one of your favorite paintings, drawings, cartoon characters or something equally complex. ( ① ) Now, with that picture in your mind, try to draw what your mind sees. ( ② ) Unless you are unusually gifted, your drawing will look completely different from what you are seeing with your mind’s eye. ( ③ ) Furthermore, if you copied the picture many times, you would find that each time your drawing would get a little better, a little more accurate. ( ④ ) Practice makes perfect. ( ⑤ ) This is because you are developing the skills of coordinating what your mind perceives with the movement of your body parts.",
+ "note": "* coordinate ~ with ...: ~와 ...을 조화시키다",
+ "chain": [
+  "③ 앞: 마음속 그림을 그리면 완전히 다르게(completely different) 보인다",
+  "주어진 문장: However, 원본을 베끼면 조금 더 나아진다(a little better)",
+  "③ 뒤: Furthermore, 여러 번 베끼면 매번 조금씩 더 나아진다 (같은 방향 추가) → ③번"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환",
+   "d": "완전히 다르다(못 그림) → 조금 더 나아진다(잘 그림). 결과가 뒤집히는 곳."
+  },
+  {
+   "t": "Furthermore = 추가형 연결어",
+   "d": "'한 번 베끼면 나아진다'에 '여러 번 베끼면 더 나아진다'를 보탠다."
+  },
+  {
+   "t": "재진술: 원본 베끼기 반복",
+   "d": "copy the original을 copied the picture로 다시 말한다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "74번, 문장 삽입 문제예요. 2019년 고1 3월 모의고사고, 정답은 3번이에요. 그림 연습에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, if you [[tried to copy the original]] rather than your imaginary drawing, you might find your drawing now was [[a little better]].",
+   "why": "{{However}} → 앞은 '잘 못 그린다' / [[a little better]] → 조금 나아진다",
+   "say": "주어진 문장은, 하지만 마음속 그림 대신 원본을 베끼려고 하면, 그림이 조금 더 나아졌다는 걸 알게 될 것이다, 예요. 단서는 However, 하지만. 앞에는 반대로 그림이 잘 안 됐다는 이야기가 와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "Now, with that picture in your mind, try to draw what your mind sees. ( ② ) Unless you are unusually gifted, your drawing will look [[completely different]] from what you are seeing with your mind’s eye. ##( ③ )##",
+   "why": "③ 앞: 마음속 그림을 그리면 완전히 다르게 나온다 = 잘 안 됨",
+   "say": "지문을 보세요. 좋아하는 그림을 마음속에 떠올리고 그대로 그려 보라고 해요. 그러면 특별히 재능이 있지 않은 한, 마음의 눈으로 본 것과 완전히 다르게 그려진다고 해요. 잘 안 된다는 이야기죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## {{Furthermore}}, [[if you copied the picture many times]], you would find that each time your drawing would [[get a little better]], a little more accurate.",
+   "why": "{{Furthermore}} → 같은 방향 하나 더! 앞에 '베끼면 나아진다'가 먼저 있어야 해요",
+   "say": "3번 뒤는 Furthermore, 게다가, 그림을 여러 번 베끼면 매번 조금씩 더 나아진다, 예요. 게다가는 같은 방향의 내용을 보탤 때 써요. 완전히 다르다 뒤에 바로 오면 어색하죠. 원본을 베끼면 나아진다는 주어진 문장이 먼저 와야 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환",
+     "d": "완전히 다르다(못 그림) → 조금 더 나아진다(잘 그림). 결과가 뒤집히는 곳."
+    },
+    {
+     "t": "Furthermore = 추가형 연결어",
+     "d": "'한 번 베끼면 나아진다'에 '여러 번 베끼면 더 나아진다'를 보탠다."
+    },
+    {
+     "t": "재진술: 원본 베끼기 반복",
+     "d": "copy the original을 copied the picture로 다시 말한다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However는 반대 전환이에요. 잘 안 된다에서 나아진다로 뒤집혀요. 둘째, Furthermore는 추가형 연결어로 같은 방향의 내용을 하나 더 보태요. 셋째, copy the original과 copied the picture는 같은 뜻의 재진술이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞은 완전히 다른 그림, 3번에 베끼면 나아진다는 However 문장, 그리고 Furthermore가 여러 번 베끼기를 보태요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "no": 93,
+ "type": "insert",
+ "src": "2021 고1 9월",
+ "ans": 3,
+ "given": "However, using caffeine to improve alertness and mental performance doesn’t replace getting a good night’s sleep.",
+ "passage": "Studies have consistently shown caffeine to be effective when used together with a pain reliever to treat headaches. ( ① ) The positive correlation between caffeine intake and staying alert throughout the day has also been well established. ( ② ) As little as 60 mg (the amount typically in one cup of tea) can lead to a faster reaction time. ( ③ ) One study from 2018 showed that coffee improved reaction times in those with or without poor sleep, but caffeine seemed to increase errors in the group with little sleep. ( ④ ) Additionally, this study showed that even with caffeine, the group with little sleep did not score as well as those with adequate sleep. ( ⑤ ) It suggests that caffeine does not fully make up for inadequate sleep.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 However: 앞은 카페인의 장점, 뒤는 한계(잠을 대신하지 못한다)로 반대 전환",
+  "③ 앞: 두통 치료, 하루 종일 깨어 있음, 빠른 반응 속도 (카페인의 장점)",
+  "③ 뒤: 2018년 연구 = 잠이 부족한 그룹은 카페인을 먹어도 실수가 늘었다 (한계의 근거) → 그래서 ③번"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환",
+   "d": "장점(좋다) → 한계(잠을 대신하지 못한다)로 바뀌는 자리를 찾는다."
+  },
+  {
+   "t": "주장 → 연구(근거)",
+   "d": "주어진 문장의 주장 뒤에 그것을 뒷받침하는 2018년 연구가 이어진다."
+  },
+  {
+   "t": "재진술: replace = make up for",
+   "d": "잠을 대신하지 못한다 = 부족한 잠을 완전히 메우지 못한다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "93번, 문장 삽입 문제예요. 2021년 고1 9월 모의고사고, 정답은 3번이에요. 카페인의 효과와 한계에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, using caffeine to improve alertness and mental performance [[doesn’t replace getting a good night’s sleep]].",
+   "why": "{{However}} → 앞은 카페인의 장점! / [[doesn't replace]] → 뒤는 한계",
+   "say": "주어진 문장은 하지만, 집중력과 정신 능력을 높이려고 카페인을 먹는 것이 밤에 푹 자는 것을 대신하지는 못한다. 단서는 However, 하지만이에요. 앞에는 카페인의 좋은 점이 나와야 해요. 그리고 does not replace, 대신하지 못한다는 한계가 뒤에서 연구로 뒷받침되겠죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "The positive correlation between caffeine intake and [[staying alert]] throughout the day has also been well established. ( ② ) As little as 60 mg (the amount typically in one cup of tea) [[can lead to a faster reaction time]]. ##( ③ )##",
+   "why": "③ 앞: 카페인의 장점 (깨어 있음, 빠른 반응)",
+   "say": "지문을 보세요. 카페인은 진통제와 함께 쓰면 두통에 효과가 있다. 카페인 섭취와 하루 종일 깨어 있는 것 사이의 관련성도 잘 밝혀졌다. 차 한 잔 정도인 60밀리그램만으로도 반응 속도가 빨라진다. 3번 앞까지는 모두 카페인의 장점이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## One study from 2018 showed that coffee improved reaction times ..., but [[caffeine seemed to increase errors]] in the group [[with little sleep]].",
+   "why": "③ 뒤: 잠이 부족하면 실수 증가 = 한계의 근거 → ③번!",
+   "say": "3번 뒤를 보세요. 2018년의 한 연구에서, 커피는 반응 속도를 높였지만, 잠을 적게 잔 그룹에서는 실수를 늘린 것 같았다. 게다가 카페인을 먹어도 잠이 부족한 그룹은 충분히 잔 그룹만큼 점수가 나오지 않았다. 장점에서 갑자기 한계로 바뀌었죠. 이 전환을 However 문장이 이끌어요. 그래서 정답은 3번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환",
+     "d": "장점(좋다) → 한계(잠을 대신하지 못한다)로 바뀌는 자리를 찾는다."
+    },
+    {
+     "t": "주장 → 연구(근거)",
+     "d": "주어진 문장의 주장 뒤에 그것을 뒷받침하는 2018년 연구가 이어진다."
+    },
+    {
+     "t": "재진술: replace = make up for",
+     "d": "잠을 대신하지 못한다 = 부족한 잠을 완전히 메우지 못한다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However는 반대 전환이에요. 장점에서 한계로 바뀌는 곳을 찾으세요. 둘째, 주장 뒤에는 그 근거인 연구가 이어져요. 셋째, 재진술. does not replace가 마지막 문장에서 does not fully make up for로 바뀌어 나와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞은 카페인의 장점, 3번 뒤는 잠이 부족하면 실수가 는다는 연구. 그 사이에 However로 한계를 꺼내는 문장이 들어가요. 정답은 3번이에요. 수고 많았어요!"
+  }
+ ]
+}

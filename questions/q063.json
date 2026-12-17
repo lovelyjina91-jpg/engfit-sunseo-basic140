@@ -1,0 +1,77 @@
+{
+ "no": 63,
+ "type": "insert",
+ "src": "2017 고1 11월",
+ "ans": 2,
+ "given": "However, when you start putting the plan into practice to achieve your goal, the happiness, excitement, and a lot of fuel suddenly disappear.",
+ "passage": "When we set a plan, we are very excited about it. ( ① ) In this stage, we can even imagine ourselves victoriously dancing on the top of that mountain, feeling successful and ultimately happy. ( ② ) That is because the road to your goal, the implementation of the plan is not as appealing as the plan. ( ③ ) You can easily lose motivation when you face the plain reality of the road to success. ( ④ ) The road is paved with grey stones and offers less intense emotions than those imagined at the beginning. ( ⑤ ) When you reach the end and look back at the road, however, you’ll realize how much more valuable, colorful, and meaningful it was than you anticipated it to be in the moment.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 However: 앞은 '계획 세울 때의 행복', 뒤는 '행복이 사라진다'",
+  "② 앞: 정상에서 춤추는 상상, ultimately happy (행복)",
+  "② 뒤: That is because = 행복이 사라지는 이유. That이 가리킬 내용이 주어진 문장 → ②번"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환(X → Y)",
+   "d": "행복하다(X) → 행복이 사라진다(Y). 분위기가 뒤집히는 자리를 찾는다."
+  },
+  {
+   "t": "That is because = 이유",
+   "d": "That이 가리키는 결과가 바로 앞에 있어야 한다. 이유보다 결과가 먼저!"
+  },
+  {
+   "t": "어휘: implementation 외",
+   "d": "implementation 실행, appealing 매력적인. not as A as = ~만큼 A하지 않은."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "63번, 문장 삽입 문제예요. 2017년 고1 11월 모의고사고, 정답은 2번이에요. 계획과 실천에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, when you start [[putting the plan into practice]] to achieve your goal, [[the happiness, excitement, and a lot of fuel suddenly disappear]].",
+   "why": "{{However}} → 앞은 행복, 뒤는 행복이 사라짐! / 실천을 시작하는 순간이에요",
+   "say": "주어진 문장은, 하지만 목표를 이루려고 계획을 실천하기 시작하면, 행복과 신남과 많은 에너지가 갑자기 사라진다, 예요. 단서는 However, 하지만. 앞에는 반대로 행복하고 신나는 이야기가 나와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 앞",
+   "text": "When we set a plan, we are very [[excited]] about it. ( ① ) In this stage, we can even imagine ourselves victoriously dancing on the top of that mountain, feeling successful and ultimately [[happy]]. ##( ② )##",
+   "why": "② 앞: 계획 세울 때는 신나고 행복해요",
+   "say": "지문 앞부분이에요. 계획을 세울 때 우리는 아주 신나요. 이 단계에서는 산 정상에서 의기양양하게 춤추는 모습까지 상상하고, 결국 행복하다고 느껴요. 아직 행복한 이야기뿐이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 뒤",
+   "text": "##( ② )## {{That is because}} the road to your goal, the implementation of the plan is [[not as appealing as the plan]]. ( ③ ) ...",
+   "why": "{{That is because}} → 행복이 '사라지는' 이유! That이 가리킬 결과가 바로 앞에 필요해요",
+   "say": "그런데 2번 뒤를 보세요. That is because, 그것은 왜냐하면. 계획의 실행이 계획만큼 매력적이지 않기 때문이다. 이건 행복이 사라지는 이유예요. 그런데 2번 앞에는 행복이 사라졌다는 말이 없죠. 그래서 주어진 문장이 2번에 들어가야 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환(X → Y)",
+     "d": "행복하다(X) → 행복이 사라진다(Y). 분위기가 뒤집히는 자리를 찾는다."
+    },
+    {
+     "t": "That is because = 이유",
+     "d": "That이 가리키는 결과가 바로 앞에 있어야 한다. 이유보다 결과가 먼저!"
+    },
+    {
+     "t": "어휘: implementation 외",
+     "d": "implementation 실행, appealing 매력적인. not as A as = ~만큼 A하지 않은."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However는 반대 전환이에요. 분위기가 뒤집히는 자리를 찾으세요. 둘째, That is because는 앞 내용의 이유를 말해요. 결과가 먼저, 이유가 뒤예요. 셋째, implementation은 실행, appealing은 매력적인이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 2번 앞은 계획의 행복, 2번 뒤는 행복이 사라지는 이유예요. However 문장이 들어가야 That is because가 이어져요. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -16,8 +16,8 @@ def body(q):
             h += '<div class="para"><b class="lab">(' + k + ')</b> ' + plain(q[k]) + '</div>'
         return h, CHO
     if t == "insert":
-        return ('<div class="given">' + plain(q["given"]) + '</div><div class="para">' + plain(q["passage"]) + '</div>'), ["①", "②", "③", "④", "⑤"]
-    return '<div class="para">' + plain(q["passage"]) + '</div>', ["①", "②", "③", "④", "⑤"]
+        return ('<div class="given">' + plain(q["given"]) + '</div><div class="para">' + plain(q["passage"]) + '</div>'), ["", "", "", "", ""]
+    return '<div class="para">' + plain(q["passage"]) + '</div>', ["", "", "", "", ""]
 def chain(q):
     if q["type"] == "order":
         return ['<b>(' + p + ')</b> ' + re.sub(r'^\(' + p + r'\)\s*', '', re.sub(r'</?em>', '', s)) for p, s in q["chain"]]

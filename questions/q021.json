@@ -1,0 +1,103 @@
+{
+ "no": 21,
+ "type": "order",
+ "src": "2019 고1 9월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "We always have a lot of <b class=\"s k\">bacteria</b> around us, as they live almost everywhere — in air, soil, in different parts of our bodies, and even in some of the foods we eat. <b class=\"s k\">But do not worry!</b>",
+ "A": "<b class=\"s c\">But unfortunately</b>, a few of these wonderful creatures can sometimes make us sick. This is when we need to see a doctor, who may prescribe <b class=\"s k\">medicines</b> to control the infection.",
+ "B": "Most bacteria are <b class=\"s k\">good for us</b>. Some live in our digestive systems and help us digest our food, and some live in the environment and produce oxygen so that we can breathe and live on Earth.",
+ "C": "<b class=\"s c\">But</b> what exactly are <b class=\"s d\">these medicines</b> and how do they fight with bacteria? These medicines are called \"antibiotics,\" which means \"against the life of bacteria.\" Antibiotics either kill bacteria or stop them from growing.",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>But do not worry!</em>에 (B) <em>good for us</em>가 이유로 답한다"
+  ],
+  [
+   "A",
+   "(A) <em>But unfortunately</em> — 반전, 병을 일으키는 소수 + <em>medicines</em> 등장"
+  ],
+  [
+   "C",
+   "(A)의 <em>medicines</em>를 (C) <em>these medicines</em>가 지시어로 받아 항생제를 설명한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "주장 → 이유",
+   "d": "걱정 마라 다음에는 왜 걱정하지 않아도 되는지 이유가 와요."
+  },
+  {
+   "t": "But unfortunately = 반전",
+   "d": "좋은 점 다음 하지만 불행히도로 나쁜 점이 나와요."
+  },
+  {
+   "t": "antibiotics = 항생제",
+   "d": "anti 반대 + bio 생명. 박테리아의 생명에 대항하는 것."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "21번, 글의 순서 문제예요. 2019년 고1 9월 모의고사고, 정답은 2번이에요. B, A, C 순서죠. 박테리아와 항생제에 관한 글이에요. 단서를 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "But do not worry!",
+   "tip": "걱정하지 말라는 이유가 이어져요",
+   "say": "주어진 글이에요. 우리 주변에는 공기, 흙, 몸, 음식 등 어디에나 박테리아가 많대요. 그러고는 But do not worry!, 하지만 걱정 마세요! 라고 해요. 걱정하지 말라고 했으니, 다음엔 그 이유가 나오겠죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "Most bacteria are good for us"
+   ],
+   "say": "첫 번째는 B예요. Most bacteria are good for us, 대부분의 박테리아는 우리에게 좋대요. 걱정하지 않아도 되는 이유죠. 소화를 돕기도 하고, 산소를 만들어 주기도 한대요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "But unfortunately",
+    "medicines"
+   ],
+   "say": "두 번째는 A예요. But unfortunately, 하지만 불행히도 몇몇 박테리아는 우리를 아프게 한대요. 좋은 점 다음에 반전이 온 거예요. 그럴 땐 의사가 medicines, 약을 처방해 준대요. 여기서 약이 처음 등장해요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "these medicines",
+    "antibiotics"
+   ],
+   "say": "마지막은 C예요. But what exactly are these medicines, 그런데 이런 약은 정확히 무엇일까요? A의 medicines를 these medicines로 받았죠. 이 약을 antibiotics, 항생제라고 부르고, 박테리아를 죽이거나 자라지 못하게 한대요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "주장 → 이유",
+     "d": "걱정 마라 다음에는 왜 걱정하지 않아도 되는지 이유가 와요."
+    },
+    {
+     "t": "But unfortunately = 반전",
+     "d": "좋은 점 다음 하지만 불행히도로 나쁜 점이 나와요."
+    },
+    {
+     "t": "antibiotics = 항생제",
+     "d": "anti 반대 + bio 생명. 박테리아의 생명에 대항하는 것."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 걱정 마라 같은 주장 뒤에는 이유가 와요. 둘째, But unfortunately는 좋은 이야기에서 나쁜 이야기로 바꾸는 반전 신호예요. 셋째, antibiotics는 항생제라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 걱정하지 않아도 되는 이유인 B, 반전과 함께 약이 나오는 A, 그 약을 these medicines로 받는 C. 그래서 정답은 2번이에요. 잘했어요!"
+  }
+ ]
+}

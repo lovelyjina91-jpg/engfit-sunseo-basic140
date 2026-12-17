@@ -1,0 +1,77 @@
+{
+ "no": 64,
+ "type": "insert",
+ "src": "2017 고1 11월",
+ "ans": 4,
+ "given": "When Kaldi reported his observation to the local monastery, the abbot became the first person to brew a pot of coffee and note its flavor and alerting effect when he drank it.",
+ "passage": "Although humans have been drinking coffee for centuries, it is not clear just where coffee originated or who first discovered it. ( ① ) However, the predominant legend has it that a goatherd discovered coffee in the Ethiopian highlands. ( ② ) Various dates for this legend include 900 BC, 300 AD, and 800 AD. ( ③ ) Regardless of the actual date, it is said that Kaldi, the goatherd, noticed that his goats did not sleep at night after eating berries from what would later be known as a coffee tree. ( ④ ) Word of the awakening effects and the pleasant taste of this new beverage soon spread beyond the monastery. ( ⑤ ) The story of Kaldi might be more fable than fact, but at least some historical evidence indicates that coffee did originate in the Ethiopian highlands.",
+ "note": "* abbot: 수도원장",
+ "chain": [
+  "주어진 문장의 his observation = ④ 앞 Kaldi가 noticed that(알아챈 것): 염소들이 잠을 안 잤다",
+  "주어진 문장: 수도원장이 처음으로 커피를 끓여 마시고 맛과 각성 효과를 알았다",
+  "④ 뒤: this new beverage = a pot of coffee, the monastery = the local monastery → ④번"
+ ],
+ "notes": [
+  {
+   "t": "재진술: 알아챘다 = observation",
+   "d": "앞의 '알아챘다'를 한 단어 observation(관찰)으로 다시 말한다."
+  },
+  {
+   "t": "this + 명사 = 앞에 나온 것을 받음",
+   "d": "this new beverage는 주어진 문장의 coffee. 가리킬 대상이 먼저 나와야 한다."
+  },
+  {
+   "t": "관사 a → the",
+   "d": "the local monastery가 처음 나오고, 뒤에서 the monastery로 다시 받는다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "64번, 문장 삽입 문제예요. 2017년 고1 11월 모의고사고, 정답은 4번이에요. 커피를 처음 발견한 이야기예요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "When Kaldi reported [[his observation]] to [[the local monastery]], the abbot became the first person to brew [[a pot of coffee]] and note its flavor and alerting effect when he drank it.",
+   "why": "[[his observation]] → 앞에 Kaldi가 '본 것'이 있어야 / [[a pot of coffee]] → 처음 커피를 마셔요",
+   "say": "주어진 문장은, Kaldi가 자기가 관찰한 것을 그 지역 수도원에 알리자, 수도원장이 처음으로 커피를 끓여 마시고 그 맛과 잠 깨는 효과를 알게 되었다, 예요. 단서는 his observation, 그의 관찰. 앞에 Kaldi가 무언가를 본 이야기가 나와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "Regardless of the actual date, it is said that [[Kaldi]], the goatherd, [[noticed that]] his goats did not sleep at night after eating berries from what would later be known as a coffee tree. ##( ④ )##",
+   "why": "④ 앞: Kaldi가 알아챈 것 = 열매 먹은 염소들이 밤에 안 잔다 → his observation!",
+   "say": "4번 앞을 보세요. 염소지기 Kaldi는 자기 염소들이 어떤 열매를 먹고 밤에 잠을 자지 않는 것을 noticed, 알아챘어요. 이것이 바로 주어진 문장의 his observation이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## Word of the awakening effects and the pleasant taste of {{this new beverage}} soon spread beyond {{the monastery}}. ( ⑤ ) ...",
+   "why": "{{this new beverage}} = 주어진 문장의 coffee / {{the monastery}} = 앞에 나온 수도원",
+   "say": "4번 뒤에는 this new beverage, 이 새로운 음료의 소문이 수도원 너머로 퍼졌다고 해요. 이 음료는 수도원장이 끓인 커피이고, the monastery도 주어진 문장에서 처음 나온 수도원이에요. 주어진 문장이 4번에 있어야 두 말이 모두 이어져요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "재진술: 알아챘다 = observation",
+     "d": "앞의 '알아챘다'를 한 단어 observation(관찰)으로 다시 말한다."
+    },
+    {
+     "t": "this + 명사 = 앞에 나온 것을 받음",
+     "d": "this new beverage는 주어진 문장의 coffee. 가리킬 대상이 먼저 나와야 한다."
+    },
+    {
+     "t": "관사 a → the",
+     "d": "the local monastery가 처음 나오고, 뒤에서 the monastery로 다시 받는다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 재진술이에요. noticed, 알아챘다를 observation, 관찰이라는 한 단어로 다시 말해요. 둘째, this 더하기 명사는 앞에 나온 것을 받아요. 셋째, 처음 나온 수도원이 뒤에서 the monastery로 다시 나와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. Kaldi가 알아챈 것이 his observation이 되고, 수도원장이 끓인 커피가 this new beverage로 이어져요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

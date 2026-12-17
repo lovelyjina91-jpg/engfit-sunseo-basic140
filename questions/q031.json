@@ -1,0 +1,104 @@
+{
+ "no": 31,
+ "type": "order",
+ "src": "2020 고1 11월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "Imagine yourself at a party. <b class=\"s k\">It is dark</b> and a group of friends ask you to take a picture of them. You grab your camera, point, and shoot your friends.",
+ "A": "<b class=\"s d\">This</b> is a common problem called <b class=\"s k\">the red-eye effect</b>. It is caused because the light from the flash penetrates the eyes through the pupils, and then gets reflected to the camera from the back of the eyes where <b class=\"s k\">a large amount of blood</b> is present.",
+ "B": "The camera automatically turns on the flash as <b class=\"s k\">there is not enough light</b> available to produce a correct exposure. The result is half of your friends appear in the picture with <b class=\"s k\">two bright red circles</b> instead of their eyes.",
+ "C": "<b class=\"s d\">This blood</b> is the reason why the eyes look red in the photograph. This effect is more noticeable when there is not much light in the environment. This is because pupils dilate when it is dark, allowing more light to get inside the eye and producing a larger red-eye effect.",
+ "note": "* penetrate: 통과하다 ** pupil: 동공 *** dilate: 확장(팽창)하다",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>It is dark</em>를 (B) <em>there is not enough light</em>가 받아 플래시가 켜지고 빨간 눈이 생긴다"
+  ],
+  [
+   "A",
+   "<span class=\"nb\">(B)의</span> 빨간 원 현상을 (A) <em>This is a common problem called the red-eye effect</em>가 이름 붙이고 원인을 설명한다"
+  ],
+  [
+   "C",
+   "<span class=\"nb\">(A)의</span> <em>a large amount of blood</em>를 (C) <em>This blood</em>가 지시어로 받아 마무리한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "dark = not enough light",
+   "d": "같은 뜻을 다른 말로 바꿔 이어 간다. 표현이 달라도 뜻이 같으면 연결된다."
+  },
+  {
+   "t": "a + 명사 → this + 명사",
+   "d": "a large amount of blood → This blood. 처음 나온 것을 지시어로 다시 받는다."
+  },
+  {
+   "t": "This is ~ 로 이름 붙이기",
+   "d": "앞에서 보여 준 현상에 이름을 붙이는 문장은 그 현상 바로 뒤에 온다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "31번, 글의 순서 문제예요. 2020년 고1 11월 모의고사고, 정답은 2번이에요. B, A, C 순서예요. 사진 속 빨간 눈의 비밀을 다루는 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "It is dark",
+   "tip": "어두우면 카메라는 어떻게 할까?",
+   "say": "주어진 글이에요. 파티에 있다고 상상해 보래요. It is dark, 날이 어둡고, 친구들이 사진을 찍어 달라고 해서 카메라로 찍었어요. 어두운 곳에서 사진을 찍으면 무슨 일이 생길까요? 이 dark가 첫 단서예요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "there is not enough light",
+    "two bright red circles"
+   ],
+   "say": "첫 번째는 B예요. there is not enough light, 빛이 충분하지 않아서 카메라가 자동으로 플래시를 켠대요. 주어진 글의 dark를 다른 말로 바꾼 재진술이에요. 그 결과 친구들 절반이 눈 대신 two bright red circles, 밝은 빨간 원 두 개로 찍혔어요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "This",
+    "the red-eye effect",
+    "a large amount of blood"
+   ],
+   "say": "두 번째는 A예요. This is a common problem, 이건 흔한 문제라고 하죠. This가 B의 빨간 원 현상을 가리켜요. 그리고 the red-eye effect, 적목 현상이라는 이름을 붙여요. 플래시 빛이 동공으로 들어가 눈 뒤쪽에서 반사되는데, 거기에 a large amount of blood, 많은 피가 있대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "This blood"
+   ],
+   "say": "마지막은 C예요. This blood, 이 피가 사진 속 눈이 빨갛게 보이는 이유래요. A의 a large amount of blood를 this로 받은 거예요. 그리고 어두우면 동공이 커져서 빛이 더 많이 들어가니까 적목 현상이 더 커진다고 마무리해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "dark = not enough light",
+     "d": "같은 뜻을 다른 말로 바꿔 이어 간다. 표현이 달라도 뜻이 같으면 연결된다."
+    },
+    {
+     "t": "a + 명사 → this + 명사",
+     "d": "a large amount of blood → This blood. 처음 나온 것을 지시어로 다시 받는다."
+    },
+    {
+     "t": "This is ~ 로 이름 붙이기",
+     "d": "앞에서 보여 준 현상에 이름을 붙이는 문장은 그 현상 바로 뒤에 온다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, dark와 not enough light처럼 같은 뜻을 다른 말로 바꾸는 재진술을 찾아요. 둘째, a large amount of blood가 This blood로 이어지듯, 처음 나온 말을 지시어로 다시 받아요. 셋째, This is로 이름을 붙이는 문장은 그 현상 바로 뒤에 와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 어두워서 플래시가 켜지는 B, 그 현상에 이름을 붙이는 A, 피를 This blood로 받는 C. 정답은 2번이에요. 수고 많았어요!"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "no": 54,
+ "type": "order",
+ "src": "2023 고1 9월",
+ "ans": 3,
+ "order": "B - C - A",
+ "given": "When you pluck a guitar string <b class=\"s k\">it moves back and forth</b> hundreds of times every second.",
+ "A": "<b class=\"s k\">The vibration of the wood</b> creates more powerful waves in the air pressure, which travel away from the guitar. When the waves reach your eardrums they flex in and out the same number of times a second as the original string.",
+ "B": "Naturally, <b class=\"s d\">this movement</b> is so fast that you cannot see it—you just see the blurred outline of the moving string. Strings vibrating in this way on their own <b class=\"s k\">make hardly any noise</b> because strings are very thin and don't push much air about.",
+ "C": "<b class=\"s c\">But</b> if you attach a string to a big hollow box (like a guitar body), then the vibration is amplified and <b class=\"s k\">the note is heard loud and clear</b>. The vibration of the string is passed on to <b class=\"s k\">the wooden panels of the guitar body</b>, which vibrate back and forth at the same rate as the string.",
+ "note": "* pluck: (현악기를) 뜯다 ** amplify: 증폭시키다",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>it moves back and forth</em>를 (B) <em>this movement</em>가 지시어로 받는다"
+  ],
+  [
+   "C",
+   "(B)의 <em>make hardly any noise</em>를 (C) <em>But ~ heard loud and clear</em>가 정반대로 받는다"
+  ],
+  [
+   "A",
+   "(C)의 <em>the wooden panels</em>를 (A) <em>The vibration of the wood</em>가 이어받아 소리가 귀에 닿기까지를 잇는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "this + 명사 = 앞 내용 요약",
+   "d": "this movement = 줄이 앞뒤로 움직이는 것. 동사 move가 명사 movement로."
+  },
+  {
+   "t": "But: 소리 안 남 ↔ 크게 들림",
+   "d": "반대 연결어 앞뒤로 정반대 결과가 짝을 이룬다."
+  },
+  {
+   "t": "앞 단락 끝 단어 이어받기",
+   "d": "wooden panels → The vibration of the wood. 과정은 순서대로."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "54번, 글의 순서 문제예요. 2023년 고1 9월 모의고사고, 정답은 3번이에요. B, C, A 순서예요. 기타 소리가 귀까지 가는 과정을 다룬 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "it moves back and forth",
+   "tip": "이 움직임을 받는 지시어는?",
+   "say": "주어진 글이에요. 기타 줄을 뜯으면 it moves back and forth, 줄이 1초에 수백 번 앞뒤로 움직인대요. 이 움직임을 받는 단락이 먼저 오겠죠? 진동이 어떻게 소리가 되어 우리 귀에 닿는지 따라가 볼게요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "this movement",
+    "make hardly any noise"
+   ],
+   "say": "첫 번째는 B예요. this movement, 이 움직임은 너무 빨라서 눈으로 볼 수 없대요. 흐릿한 줄의 윤곽만 보이죠. 주어진 글의 앞뒤로 움직인다는 말을 this movement로 받은 거예요. 그런데 줄만 혼자 떨리면 make hardly any noise, 거의 소리가 안 난대요. 줄이 가늘어서 공기를 많이 밀지 못하거든요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "C",
+   "hl": [
+    "But",
+    "the note is heard loud and clear",
+    "the wooden panels of the guitar body"
+   ],
+   "say": "두 번째는 C예요. But, 하지만 줄을 기타 몸통 같은 속이 빈 큰 상자에 붙이면 진동이 커져서 the note is heard loud and clear, 소리가 크고 또렷하게 들린대요. B의 거의 소리가 안 난다는 말과 정반대죠. 줄의 진동은 the wooden panels, 기타 몸통의 나무판에 전달된대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "The vibration of the wood"
+   ],
+   "say": "마지막은 A예요. The vibration of the wood, 나무의 진동이 공기에 더 강한 파동을 만든대요. C의 나무판을 wood로 이어받았죠. 이 파동이 고막에 닿으면 고막도 원래 줄과 똑같이 1초에 같은 횟수만큼 떨린다고 해요. 그렇게 우리가 소리를 듣는 거예요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "this + 명사 = 앞 내용 요약",
+     "d": "this movement = 줄이 앞뒤로 움직이는 것. 동사 move가 명사 movement로."
+    },
+    {
+     "t": "But: 소리 안 남 ↔ 크게 들림",
+     "d": "반대 연결어 앞뒤로 정반대 결과가 짝을 이룬다."
+    },
+    {
+     "t": "앞 단락 끝 단어 이어받기",
+     "d": "wooden panels → The vibration of the wood. 과정은 순서대로."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 동사 move가 명사 movement로 바뀌어 this movement로 이어져요. 둘째, But 앞뒤로 소리가 거의 안 난다와 크게 들린다가 정반대 짝을 이뤄요. 셋째, 앞 단락 끝의 나무판이 다음 단락 첫머리의 나무 진동으로 이어져요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. this movement로 받는 B, But으로 소리가 커지는 C, 나무의 진동이 귀까지 가는 A. 그래서 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

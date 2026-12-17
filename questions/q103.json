@@ -1,0 +1,77 @@
+{
+ "no": 103,
+ "type": "insert",
+ "src": "2022 고1 11월",
+ "ans": 5,
+ "given": "Nevertheless, language is enormously important in human life and contributes largely to our ability to cooperate with each other in dealing with the world.",
+ "passage": "Should we use language to understand mind or mind to understand language? ( ① ) Analytic philosophy historically assumes that language is basic and that mind would make sense if proper use of language was appreciated. ( ② ) Modern cognitive science, however, rightly judges that language is just one aspect of mind of great importance in human beings but not fundamental to all kinds of thinking. ( ③ ) Countless species of animals manage to navigate the world, solve problems, and learn without using language, through brain mechanisms that are largely preserved in the minds of humans. ( ④ ) There is no reason to assume that language is fundamental to mental operations. ( ⑤ ) Our species homo sapiens has been astonishingly successful, which depended in part on language, first as an effective contributor to collaborative problem solving and much later, as collective memory through written records.",
+ "note": "* appreciate: (제대로) 인식하다",
+ "chain": [
+  "주어진 문장의 Nevertheless(그럼에도 불구하고): 앞은 '언어는 근본적이지 않다', 뒤는 '언어는 중요하다'",
+  "⑤ 앞: no reason to assume that language is fundamental (언어가 기본이라고 볼 이유는 없다)",
+  "⑤ 뒤: 인류의 성공은 언어 덕분(depended in part on language) → 언어의 중요성 → 그래서 ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "Nevertheless = 양보(그럼에도 불구하고)",
+   "d": "앞 내용을 인정하면서 반대 말을 한다. '근본은 아니다' → '그래도 중요하다'."
+  },
+  {
+   "t": "재진술: cooperate = collaborative",
+   "d": "주어진 문장의 cooperate(협력하다)를 뒤에서 collaborative로 받는다."
+  },
+  {
+   "t": "fundamental = 근본적인, 기본이 되는",
+   "d": "not fundamental to all kinds of thinking: 모든 사고의 기본은 아니다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "103번, 문장 삽입 문제예요. 2022년 고1 11월 모의고사고, 정답은 5번이에요. 내용이 조금 어렵지만 Nevertheless 하나로 풀 수 있어요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Nevertheless}}, [[language is enormously important]] in human life and contributes largely to our ability to [[cooperate]] with each other in dealing with the world.",
+   "why": "{{Nevertheless}} 그럼에도 불구하고 → 앞은 '언어는 기본이 아니다', 뒤는 '그래도 중요하다'",
+   "say": "주어진 문장이에요. 그럼에도 불구하고, 언어는 인간의 삶에서 매우 중요하고, 서로 협력하는 능력에 크게 기여한다. Nevertheless는 앞 내용을 인정하면서 반대 이야기를 할 때 써요. 그러니까 앞에는 언어가 그렇게 기본적이지 않다는 말이 와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "( ③ ) Countless species of animals manage to navigate the world, solve problems, and learn without using language ... ( ④ ) There is [[no reason]] to assume that [[language is fundamental to mental operations]]. ##( ⑤ )##",
+   "why": "⑤ 앞: 언어가 정신 작용의 기본이라고 볼 이유는 없다 — 언어의 역할을 낮춤",
+   "say": "지문을 보세요. 수많은 동물들이 언어 없이도 길을 찾고 문제를 풀고 배운다. 그러니 언어가 정신 작용의 기본이라고 볼 이유는 없다. 여기까지 언어가 근본은 아니라는 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## Our species homo sapiens has been astonishingly [[successful, which depended in part on language]], first as an effective contributor to [[collaborative]] problem solving ...",
+   "why": "⑤ 뒤: 인류의 성공은 언어 덕분 — 다시 언어의 중요성! cooperate = collaborative",
+   "say": "5번 뒤를 보세요. 호모 사피엔스는 놀랍게 성공했는데, 그건 부분적으로 언어 덕분이었다. 갑자기 언어가 중요하다는 이야기로 바뀌었죠. 이 사이에 Nevertheless 문장이 있어야 해요. cooperate가 collaborative로 이어지는 것도 보세요. 정답은 5번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Nevertheless = 양보(그럼에도 불구하고)",
+     "d": "앞 내용을 인정하면서 반대 말을 한다. '근본은 아니다' → '그래도 중요하다'."
+    },
+    {
+     "t": "재진술: cooperate = collaborative",
+     "d": "주어진 문장의 cooperate(협력하다)를 뒤에서 collaborative로 받는다."
+    },
+    {
+     "t": "fundamental = 근본적인, 기본이 되는",
+     "d": "not fundamental to all kinds of thinking: 모든 사고의 기본은 아니다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Nevertheless는 그럼에도 불구하고, 앞을 인정하면서 반대 이야기를 해요. 둘째, cooperate를 collaborative로 다시 말한 재진술이에요. 셋째, fundamental은 근본적인, 기본이 되는이라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 언어가 사고의 기본은 아니다, 5번 뒤는 인류의 성공이 언어 덕분이다. 그 사이를 Nevertheless 문장이 이어 줘요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

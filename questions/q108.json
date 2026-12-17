@@ -1,0 +1,77 @@
+{
+ "no": 108,
+ "type": "insert",
+ "src": "2023 고1 6월",
+ "ans": 5,
+ "given": "As children absorb more evidence from the world around them, certain possibilities become much more likely and more useful and harden into knowledge or beliefs.",
+ "passage": "According to educational psychologist Susan Engel, curiosity begins to decrease as young as four years old. By the time we are adults, we have fewer questions and more default settings. As Henry James put it, \"Disinterested curiosity is past, the mental grooves and channels set.\" ( ① ) The decline in curiosity can be traced in the development of the brain through childhood. ( ② ) Though smaller than the adult brain, the infant brain contains millions more neural connections. ( ③ ) The wiring, however, is a mess; the lines of communication between infant neurons are far less efficient than between those in the adult brain. ( ④ ) The baby's perception of the world is consequently both intensely rich and wildly disordered. ( ⑤ ) The neural pathways that enable those beliefs become faster and more automatic, while the ones that the child doesn't use regularly are pruned away.",
+ "note": "* default setting: 기본값  ** groove: 고랑  *** prune: 가지치기하다",
+ "chain": [
+  "주어진 문장: 아이들이 증거를 흡수하며 가능성이 knowledge or beliefs(지식이나 믿음)로 굳어진다",
+  "⑤ 앞: 아기의 인식은 풍부하지만 무질서하다 (아직 '믿음'은 없음)",
+  "⑤ 뒤: those beliefs(그 믿음들) = 주어진 문장의 beliefs → 그래서 ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "those + 명사 = 바로 앞의 것을 가리킴",
+   "d": "those beliefs(그 믿음들)는 주어진 문장의 knowledge or beliefs를 가리킨다."
+  },
+  {
+   "t": "As = ~함에 따라",
+   "d": "As children absorb more evidence: 아이들이 증거를 더 많이 흡수함에 따라."
+  },
+  {
+   "t": "시간 흐름: 아기 → 아이",
+   "d": "아기의 뇌(무질서) → 자라면서 믿음이 굳어짐 → 안 쓰는 연결은 잘려 나감."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "108번, 문장 삽입 문제예요. 2023년 고1 6월 모의고사고, 정답은 5번이에요. 지문 끝에 있는 지시어가 결정적인 단서예요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "As children absorb more evidence from the world around them, certain possibilities become much more likely and more useful and harden into knowledge or [[beliefs]].",
+   "why": "[[beliefs]] 믿음 → 뒤에서 '그 믿음들'로 받을 거예요",
+   "say": "주어진 문장이에요. 아이들이 주변 세상에서 더 많은 증거를 흡수함에 따라, 어떤 가능성들은 훨씬 더 유력하고 유용해져서 지식이나 믿음으로 굳어진다. 마지막 단어 beliefs, 믿음을 꼭 기억해 두세요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "The wiring, however, is a mess; the lines of communication between infant neurons are far less efficient ... ( ④ ) The baby's perception of the world is consequently both intensely rich and [[wildly disordered]]. ##( ⑤ )##",
+   "why": "⑤ 앞: 아기의 인식은 풍부하지만 아주 무질서하다 — 아직 '믿음'은 없음",
+   "say": "지문을 보세요. 호기심은 네 살 무렵부터 줄어든다. 아기의 뇌는 연결은 많지만 엉망이다. 그래서 아기가 세상을 보는 방식은 아주 풍부하지만 몹시 무질서하다. 아직 믿음이라는 말은 나오지 않았어요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## The neural pathways that enable {{those beliefs}} become faster and more automatic, while the ones that the child doesn't use regularly are pruned away.",
+   "why": "{{those beliefs}} 그 믿음들 = 주어진 문장의 beliefs! 바로 앞에 있어야 해요",
+   "say": "5번 뒤를 보세요. 그 믿음들을 가능하게 하는 신경 경로는 더 빠르고 자동적으로 되고, 자주 안 쓰는 경로는 잘려 나간다. those beliefs, 그 믿음들이 무엇일까요? 앞에 믿음이 나온 곳은 주어진 문장뿐이에요. 그래서 정답은 5번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "those + 명사 = 바로 앞의 것을 가리킴",
+     "d": "those beliefs(그 믿음들)는 주어진 문장의 knowledge or beliefs를 가리킨다."
+    },
+    {
+     "t": "As = ~함에 따라",
+     "d": "As children absorb more evidence: 아이들이 증거를 더 많이 흡수함에 따라."
+    },
+    {
+     "t": "시간 흐름: 아기 → 아이",
+     "d": "아기의 뇌(무질서) → 자라면서 믿음이 굳어짐 → 안 쓰는 연결은 잘려 나감."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, those 더하기 명사는 바로 앞의 것을 가리켜요. those beliefs는 주어진 문장의 beliefs예요. 둘째, 문장 앞의 As는 무엇함에 따라라는 뜻이에요. 셋째, 아기에서 아이로 가는 시간 흐름을 따라가세요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 무질서한 아기의 인식, 주어진 문장에서 아이가 자라며 믿음이 굳어지고, 5번 뒤는 그 믿음을 만드는 신경 경로예요. those beliefs 하나로 끝나는 문제였어요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "no": 17,
+ "type": "order",
+ "src": "2019 고1 3월",
+ "ans": 4,
+ "order": "C - A - B",
+ "given": "The basic difference between <b class=\"s k\">an AI robot and a normal robot</b> is the ability of the robot and its software to make decisions, and learn and adapt to its environment based on data from its sensors.",
+ "A": "<b class=\"s c\">For instance</b>, if faced with the same situation, such as running into an obstacle, then the robot will always do the same thing, such as go around the obstacle to the left. <b class=\"s k\">An AI robot, however</b>, can do two things the normal robot cannot: make decisions and learn from experience.",
+ "B": "<b class=\"s p\">It</b> will <b class=\"s k\">adapt to circumstances</b>, and may do something different each time a situation is faced. The AI robot may try to push the obstacle out of the way, or make up a new route, or change goals.",
+ "C": "To be a bit more specific, <b class=\"s k\">the normal robot</b> shows deterministic behaviors. That is, for a set of inputs, the robot will always produce the same output.",
+ "note": "* deterministic: 결정론적인",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 두 로봇 중 (C)가 <em>the normal robot</em>부터 구체적으로 설명한다 (G→S)"
+  ],
+  [
+   "A",
+   "(C)의 결정론적 행동을 (A) <em>For instance</em>로 예시하고, 중간에 <em>An AI robot, however</em>로 전환한다"
+  ],
+  [
+   "B",
+   "(A)에서 전환된 AI 로봇을 (B) <em>It will adapt ~</em>가 대명사로 받아 부연한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "일반 → 구체 (G-S)",
+   "d": "To be a bit more specific = 좀 더 구체적으로. 큰 설명 뒤에 와요."
+  },
+  {
+   "t": "문장 중간의 전환 신호",
+   "d": "A 중간 An AI robot, however로 보통 로봇에서 AI 로봇으로 넘어가요."
+  },
+  {
+   "t": "대명사 It의 주인",
+   "d": "B의 It = 바로 앞 A 끝의 AI robot. 가장 가까운 명사를 찾아요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "17번, 글의 순서 문제예요. 2019년 고1 3월 모의고사고, 정답은 4번이에요. C, A, B 순서죠. 인공지능 로봇과 보통 로봇을 비교하는 글이에요. 단서를 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "an AI robot and a normal robot",
+   "tip": "두 로봇 중 하나씩 구체화돼요",
+   "say": "주어진 글이에요. an AI robot and a normal robot, 인공지능 로봇과 보통 로봇의 기본적인 차이는 스스로 결정하고, 배우고, 환경에 적응하는 능력이래요. 두 로봇이 나왔으니 하나씩 자세히 설명하겠죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "To be a bit more specific",
+    "the normal robot"
+   ],
+   "say": "첫 번째는 C예요. To be a bit more specific, 좀 더 구체적으로 말하면 the normal robot, 보통 로봇은 결정론적으로 행동한대요. 같은 입력이면 늘 같은 결과를 낸다는 거죠. 주어진 글의 큰 설명을 구체적으로 풀기 시작해요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "For instance",
+    "An AI robot, however"
+   ],
+   "say": "두 번째는 A예요. For instance, 예를 들어 장애물을 만나면 보통 로봇은 늘 왼쪽으로 돌아간대요. C의 예시죠. 그런데 중간에 An AI robot, however, 하지만 인공지능 로봇은 결정하고 경험에서 배울 수 있대요. 여기서 이야기가 AI 로봇으로 넘어가요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "B",
+   "hl": [
+    "It will adapt to circumstances",
+    "The AI robot"
+   ],
+   "say": "마지막은 B예요. It will adapt to circumstances, 그것은 상황에 적응한대요. It은 A의 끝에 나온 AI 로봇이에요. The AI robot, 인공지능 로봇은 장애물을 밀거나 새 길을 만들 수도 있대요. A에서 꺼낸 AI 로봇을 B가 부연하는 거예요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "일반 → 구체 (G-S)",
+     "d": "To be a bit more specific = 좀 더 구체적으로. 큰 설명 뒤에 와요."
+    },
+    {
+     "t": "문장 중간의 전환 신호",
+     "d": "A 중간 An AI robot, however로 보통 로봇에서 AI 로봇으로 넘어가요."
+    },
+    {
+     "t": "대명사 It의 주인",
+     "d": "B의 It = 바로 앞 A 끝의 AI robot. 가장 가까운 명사를 찾아요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, To be a bit more specific은 일반적인 말 뒤에 구체적인 설명을 붙여요. 둘째, 단락 중간의 however도 화제를 바꾸는 신호예요. 셋째, 대명사 It은 바로 앞에 나온 가장 가까운 명사를 가리켜요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 보통 로봇을 구체화한 C, 예시 뒤 AI 로봇으로 전환하는 A, 그 AI 로봇을 It으로 받는 B. 그래서 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

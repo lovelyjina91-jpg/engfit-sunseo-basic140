@@ -1,0 +1,103 @@
+{
+ "no": 12,
+ "type": "order",
+ "src": "2018 고1 6월",
+ "ans": 3,
+ "order": "B - C - A",
+ "given": "The scientific study of the physical characteristics of colors can be traced back to <b class=\"s k\">Isaac Newton</b>.",
+ "A": "It was only when Newton placed <b class=\"s k\">a second prism</b> in the path of the spectrum that he found something new. The composite colors produced a white beam. Thus he concluded that white light can be produced by combining the spectral colors.",
+ "B": "<b class=\"s c\">One day</b>, <b class=\"s p\">he</b> spotted a set of prisms at a big county fair. He took them home and began to experiment with them. In a darkened room he allowed <b class=\"s k\">a thin ray of sunlight</b> to fall on a triangular glass prism.",
+ "C": "As soon as <b class=\"s k\">the white ray</b> hit the prism, it separated into the familiar colors of the rainbow. This finding was not new, as humans had observed the rainbow since the beginning of time.",
+ "note": "* composite: 합성의",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>Newton</em>을 (B)가 <em>One day, he</em>로 받아 일화를 시작한다"
+  ],
+  [
+   "C",
+   "(B)의 <em>a thin ray of sunlight</em>를 (C)가 <em>the white ray</em>(관사 the)로 받는다"
+  ],
+  [
+   "A",
+   "첫 실험 결과 확인 뒤 (A) <em>a second prism</em>으로 새 실험이 이어진다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "One day = 일화의 시작",
+   "d": "인물 소개 다음 One day, he로 이야기가 시작돼요."
+  },
+  {
+   "t": "관사 a → the",
+   "d": "a thin ray of sunlight가 처음, the white ray가 다시 나온 것."
+  },
+  {
+   "t": "a second = 두 번째",
+   "d": "두 번째 프리즘은 첫 번째 실험이 끝난 뒤에 나와요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "12번, 글의 순서 문제예요. 2018년 고1 6월 모의고사고, 정답은 3번이에요. B, C, A 순서입니다. 뉴턴의 프리즘 실험 이야기예요. 하나씩 볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": "Isaac Newton",
+   "tip": "뉴턴을 he로 받아 일화가 시작돼요",
+   "say": "주어진 글이에요. 색의 물리적 특성에 대한 과학 연구는 Isaac Newton, 아이작 뉴턴까지 거슬러 올라간대요. 뉴턴이라는 인물이 소개됐으니, 다음 단락은 그를 he로 받으면서 이야기를 시작하겠죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "One day",
+    "he spotted",
+    "a thin ray of sunlight"
+   ],
+   "say": "첫 번째는 B예요. One day, he spotted, 어느 날 그는 장터에서 프리즘을 발견했어요. One day는 일화를 시작하는 말이고, he는 뉴턴이에요. 어두운 방에서 a thin ray of sunlight, 가느다란 햇빛 한 줄기를 프리즘에 비췄대요. 관사 a를 기억하세요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "C",
+   "hl": [
+    "the white ray"
+   ],
+   "say": "두 번째는 C예요. As soon as the white ray hit the prism, 그 백색광이 프리즘에 닿자마자 무지개색으로 갈라졌어요. B에서 a로 처음 나온 햇빛을 the white ray로 다시 받은 거예요. 하지만 이건 새로운 발견은 아니었대요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "a second prism"
+   ],
+   "say": "마지막은 A예요. 뉴턴이 a second prism, 두 번째 프리즘을 놓았을 때 비로소 새로운 걸 발견했어요. 색들이 다시 합쳐져 흰빛이 된 거죠. 두 번째 프리즘은 첫 번째 실험이 끝나야 나올 수 있으니까 A가 마지막이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "One day = 일화의 시작",
+     "d": "인물 소개 다음 One day, he로 이야기가 시작돼요."
+    },
+    {
+     "t": "관사 a → the",
+     "d": "a thin ray of sunlight가 처음, the white ray가 다시 나온 것."
+    },
+    {
+     "t": "a second = 두 번째",
+     "d": "두 번째 프리즘은 첫 번째 실험이 끝난 뒤에 나와요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 인물 소개 뒤 One day는 일화가 시작된다는 신호예요. 둘째, a로 처음 나온 것은 다음에 the로 다시 나와요. a thin ray가 the white ray가 됐죠. 셋째, a second는 첫 번째 다음에 온다는 순서 단서예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 뉴턴을 he로 받아 시작하는 B, 햇빛을 the white ray로 받는 C, 두 번째 프리즘으로 새 발견을 한 A. 그래서 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

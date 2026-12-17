@@ -1,0 +1,77 @@
+{
+ "no": 71,
+ "type": "insert",
+ "src": "2018 고1 11월",
+ "ans": 5,
+ "given": "However, as society becomes more diverse, the likelihood that people share assumptions and values diminishes.",
+ "passage": "The way we communicate influences our ability to build strong and healthy communities. Traditional ways of building communities have emphasized debate and argument. ( ① ) For example, the United States has a strong tradition of using town hall meetings to deliberate important issues within communities. ( ② ) In these settings, advocates for each side of the issue present arguments for their positions, and public issues have been discussed in such public forums. ( ③ ) Yet for debate and argument to work well, people need to come to such forums with similar assumptions and values. ( ④ ) The shared assumptions and values serve as a foundation for the discussion. ( ⑤ ) As a result, forms of communication such as argument and debate become polarized, which may drive communities apart as opposed to bringing them together.",
+ "note": "",
+ "chain": [
+  "⑤ 앞: 공유된 가정과 가치가 토론의 기반이 된다 (shared)",
+  "주어진 문장: However, 사회가 다양해지면 가정과 가치를 공유할 가능성이 줄어든다",
+  "⑤ 뒤: As a result, 토론이 양극화된다 = 공유가 줄어든 결과 → ⑤번"
+ ],
+ "notes": [
+  {
+   "t": "However = 반대 전환",
+   "d": "공유된 가치가 기반이다(X) → 그런데 공유할 가능성이 줄어든다(Y)."
+  },
+  {
+   "t": "As a result = 결과",
+   "d": "양극화된다의 원인은 '공유 가능성이 줄어든다'. 원인 문장이 앞에 있어야 한다."
+  },
+  {
+   "t": "어휘: diminish / polarized",
+   "d": "diminish 줄어들다, polarized 양극화된, as opposed to ~와는 반대로."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "71번, 문장 삽입 문제예요. 2018년 고1 11월 모의고사고, 정답은 5번이에요. 토론과 공동체에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, as society becomes more diverse, the likelihood that people [[share assumptions and values]] [[diminishes]].",
+   "why": "{{However}} → 앞은 '공유가 중요하다', 뒤는 '공유가 줄어든다'",
+   "say": "주어진 문장은, 하지만 사회가 더 다양해지면서, 사람들이 가정과 가치를 공유할 가능성은 줄어든다, 예요. 단서는 However, 하지만. 앞에는 반대로 가정과 가치를 공유하는 것이 중요하다는 이야기가 나와야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 앞",
+   "text": "Yet for debate and argument to work well, people need to come to such forums with [[similar assumptions and values]]. ( ④ ) [[The shared assumptions and values]] serve as a foundation for the discussion. ##( ⑤ )##",
+   "why": "⑤ 앞: 비슷한 가정과 가치 = 토론의 기반",
+   "say": "지문을 보세요. 토론이 잘 되려면 사람들이 비슷한 가정과 가치를 가지고 와야 해요. 그리고 4번 뒤에서, 공유된 가정과 가치가 토론의 기반이 된다고 해요. 여기까지는 공유가 중요하다는 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ⑤ 뒤",
+   "text": "##( ⑤ )## {{As a result}}, forms of communication such as argument and debate become [[polarized]], which may drive communities apart ...",
+   "why": "{{As a result}} → 양극화의 원인 = 공유가 줄어든 것!",
+   "say": "5번 뒤는 As a result, 그 결과, 토론이 양극화되어 공동체를 갈라놓을 수 있다, 예요. 공유가 기반이라는 말 바로 뒤에 양극화가 오면 이상하죠. 공유할 가능성이 줄어든다는 주어진 문장이 들어가야 그 결과로 양극화가 이어져요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "However = 반대 전환",
+     "d": "공유된 가치가 기반이다(X) → 그런데 공유할 가능성이 줄어든다(Y)."
+    },
+    {
+     "t": "As a result = 결과",
+     "d": "양극화된다의 원인은 '공유 가능성이 줄어든다'. 원인 문장이 앞에 있어야 한다."
+    },
+    {
+     "t": "어휘: diminish / polarized",
+     "d": "diminish 줄어들다, polarized 양극화된, as opposed to ~와는 반대로."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, However는 반대 전환이에요. 공유가 중요하다에서 공유가 줄어든다로 바뀌어요. 둘째, As a result는 결과를 말하니 원인 문장이 바로 앞에 있어야 해요. 셋째, diminish는 줄어들다, polarized는 양극화된이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 5번 앞은 공유된 가치가 기반이라는 내용, 5번에 공유가 줄어든다는 However 문장, 그 결과 양극화가 와요. 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "no": 116,
+ "type": "irrel",
+ "src": "2017 고1 11월",
+ "ans": 4,
+ "passage": "In countries such as Sweden, the Netherlands, and Kazakhstan, the media are owned by the public but operated by the government. Under this system of ownership, revenue covering the operating costs of newspapers, television stations, and radio stations is generated through public taxes. ① Because of this system of public financing, regulations and policies in many of these countries are designed to guarantee a diversity of sources of information. ② For example, Swedish law requires that at least two newspapers be published in every town. ③ One newspaper is generally liberal, and the second is conservative. ④ Typically, the Swedish prefer watching television to reading newspapers. ⑤ In cases in which one of the papers is unprofitable, Swedish law requires that the town taxes and donations from the city go to support the struggling paper.",
+ "note": "",
+ "chain": [
+  "주제: 공공 재정 덕분에 정보원의 다양성(a diversity of sources of information)을 보장하는 규제가 있다",
+  "②③⑤: For example 스웨덴 법 — 마을마다 신문 2개 이상, 진보·보수 하나씩, 적자 신문은 세금으로 지원",
+  "④: 스웨덴 사람은 신문보다 TV를 더 좋아한다 → 신문의 다양성 보장과 무관"
+ ],
+ "notes": [
+  {
+   "t": "For example = 예시형(G-S)",
+   "d": "앞의 일반 진술(다양성 보장)을 구체적 예(스웨덴 법)로 보여 준다."
+  },
+  {
+   "t": "주제문 + 예시들 구조",
+   "d": "예시 문장들은 모두 주제를 뒷받침해야 한다. 예시 중간의 엉뚱한 사실이 정답."
+  },
+  {
+   "t": "require that + 동사원형",
+   "d": "requires that two newspapers be published: 요구의 that절엔 동사원형."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "116번, 무관한 문장 문제예요. 2017년 고1 11월 모의고사고, 정답은 4번이에요. 주제부터 잡아 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "... the media are owned by the public but operated by the government. ... ① Because of this system of public financing, [[regulations and policies]] in many of these countries [[are designed to guarantee a diversity of sources of information]].",
+   "why": "주제: 규제와 정책이 [[정보원의 다양성]]을 보장한다",
+   "say": "스웨덴, 네덜란드 같은 나라에서는 언론을 국민이 소유하고 정부가 운영하며, 운영비는 세금으로 충당한다고 해요. 1번이 핵심이에요. 이런 공공 재정 덕분에 규제와 정책이 a diversity of sources of information, 정보원의 다양성을 보장하도록 만들어져 있다. 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② {{For example}}, Swedish law requires that [[at least two newspapers]] be published in every town. ③ One newspaper is generally [[liberal]], and the second is [[conservative]]. ... ⑤ ... Swedish law requires that the town taxes and donations ... go to [[support the struggling paper]].",
+   "why": "For example 스웨덴 법: 신문 2개 · 진보와 보수 · 어려운 신문 지원 → 모두 ‘다양성 보장’",
+   "say": "2번 For example, 예를 들어 스웨덴 법은 마을마다 신문을 적어도 두 개 발행하게 해요. 3번, 하나는 진보, 하나는 보수예요. 5번, 신문 하나가 적자가 나면 세금과 기부금으로 그 신문을 도와요. 모두 다양한 목소리가 사라지지 않게 지키는 예시죠."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ Typically, the Swedish [[prefer watching television to reading newspapers]].##",
+   "why": "스웨덴 사람의 취향(TV 선호) → 법으로 다양성을 보장한다는 주제와 무관",
+   "say": "그런데 4번은 보통 스웨덴 사람들은 신문 읽기보다 TV 보기를 더 좋아한다는 내용이에요. prefer A to B, B보다 A를 더 좋아한다. 신문과 TV라는 언론 소재는 같지만, 법으로 정보의 다양성을 보장한다는 주제와는 관계가 없어요. 예시들 사이에 끼어든 엉뚱한 사실이죠."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "For example = 예시형(G-S)",
+     "d": "앞의 일반 진술(다양성 보장)을 구체적 예(스웨덴 법)로 보여 준다."
+    },
+    {
+     "t": "주제문 + 예시들 구조",
+     "d": "예시 문장들은 모두 주제를 뒷받침해야 한다. 예시 중간의 엉뚱한 사실이 정답."
+    },
+    {
+     "t": "require that + 동사원형",
+     "d": "requires that two newspapers be published: 요구의 that절엔 동사원형."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, For example은 예시형 연결어로 일반 진술을 구체적으로 보여 줘요. 둘째, 예시들은 모두 주제를 뒷받침해야 해요. 셋째, require that 뒤에는 동사원형이 와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 신문의 다양성을 지키는 스웨덴 법 예시들 사이에, 4번만 TV 취향 이야기가 끼어 있었어요. 정답은 4번이에요. 수고 많았어요!"
+  }
+ ]
+}

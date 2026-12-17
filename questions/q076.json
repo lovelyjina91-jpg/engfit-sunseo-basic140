@@ -1,0 +1,77 @@
+{
+ "no": 76,
+ "type": "insert",
+ "src": "2019 고1 6월",
+ "ans": 4,
+ "given": "Instead of that, say to them, ‘I can’t deal with that now but what I can do is I can ask Brian to give you a hand and he should be able to explain them.’",
+ "passage": "Whenever you say what you can’t do, say what you can do. This ends a sentence on a positive note and has a much lower tendency to cause someone to challenge it. ( ① ) Consider this situation ― a colleague comes up to you and asks you to look over some figures with them before a meeting they are having tomorrow. ( ② ) You simply say, ‘No, I can’t deal with this now.’ ( ③ ) This may then lead to them insisting how important your input is, increasing the pressure on you to give in. ( ④ ) Or, ‘I can’t deal with that now but I can find you in about half an hour when I have finished.’ ( ⑤ ) Either of these types of responses are better than ending it with a negative.",
+ "note": "",
+ "chain": [
+  "주어진 문장의 Instead of that: 앞에 '하지 말아야 할 대답(부정적인 거절)'이 먼저 나와야 한다",
+  "④ 앞: 'No, I can't deal with this now.'라고 거절 → 상대가 더 조르며 압박이 커진다 (문제 상황)",
+  "④ 뒤: Or로 두 번째 대안이 이어지고, Either of these로 두 대답을 묶는다 → 첫 번째 대안이 ④에 들어가야 한다"
+ ],
+ "notes": [
+  {
+   "t": "Instead of that = 그것 대신에",
+   "d": "that이 가리키는 '나쁜 방법'이 앞에 있어야 하고, 뒤에는 좋은 대안이 온다."
+  },
+  {
+   "t": "Or = 또 다른 선택지를 덧붙임",
+   "d": "Or 앞에 이미 대안이 하나 있어야 한다. Or가 갑자기 처음 대안이면 흐름이 끊긴다."
+  },
+  {
+   "t": "Either of these = 둘 중 어느 것이든",
+   "d": "these가 '대답 두 개'를 가리키므로 좋은 대답 두 개가 앞에 다 나와야 한다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "76번, 문장 삽입 문제예요. 2019년 고1 6월 모의고사고, 정답은 4번이에요. 못 하는 것만 말하지 말고 할 수 있는 것도 말하라는 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{Instead of that}}, say to them, ‘I can’t deal with that now but [[what I can do is]] I can ask Brian to give you a hand ...’",
+   "why": "{{Instead of that}} → 앞에 '나쁜 대답'이 먼저! / 이 문장 = 할 수 있는 것을 말하는 첫 번째 좋은 대답",
+   "say": "주어진 문장은 그것 대신에, 이렇게 말하라. 지금은 못 하지만 브라이언에게 도와 달라고 부탁할 수 있다. 단서는 Instead of that, 그것 대신에예요. 그러니까 앞에는 하지 말아야 할 나쁜 대답이 먼저 나와야 해요. 그리고 이 문장 자체는 할 수 있는 것을 말하는 좋은 대답이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "You simply say, [[‘No, I can’t deal with this now.’]] ( ③ ) This may then lead to them insisting how important your input is, [[increasing the pressure on you to give in]]. ##( ④ )##",
+   "why": "④ 앞: 못 한다고만 말함 → 압박이 커짐 = that이 가리키는 나쁜 대답",
+   "say": "지문을 보세요. 동료가 내일 회의 전에 숫자를 같이 봐 달라고 부탁해요. 그런데 그냥 안 돼, 지금은 못 해, 라고만 말해요. 그러면 상대가 네 도움이 꼭 필요하다고 조르고, giving in, 결국 들어주라는 압박이 커져요. 이게 바로 나쁜 대답이고, that이 가리키는 내용이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## {{Or}}, ‘I can’t deal with that now but [[I can find you in about half an hour]] when I have finished.’ ( ⑤ ) {{Either of these}} types of responses are better ...",
+   "why": "{{Or}} = 두 번째 대안 → 첫 번째 대안(주어진 문장)이 ④에!",
+   "say": "이제 4번 뒤를 보세요. Or, 또는, 지금은 못 하지만 30분 뒤에 찾아갈게. Or는 또 다른 대안을 덧붙이는 말이라서 앞에 첫 번째 대안이 있어야 해요. 마지막 문장의 Either of these, 이 둘 중 어느 쪽이든도 좋은 대답 두 개를 가리켜요. 그래서 첫 번째 대안인 주어진 문장은 4번에 들어가요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "Instead of that = 그것 대신에",
+     "d": "that이 가리키는 '나쁜 방법'이 앞에 있어야 하고, 뒤에는 좋은 대안이 온다."
+    },
+    {
+     "t": "Or = 또 다른 선택지를 덧붙임",
+     "d": "Or 앞에 이미 대안이 하나 있어야 한다. Or가 갑자기 처음 대안이면 흐름이 끊긴다."
+    },
+    {
+     "t": "Either of these = 둘 중 어느 것이든",
+     "d": "these가 '대답 두 개'를 가리키므로 좋은 대답 두 개가 앞에 다 나와야 한다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Instead of that, 그것 대신에. that이 가리키는 나쁜 방법이 앞에 있어야 해요. 둘째, Or는 또 다른 선택지를 덧붙이는 말이라 앞에 대안이 하나 있어야 해요. 셋째, Either of these, 이 둘 중 어느 것이든. 앞에 두 개가 다 나와야 해요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 4번 앞은 거절해서 압박이 커지는 나쁜 대답, 4번 뒤는 Or로 시작하는 두 번째 대안이에요. 그 사이에 첫 번째 대안이 들어가야 하죠. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

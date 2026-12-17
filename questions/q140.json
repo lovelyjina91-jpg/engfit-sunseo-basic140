@@ -1,0 +1,76 @@
+{
+ "no": 140,
+ "type": "irrel",
+ "src": "2023 고1 11월",
+ "ans": 3,
+ "passage": "In statistics, the law of large numbers describes a situation where having more data is better for making predictions. According to it, the more often an experiment is conducted, the closer the average of the results can be expected to match the true state of the world. ① For instance, on your first encounter with the game of roulette, you may have beginner’s luck after betting on 7. ② But the more often you repeat this bet, the closer the relative frequency of wins and losses is expected to approach the true chance of winning, meaning that your luck will at some point fade away. ③ Each number’s symbolic meanings can be interpreted in various ways and are promising in situations that may change unexpectedly. ④ Similarly, car insurers collect large amounts of data to figure out the chances that drivers will cause accidents, depending on their age, region, or car brand. ⑤ Both casinos and insurance industries rely on the law of large numbers to balance individual losses.",
+ "note": "",
+ "chain": [
+  "주제: 대수의 법칙 — 실험을 더 자주 할수록 결과의 평균이 실제 상태에 가까워진다",
+  "①②④⑤: For instance 룰렛의 초보자 운 · 반복할수록 실제 승률에 가까워짐 · Similarly 보험사의 데이터 수집 · 카지노와 보험 모두 이 법칙에 의존",
+  "③: 숫자의 상징적 의미는 다양하게 해석된다 → 7이라는 숫자에서 연상된 엉뚱한 이야기"
+ ],
+ "notes": [
+  {
+   "t": "the 비교급, the 비교급",
+   "d": "the more often ~, the closer ~ = 더 자주 할수록 더 가까워진다."
+  },
+  {
+   "t": "For instance / Similarly",
+   "d": "① For instance 룰렛 → ④ Similarly 자동차 보험. ⑤에서 둘을 묶는다."
+  },
+  {
+   "t": "연상 함정: 숫자 7 → 숫자의 의미",
+   "d": "① betting on 7의 '숫자'를 이용해 ③에서 숫자의 상징으로 빠진다. 주제와 무관."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "140번, 무관한 문장 문제예요. 2023년 고1 11월 모의고사고, 정답은 3번이에요. 주제부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "In statistics, the law of large numbers describes a situation where having more data is better for making predictions. According to it, [[the more often an experiment is conducted, the closer the average of the results can be expected to match the true state of the world]].",
+   "why": "주제: 대수의 법칙 — [[더 자주 할수록]] 평균이 [[실제에 가까워진다]]",
+   "say": "통계학에서 대수의 법칙은 데이터가 많을수록 예측에 더 좋다는 법칙이에요. 그 법칙에 따르면 the more often an experiment is conducted, the closer, 실험을 더 자주 할수록 결과의 평균이 세상의 실제 상태에 더 가까워져요. 이게 주제예요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "① {{For instance}}, on your first encounter with the game of roulette, you may have beginner’s luck after betting on 7. ② But [[the more often you repeat this bet, the closer]] the relative frequency of wins and losses is expected to approach the true chance of winning ... ④ {{Similarly}}, car insurers [[collect large amounts of data]] ... ⑤ Both casinos and insurance industries [[rely on the law of large numbers]] ...",
+   "why": "① For instance 룰렛 → ② 반복할수록 실제 승률로 · ④ Similarly 보험사 → ⑤ 둘 다 대수의 법칙",
+   "say": "1번 For instance, 예를 들어 룰렛을 처음 해서 7에 걸면 초보자의 운이 따를 수도 있어요. 2번, 하지만 더 자주 반복할수록 승패 비율이 진짜 승률에 가까워져서 운은 사라져요. 4번 Similarly, 마찬가지로 자동차 보험사도 많은 데이터를 모아 사고 확률을 계산해요. 5번, 카지노와 보험 모두 대수의 법칙에 의존하죠."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##③ Each number’s [[symbolic meanings]] can be interpreted in various ways and are promising in situations that may change unexpectedly.##",
+   "why": "숫자의 ‘상징적 의미’ → 대수의 법칙과 무관. ① 숫자 7에서 연상시킨 함정",
+   "say": "그런데 3번은 각 숫자의 상징적인 의미는 여러 가지로 해석될 수 있고, 예상 못한 상황에서 유망하다는 내용이에요. 1번의 숫자 7을 보고 숫자 이야기로 빠지게 만든 함정이죠. 데이터가 많을수록 실제에 가까워진다는 주제와는 전혀 관계가 없어요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "the 비교급, the 비교급",
+     "d": "the more often ~, the closer ~ = 더 자주 할수록 더 가까워진다."
+    },
+    {
+     "t": "For instance / Similarly",
+     "d": "① For instance 룰렛 → ④ Similarly 자동차 보험. ⑤에서 둘을 묶는다."
+    },
+    {
+     "t": "연상 함정: 숫자 7 → 숫자의 의미",
+     "d": "① betting on 7의 '숫자'를 이용해 ③에서 숫자의 상징으로 빠진다. 주제와 무관."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, the 비교급, the 비교급은 할수록 더 하다는 뜻으로 이 글의 핵심이에요. 둘째, For instance와 Similarly로 두 예시를 나란히 보여 줘요. 셋째, 앞 단어에서 연상시켜 다른 주제로 빠지는 문장을 조심하세요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 룰렛과 보험으로 대수의 법칙을 설명하는 글에서, 3번만 숫자의 상징 이야기로 빠졌어요. 정답은 3번이에요. 끝까지 수고 많았어요!"
+  }
+ ]
+}

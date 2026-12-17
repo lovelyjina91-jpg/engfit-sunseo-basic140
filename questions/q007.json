@@ -1,0 +1,107 @@
+{
+ "no": 7,
+ "type": "order",
+ "src": "2017 고1 11월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "Memory has two types — implicit and explicit memory. When you learn things without really thinking about it, it's implicit memory or body memory. <b class=\"s k\">Knowing how to breathe</b> when you were born is an implicit memory.",
+ "A": "<b class=\"s k\">Explicit memories</b>, <b class=\"s c\">on the other hand</b>, are the memories or the specific things that you consciously try to recall. <b class=\"s k\">You use explicit memory every day</b> on a conscious level.",
+ "B": "<b class=\"s d\">No one taught this to you.</b> Some of the things you've learned since childhood also become <b class=\"s k\">implicit memories</b>. Implicit memories are imprinted in the brain's autonomic portion; that is why even after years of not riding a bike you still know how to ride.",
+ "C": "<b class=\"s k\">Trying to find the keys</b>, trying to remember when an event is supposed to take place, where it's going to be held, and with whom you are going. Explicit memories are the tasks you have written down on your calendar or planner.",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 '호흡'을 (B)가 <em>No one taught this to you</em>의 <em>this</em>로 받는다"
+  ],
+  [
+   "A",
+   "(B)의 implicit 설명 뒤 (A) <em>Explicit memories, on the other hand</em>로 대조 전환한다"
+  ],
+  [
+   "C",
+   "(A)의 <em>You use explicit memory every day</em>의 예로 (C) <em>Trying to find the keys</em>가 이어진다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "지시대명사 this",
+   "d": "this = 숨 쉬는 법. 가리킬 내용이 바로 앞에 있어야 해요."
+  },
+  {
+   "t": "on the other hand = 대조",
+   "d": "implicit 설명이 끝나고 explicit으로 넘어가요. X 다음 Y."
+  },
+  {
+   "t": "implicit vs explicit",
+   "d": "implicit 내재적, 무의식적인 / explicit 외재적, 의식적인"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "7번, 글의 순서 문제예요. 2017년 고1 11월 모의고사고, 정답은 2번이에요. B, A, C 순서죠. 기억의 두 종류를 설명하는 글이에요. 단서를 찾아볼게요."
+  },
+  {
+   "kind": "given",
+   "hl": [
+    "Knowing how to breathe",
+    "an implicit memory"
+   ],
+   "tip": "숨쉬기를 this로 받는 단락은?",
+   "say": "주어진 글이에요. 기억에는 implicit, 내재적 기억과 explicit, 외재적 기억 두 가지가 있대요. 그리고 Knowing how to breathe, 태어날 때 숨 쉬는 법을 아는 것이 an implicit memory, 내재적 기억의 예래요. 마지막 문장의 숨쉬기를 기억하세요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "No one taught this to you",
+    "implicit memories"
+   ],
+   "say": "첫 번째는 B예요. No one taught this to you, 아무도 이것을 가르쳐 주지 않았죠. 여기서 this가 바로 숨 쉬는 법이에요. 그리고 implicit memories, 어릴 때 배운 것들도 내재적 기억이 된대요. 자전거 타는 법처럼요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "Explicit memories",
+    "on the other hand",
+    "You use explicit memory every day"
+   ],
+   "say": "두 번째는 A예요. Explicit memories, on the other hand, 반면에 외재적 기억은 의식적으로 떠올리려는 기억이래요. on the other hand로 내재적 기억에서 외재적 기억으로 넘어가죠. 그리고 You use explicit memory every day, 매일 이 기억을 쓴다고 해요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "Trying to find the keys"
+   ],
+   "say": "마지막은 C예요. Trying to find the keys, 열쇠를 찾으려고 애쓰는 것, 행사가 언제 어디서 열리는지 기억하려는 것. 모두 A에서 말한 매일 쓰는 외재적 기억의 예시예요. 그래서 A 다음에 C가 와요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "지시대명사 this",
+     "d": "this = 숨 쉬는 법. 가리킬 내용이 바로 앞에 있어야 해요."
+    },
+    {
+     "t": "on the other hand = 대조",
+     "d": "implicit 설명이 끝나고 explicit으로 넘어가요. X 다음 Y."
+    },
+    {
+     "t": "implicit vs explicit",
+     "d": "implicit 내재적, 무의식적인 / explicit 외재적, 의식적인"
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 지시대명사 this는 바로 앞의 내용을 가리켜요. 여기서는 숨 쉬는 법이에요. 둘째, on the other hand는 반대편 이야기로 넘어가는 대조의 연결어예요. 셋째, implicit은 내재적, explicit은 외재적이라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 숨쉬기를 this로 받는 B, on the other hand로 외재적 기억을 꺼내는 A, 그 예시인 C. 그래서 정답은 2번이에요. 잘 따라왔어요!"
+  }
+ ]
+}

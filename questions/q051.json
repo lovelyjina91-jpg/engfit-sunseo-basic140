@@ -1,0 +1,103 @@
+{
+ "no": 51,
+ "type": "order",
+ "src": "2023 고1 6월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "Up until about 6,000 years ago, most people were farmers. <b class=\"s k\">Many lived in different places throughout the year</b>, hunting for food or moving their livestock to areas with enough food.",
+ "A": "<b class=\"s c\">For example</b>, priests wanted to know when to carry out religious ceremonies. This was when people first <b class=\"s k\">invented clocks</b>—devices that show, measure, and keep track of passing time.",
+ "B": "<b class=\"s k\">There was no need to tell the time</b> because life depended on natural cycles, such as the changing seasons or sunrise and sunset. Gradually more people started to live in larger settlements, and <b class=\"s k\">some needed to tell the time</b>.",
+ "C": "<b class=\"s k\">Clocks have been important ever since.</b> Today, clocks are used for important things such as setting busy airport timetables—if the time is incorrect, aeroplanes might crash into each other when taking off or landing!",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 떠돌이 생활을 (B) <em>There was no need to tell the time</em>이 부연하고, 정착과 함께 시간의 필요를 꺼낸다"
+  ],
+  [
+   "A",
+   "(B)의 <em>some needed to tell the time</em>을 (A) <em>For example, priests</em>가 예시로 받아 시계 발명으로 잇는다"
+  ],
+  [
+   "C",
+   "(A)의 <em>invented clocks</em>를 (C) <em>Clocks have been important ever since</em>가 이어받아 오늘날로 확장한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "For example 앞엔 일반 진술",
+   "d": "some needed to tell the time(일반) → priests(구체적 예)."
+  },
+  {
+   "t": "ever since = 그때 이후로 쭉",
+   "d": "since가 가리키는 그때(시계 발명)가 앞에 나와 있어야 한다."
+  },
+  {
+   "t": "시간 순서 흐름",
+   "d": "떠돌이 생활 → 정착 → 시계 발명 → 오늘날. 역사 글은 시간 순으로."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "51번, 글의 순서 문제예요. 2023년 고1 6월 모의고사고, 정답은 2번이에요. B, A, C 순서예요. 시계가 왜 발명되었는지 다룬 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "Many lived in different places throughout the year",
+   "tip": "떠돌이 생활과 시간의 관계",
+   "say": "주어진 글이에요. 약 6천 년 전까지 대부분의 사람은 농부였대요. Many lived in different places throughout the year, 많은 사람이 일 년 내내 여러 곳을 옮겨 다니며 사냥하거나 가축을 먹이가 있는 곳으로 데려갔어요. 이런 생활과 시간은 무슨 관계일까요?"
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "There was no need to tell the time",
+    "some needed to tell the time"
+   ],
+   "say": "첫 번째는 B예요. There was no need to tell the time, 시간을 알 필요가 없었대요. 계절이 바뀌고 해가 뜨고 지는 자연의 주기에 맞춰 살았으니까요. 주어진 글의 떠돌이 생활을 더 설명하는 거예요. 그러다 점점 큰 마을에 정착하면서 some needed to tell the time, 시간을 알아야 하는 사람들이 생겼대요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "For example",
+    "invented clocks"
+   ],
+   "say": "두 번째는 A예요. For example, 예를 들어 사제들은 종교 의식을 언제 치를지 알고 싶어 했대요. B의 시간을 알아야 하는 사람들의 예시죠. 그래서 이때 사람들이 처음으로 invented clocks, 시계를 발명했다고 해요. 시간을 보여 주고 재고 기록하는 장치예요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "Clocks have been important ever since."
+   ],
+   "say": "마지막은 C예요. Clocks have been important ever since, 시계는 그때 이후로 쭉 중요했대요. A의 시계 발명을 이어받아 오늘날로 넓히는 거예요. 요즘은 바쁜 공항 시간표에도 쓰이는데, 시간이 틀리면 비행기끼리 부딪힐 수도 있대요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "For example 앞엔 일반 진술",
+     "d": "some needed to tell the time(일반) → priests(구체적 예)."
+    },
+    {
+     "t": "ever since = 그때 이후로 쭉",
+     "d": "since가 가리키는 그때(시계 발명)가 앞에 나와 있어야 한다."
+    },
+    {
+     "t": "시간 순서 흐름",
+     "d": "떠돌이 생활 → 정착 → 시계 발명 → 오늘날. 역사 글은 시간 순으로."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, For example 앞에는 시간을 알아야 하는 사람들이 생겼다는 일반 진술이 있어요. 둘째, ever since는 그때 이후로 쭉이라는 뜻이라 그때가 앞에 나와 있어야 해요. 셋째, 역사 글은 시간 순으로 흘러요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 시간이 필요 없던 시절과 필요해진 변화 B, 사제의 예와 시계 발명 A, 오늘날까지 이어지는 C. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}

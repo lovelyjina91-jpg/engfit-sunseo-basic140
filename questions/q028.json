@@ -1,0 +1,106 @@
+{
+ "no": 28,
+ "type": "order",
+ "src": "2020 고1 6월",
+ "ans": 5,
+ "order": "C - B - A",
+ "given": "When we compare human and animal desire we find many extraordinary differences. Animals tend to eat with their <b class=\"s k\">stomachs</b>, and humans with their <b class=\"s k\">brains</b>.",
+ "A": "<b class=\"s p\">It</b> is due, <b class=\"s c\">also</b>, to the knowledge that, in an insecure world, <b class=\"s k\">pleasure is uncertain</b>. Therefore, the immediate pleasure of eating must be exploited to the full, even though it does violence to the digestion.",
+ "B": "<b class=\"s d\">This</b> is largely due to <b class=\"s k\">anxiety</b>, to the knowledge that a constant supply of food is uncertain. Therefore, they eat as much as possible while they can.",
+ "C": "When <b class=\"s k\">animals' stomachs are full</b>, they stop eating, but <b class=\"s k\">humans are never sure when to stop</b>. When they have eaten as much as their bellies can take, they still feel empty, they still feel an urge for further gratification.",
+ "note": "* gratification: 만족감",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 위장 vs 두뇌 대비를 (C)가 '동물은 멈추고 인간은 못 멈춘다'로 구체화한다"
+  ],
+  [
+   "B",
+   "(C)의 멈추지 못하는 현상을 (B) <em>This is largely due to anxiety</em>가 첫 번째 이유로 받는다"
+  ],
+  [
+   "A",
+   "(B)에 이어 (A) <em>It is due, also, to</em> — 두 번째 이유를 추가한다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "This = 앞 현상 전체",
+   "d": "This = 인간이 언제 멈출지 모르는 현상. 현상 다음 이유가 와요."
+  },
+  {
+   "t": "also = 두 번째 이유 추가",
+   "d": "due to anxiety 첫 번째 이유, It is due, also, to 두 번째 이유."
+  },
+  {
+   "t": "be due to = ~ 때문이다",
+   "d": "due to 뒤에는 명사가 와요. due to anxiety 불안 때문에"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "28번, 글의 순서 문제예요. 2020년 고1 6월 모의고사고, 정답은 5번이에요. C, B, A 순서입니다. 동물과 인간의 먹는 욕망을 비교하는 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": [
+    "Animals tend to eat with their stomachs",
+    "brains"
+   ],
+   "tip": "동물과 인간의 차이가 구체화돼요",
+   "say": "주어진 글이에요. 인간과 동물의 욕망을 비교하면 놀라운 차이가 있대요. Animals tend to eat with their stomachs, 동물은 위장으로 먹고, 인간은 brains, 뇌로 먹는 경향이 있대요. 이 대비를 다음 단락이 구체적으로 풀어 줄 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "When animals' stomachs are full",
+    "humans are never sure when to stop"
+   ],
+   "say": "첫 번째는 C예요. When animals' stomachs are full, 동물은 배가 부르면 먹기를 멈추지만, humans are never sure when to stop, 인간은 언제 멈춰야 할지 모른대요. 배가 가득 차도 여전히 허전하대요. 주어진 글의 위장과 뇌의 차이를 구체화한 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "B",
+   "hl": [
+    "This is largely due to anxiety"
+   ],
+   "say": "두 번째는 B예요. This is largely due to anxiety, 이것은 주로 불안 때문이래요. This는 C에서 말한 인간이 멈추지 못하는 현상이에요. 음식이 계속 있을지 확실하지 않으니까, 먹을 수 있을 때 최대한 많이 먹는대요. 첫 번째 이유예요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "It is due, also, to",
+    "pleasure is uncertain"
+   ],
+   "say": "마지막은 A예요. It is due, also, to, 그것은 또한 다른 이유 때문이기도 하대요. also가 들어 있죠. 불확실한 세상에서 pleasure is uncertain, 즐거움이 불확실하다는 인식이 두 번째 이유예요. 첫 번째 이유 뒤에 와야 하니까 A가 마지막이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "This = 앞 현상 전체",
+     "d": "This = 인간이 언제 멈출지 모르는 현상. 현상 다음 이유가 와요."
+    },
+    {
+     "t": "also = 두 번째 이유 추가",
+     "d": "due to anxiety 첫 번째 이유, It is due, also, to 두 번째 이유."
+    },
+    {
+     "t": "be due to = ~ 때문이다",
+     "d": "due to 뒤에는 명사가 와요. due to anxiety 불안 때문에"
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, This는 앞에서 말한 현상 전체를 받아요. 현상 다음에 이유가 와요. 둘째, also는 두 번째 이유를 더한다는 신호예요. 셋째, be due to는 때문이다, 뒤에 명사가 와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 동물과 인간의 차이를 보여 주는 C, 첫 번째 이유 불안을 말하는 B, also로 두 번째 이유를 더하는 A. 그래서 정답은 5번이에요. 수고했어요!"
+  }
+ ]
+}

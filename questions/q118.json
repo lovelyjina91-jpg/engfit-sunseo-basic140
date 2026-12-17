@@ -1,0 +1,76 @@
+{
+ "no": 118,
+ "type": "irrel",
+ "src": "2018 고1 6월",
+ "ans": 4,
+ "passage": "Of the many forest plants that can cause poisoning, wild mushrooms may be among the most dangerous. ① This is because people sometimes confuse the poisonous and edible varieties, or they eat mushrooms without making a positive identification of the variety. ② Many people enjoy hunting wild species of mushrooms in the spring season, because they are excellent edible mushrooms and are highly prized. ③ However, some wild mushrooms are dangerous, leading people to lose their lives due to mushroom poisoning. ④ Growing a high-quality product at a reasonable cost is a key aspect to farming edible mushrooms for profit. ⑤ To be safe, a person must be able to identify edible mushrooms before eating any wild one.",
+ "note": "*edible 먹을 수 있는",
+ "chain": [
+  "주제: 야생 버섯(wild mushrooms)은 가장 위험한 식물 중 하나다 — 독버섯과 식용 버섯을 혼동하기 때문",
+  "①②③⑤: 혼동하는 이유 · 봄에 버섯 채취를 즐김 · However 일부는 치명적 · 먹기 전에 식별해야 안전",
+  "④: 식용 버섯을 싸게 재배해 이윤을 낸다 → 버섯 '재배·사업' 이야기로 빠짐"
+ ],
+ "notes": [
+  {
+   "t": "This is because = 앞 문장의 이유",
+   "d": "① This is because ~ 는 첫 문장(야생 버섯이 위험하다)의 이유를 설명한다."
+  },
+  {
+   "t": "같은 소재, 다른 주제 = 함정",
+   "d": "mushrooms는 같지만 ④는 '재배 비용과 이윤'. 야생 버섯의 위험과 무관."
+  },
+  {
+   "t": "identify = 식별하다, 알아보다",
+   "d": "identify edible mushrooms = 먹을 수 있는 버섯을 알아보다. identification은 명사."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "118번, 무관한 문장 문제예요. 2018년 고1 6월 모의고사고, 정답은 4번이에요. 주제부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · 주제",
+   "text": "Of the many forest plants that can cause poisoning, [[wild mushrooms may be among the most dangerous]]. ① {{This is because}} people sometimes [[confuse the poisonous and edible varieties]] ...",
+   "why": "주제: [[야생 버섯]]은 가장 위험하다 — 독버섯과 식용 버섯을 혼동하니까",
+   "say": "첫 문장을 보세요. 중독을 일으키는 많은 숲 식물 중에서 wild mushrooms may be among the most dangerous, 야생 버섯이 가장 위험한 것 중 하나라고 해요. 1번 This is because, 그 이유는 사람들이 독버섯과 먹을 수 있는 버섯을 헷갈리거나, 확인 없이 먹기 때문이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "흐름 확인",
+   "text": "② Many people enjoy hunting [[wild species of mushrooms]] in the spring season ... ③ {{However}}, some [[wild mushrooms are dangerous]], leading people to lose their lives ... ⑤ To be safe, a person must be able to [[identify edible mushrooms]] before eating any wild one.",
+   "why": "② 봄에 야생 버섯 채취 · ③ However 일부는 치명적 · ⑤ 먹기 전에 식별 → 모두 ‘야생 버섯의 위험’",
+   "say": "2번, 많은 사람이 봄에 야생 버섯 따기를 즐겨요. 맛있고 귀하니까요. 3번 However, 하지만 어떤 야생 버섯은 위험해서 목숨을 잃게 하기도 해요. 5번, 안전하려면 야생 버섯을 먹기 전에 먹을 수 있는 버섯인지 알아볼 수 있어야 해요. 모두 야생 버섯의 위험과 안전 이야기예요."
+  },
+  {
+   "kind": "panel",
+   "label": "정답 문장",
+   "text": "##④ Growing a high-quality product at a reasonable cost is a key aspect to [[farming edible mushrooms for profit]].##",
+   "why": "야생 버섯의 위험 ≠ 버섯 [[재배와 이윤]] → 주제 이탈",
+   "say": "그런데 4번은 적당한 비용으로 좋은 품질을 키우는 것이 이윤을 위해 식용 버섯을 재배하는 데 핵심이라는 내용이에요. 버섯이라는 소재는 같지만, 야생 버섯의 위험이 아니라 버섯 농사와 돈벌이 이야기예요. 해설에서도 버섯 재배의 비용 문제는 본문과 거리가 멀다고 해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "This is because = 앞 문장의 이유",
+     "d": "① This is because ~ 는 첫 문장(야생 버섯이 위험하다)의 이유를 설명한다."
+    },
+    {
+     "t": "같은 소재, 다른 주제 = 함정",
+     "d": "mushrooms는 같지만 ④는 '재배 비용과 이윤'. 야생 버섯의 위험과 무관."
+    },
+    {
+     "t": "identify = 식별하다, 알아보다",
+     "d": "identify edible mushrooms = 먹을 수 있는 버섯을 알아보다. identification은 명사."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, This is because는 앞 문장의 이유를 말해요. 둘째, 같은 소재라도 다른 주제면 무관한 문장이에요. 셋째, identify는 식별하다, 알아보다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 야생 버섯은 위험하니 먹기 전에 잘 알아봐야 한다는 글인데, 4번만 버섯 재배 이야기였어요. 정답은 4번이에요. 잘했어요!"
+  }
+ ]
+}

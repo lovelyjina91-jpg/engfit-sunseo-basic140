@@ -1,0 +1,104 @@
+{
+ "no": 32,
+ "type": "order",
+ "src": "2020 고1 11월",
+ "ans": 4,
+ "order": "C - A - B",
+ "given": "Even though <b class=\"s k\">two variables</b> seem to be related, there may not be a causal relationship.",
+ "A": "<b class=\"s d\">Does this mean</b> that the size of one's feet (independent variable) causes an improvement in reading skills (dependent variable)? Certainly not. <b class=\"s k\">This false relationship</b> is caused by a third factor, age, that is related to shoe size as well as reading ability.",
+ "B": "<b class=\"s c\">Hence</b>, when researchers attempt to make causal claims about the relationship between an independent and a dependent variable, they must control for — or rule out — other variables that may be creating a spurious relationship.",
+ "C": "<b class=\"s c\">In fact</b>, <b class=\"s k\">the two variables</b> may merely seem to be associated with each other due to the effect of some third variable. Sociologists call such misleading relationships spurious. <b class=\"s k\">A classic example</b> is the apparent association between children's shoe size and reading ability. It seems that as shoe size increases, reading ability improves.",
+ "note": "* variable: 변인 ** spurious: 허위의, 가짜의",
+ "chain": [
+  [
+   "C",
+   "주어진 글의 <em>two variables</em>를 (C) <em>the two variables</em>가 관사로 받고, 사례(신발 크기와 독해력)를 든다 — G→S"
+  ],
+  [
+   "A",
+   "<span class=\"nb\">(C)의</span> 사례를 (A) <em>Does this mean ~?</em>가 질문으로 받아 \"제3의 요인(나이)\"이라 답한다"
+  ],
+  [
+   "B",
+   "(B) <em>Hence</em> — 사례에서 얻은 교훈을 연구자의 원칙으로 결론짓는다"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "In fact = 구체적 사실 추가",
+   "d": "앞의 말을 더 구체적인 사실로 강화한다. 주장 바로 뒤에 잘 온다."
+  },
+  {
+   "t": "Hence = 인과형 연결어(결론)",
+   "d": "therefore와 같은 뜻. 예시와 설명을 다 듣고 나서 맨 마지막에 온다."
+  },
+  {
+   "t": "상관관계 ≠ 인과관계",
+   "d": "함께 변한다고 원인은 아니다. 제3의 요인(나이)이 숨어 있을 수 있다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "32번, 글의 순서 문제예요. 2020년 고1 11월 모의고사고, 정답은 4번이에요. C, A, B 순서예요. 상관관계와 인과관계를 구별하는 글이에요."
+  },
+  {
+   "kind": "given",
+   "hl": "two variables",
+   "tip": "two variables가 다시 나오는 곳은?",
+   "say": "주어진 글이에요. Even though, 비록 two variables, 두 변인이 서로 관련 있어 보여도, 하나가 다른 하나의 원인인 인과 관계는 아닐 수 있다고 해요. 이게 글 전체의 주장이에요. 이제 이 주장을 설명하는 내용이 이어질 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "C",
+   "hl": [
+    "In fact",
+    "the two variables",
+    "A classic example"
+   ],
+   "say": "첫 번째는 C예요. In fact, 실제로 the two variables, 그 두 변인은 제3의 변인 때문에 관련 있어 보일 뿐일 수 있대요. 주어진 글의 two variables를 the로 다시 받았죠. 그리고 A classic example, 대표적인 예로 아이들의 신발 크기와 읽기 능력을 들어요. 신발이 클수록 읽기를 잘하는 것처럼 보인대요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "Does this mean",
+    "This false relationship"
+   ],
+   "say": "두 번째는 A예요. Does this mean, 이것은 발 크기가 읽기 실력을 좋게 만든다는 뜻일까요? 하고 C의 예를 this로 받아 질문해요. 답은 Certainly not, 당연히 아니죠. This false relationship, 이 거짓 관계는 나이라는 제3의 요인 때문이래요. 나이가 많으면 발도 크고 읽기도 잘하니까요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "B",
+   "hl": [
+    "Hence"
+   ],
+   "say": "마지막은 B예요. Hence, 그러므로로 시작하죠. 예에서 얻은 교훈을 결론으로 정리하는 인과형 연결어예요. 연구자들은 원인과 결과를 주장할 때, 거짓 관계를 만드는 다른 변인들을 반드시 통제하거나 배제해야 한다고 말해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "In fact = 구체적 사실 추가",
+     "d": "앞의 말을 더 구체적인 사실로 강화한다. 주장 바로 뒤에 잘 온다."
+    },
+    {
+     "t": "Hence = 인과형 연결어(결론)",
+     "d": "therefore와 같은 뜻. 예시와 설명을 다 듣고 나서 맨 마지막에 온다."
+    },
+    {
+     "t": "상관관계 ≠ 인과관계",
+     "d": "함께 변한다고 원인은 아니다. 제3의 요인(나이)이 숨어 있을 수 있다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, In fact는 앞의 말을 구체적인 사실로 강화해요. 둘째, Hence는 therefore와 같은 결론의 연결어라서 맨 끝에 와요. 셋째, 함께 변한다고 해서 원인은 아니에요. 제3의 요인이 숨어 있을 수 있어요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. the two variables로 이어받아 예를 드는 C, 그 예에 질문하고 답하는 A, Hence로 결론 내리는 B. 그래서 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

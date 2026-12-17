@@ -1,0 +1,77 @@
+{
+ "no": 85,
+ "type": "insert",
+ "src": "2020 고1 9월",
+ "ans": 3,
+ "given": "The few times that they do occur, it is the possessor who tries to make someone leave the circle.",
+ "passage": "Reciprocity can be explored in captivity by handing one chimpanzee a large amount of food, such as a watermelon or leafy branch, and then observing what follows. ( ① ) The owner will be center stage, with a group of others around him or her, soon to be followed by newly formed groups around those who obtained a sizable share, until all food has been distributed. ( ② ) Beggars may complain and cry, but aggressive conflicts are rare. ( ③ ) She will hit them over their head with her branch or bark at them in a high-pitched voice until they leave her alone. ( ④ ) Whatever their rank, possessors control the food flow. ( ⑤ ) Once chimpanzees enter reciprocity mode, their social rank no longer matters.",
+ "note": "* reciprocity: 호혜주의, 상호의 이익",
+ "chain": [
+  "주어진 문장의 they do occur: they = 바로 앞의 aggressive conflicts (드물게 일어나는 공격적 충돌)",
+  "③ 앞: 공격적인 충돌은 드물다(rare) → The few times 그것이 일어나는 몇 안 되는 경우로 이어짐",
+  "③ 뒤: She, her = 주어진 문장의 the possessor(음식 주인) → 그래서 ③번"
+ ],
+ "notes": [
+  {
+   "t": "they = aggressive conflicts",
+   "d": "'드물다(rare)' 바로 뒤에 '몇 안 되는 경우(The few times)'가 이어진다."
+  },
+  {
+   "t": "대명사 She = the possessor",
+   "d": "She가 처음 나오면 앞에 가리킬 사람(음식 주인)이 있어야 한다."
+  },
+  {
+   "t": "It is ~ who ... 강조 구문",
+   "d": "it is the possessor who ~ = ~하는 것은 바로 주인이다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "85번, 문장 삽입 문제예요. 2020년 고1 9월 모의고사고, 정답은 3번이에요. 침팬지들이 음식을 나누는 모습에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "The few times that {{they}} do occur, it is [[the possessor]] who tries to make someone leave the circle.",
+   "why": "{{they}} = 앞에서 찾기! / [[the possessor]] = 음식 주인 → 뒤에서 She로",
+   "say": "주어진 문장은 그것들이 실제로 일어나는 몇 안 되는 경우에, 누군가를 무리에서 떠나게 하려는 건 바로 음식 주인이다. 단서는 두 개. 첫째, they do occur, 그것들이 일어난다. they가 무엇인지 앞에서 찾아야 해요. 둘째, the possessor, 음식을 가진 주인이 등장해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "The owner will be center stage, with a group of others around him or her ... ( ② ) Beggars may complain and cry, but [[aggressive conflicts are rare]]. ##( ③ )##",
+   "why": "③ 앞: 공격적 충돌은 드물다 → they = aggressive conflicts",
+   "say": "지문을 보세요. 침팬지 한 마리에게 수박 같은 많은 음식을 주면, 주인이 가운데에 있고 다른 침팬지들이 둘러싼다. 음식은 결국 다 나눠진다. 그리고 3번 바로 앞. 조르는 침팬지들이 불평하고 울 수는 있지만, aggressive conflicts are rare, 공격적인 충돌은 드물다. 이 충돌이 바로 they예요. 드물지만, 일어나는 몇 안 되는 경우로 자연스럽게 이어지죠."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## {{She}} will hit them over their head with {{her}} branch or bark at them in a high-pitched voice until they leave her alone.",
+   "why": "{{She}} = the possessor → 주어진 문장이 바로 앞에 → ③번!",
+   "say": "3번 뒤를 보세요. She, 그녀는 나뭇가지로 그들의 머리를 때리거나 높은 소리로 짖는다. 여기서 She는 누구일까요? 앞 문장에는 조르는 침팬지들밖에 없어요. She는 주어진 문장의 the possessor, 음식 주인이에요. 그래서 정답은 3번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "they = aggressive conflicts",
+     "d": "'드물다(rare)' 바로 뒤에 '몇 안 되는 경우(The few times)'가 이어진다."
+    },
+    {
+     "t": "대명사 She = the possessor",
+     "d": "She가 처음 나오면 앞에 가리킬 사람(음식 주인)이 있어야 한다."
+    },
+    {
+     "t": "It is ~ who ... 강조 구문",
+     "d": "it is the possessor who ~ = ~하는 것은 바로 주인이다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 대명사 they는 aggressive conflicts를 가리켜요. 둘째, She가 처음 나오면 앞에 가리킬 사람이 있어야 해요. 여기선 음식 주인이에요. 셋째, it is 강조할 말 who 구문은 바로 그것이라고 강조하는 표현이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞의 공격적 충돌은 드물다, 3번 뒤의 She. 주어진 문장이 they와 the possessor로 앞뒤를 모두 이어 줘요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

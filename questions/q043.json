@@ -1,0 +1,104 @@
+{
+ "no": 43,
+ "type": "order",
+ "src": "2022 고1 6월",
+ "ans": 3,
+ "order": "B - C - A",
+ "given": "Mrs. Klein told her first graders to draw a picture of something to be thankful for. She thought that most of the class would draw turkeys or Thanksgiving tables. But <b class=\"s k\">Douglas drew something different</b>.",
+ "A": "<b class=\"s k\">The class was so responsive</b> that Mrs. Klein had almost forgotten about Douglas. After she had the others at work on another project, she asked Douglas <b class=\"s k\">whose hand it was</b>. He answered softly, \"It's yours. Thank you, Mrs. Klein.\"",
+ "B": "Douglas was a boy who usually spent time alone and stayed around her while his classmates went outside together during break time. <b class=\"s k\">What the boy drew was a hand.</b> But whose hand? His image immediately <b class=\"s k\">attracted the other students' interest</b>.",
+ "C": "<b class=\"s c\">So</b>, <b class=\"s k\">everyone rushed to talk about whose hand it was</b>. \"It must be the hand of God that brings us food,\" said one student. \"A farmer's,\" said a second student, \"because they raise the turkeys.\" \"It looks more like a police officer's,\" added another, \"they protect us.\"",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>something different</em>를 (B) <em>What the boy drew was a hand</em>가 밝힌다 — 재진술"
+  ],
+  [
+   "C",
+   "(B)의 <em>attracted the other students' interest</em>를 (C) <em>So, everyone rushed to talk</em>가 결과로 받는다"
+  ],
+  [
+   "A",
+   "(C)의 여러 반응을 (A) <em>The class was so responsive</em>가 한 마디로 묶어 받는다 — 재진술"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "재진술: 다른 그림 = a hand",
+   "d": "궁금하게 만든 말을 다음 단락이 구체적으로 밝혀 준다."
+  },
+  {
+   "t": "So = 인과형 연결어",
+   "d": "관심을 끌었다 → 그래서 모두 이야기했다. 원인 뒤에 결과."
+  },
+  {
+   "t": "여러 사례 → 한마디 요약",
+   "d": "학생들의 여러 대답을 The class was so responsive로 묶어 받는다."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "43번, 글의 순서 문제예요. 2022년 고1 6월 모의고사고, 정답은 3번이에요. B, C, A 순서예요. 더글러스라는 아이의 그림 이야기예요."
+  },
+  {
+   "kind": "given",
+   "hl": "Douglas drew something different",
+   "tip": "다른 그림, 무엇이었을까?",
+   "say": "주어진 글이에요. 클라인 선생님이 1학년 아이들에게 감사한 것을 그려 보라고 했어요. 대부분 칠면조나 추수감사절 식탁을 그릴 거라 생각했는데, But Douglas drew something different, 더글러스는 뭔가 다른 것을 그렸대요. 무엇을 그렸는지 궁금하죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "What the boy drew was a hand.",
+    "attracted the other students' interest"
+   ],
+   "say": "첫 번째는 B예요. 더글러스는 쉬는 시간에도 혼자 선생님 곁에 있던 아이였대요. What the boy drew was a hand, 그 아이가 그린 건 손이었어요. 주어진 글의 something different를 밝혀 주는 재진술이에요. 그 그림은 곧 다른 학생들의 관심을 끌었대요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "C",
+   "hl": [
+    "So",
+    "everyone rushed to talk about whose hand it was"
+   ],
+   "say": "두 번째는 C예요. So, everyone rushed to talk, 그래서 모두가 누구의 손인지 앞다투어 말했대요. B의 학생들의 관심을 끌었다는 말의 결과예요. 음식을 주시는 신의 손, 칠면조를 키우는 농부의 손, 우리를 지켜 주는 경찰관의 손이라고 저마다 말했어요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "A",
+   "hl": [
+    "The class was so responsive",
+    "whose hand it was"
+   ],
+   "say": "마지막은 A예요. The class was so responsive, 반 아이들의 반응이 너무 뜨거워서 선생님은 더글러스를 잊을 뻔했대요. C의 여러 반응을 한마디로 묶은 재진술이죠. 나중에 누구 손이냐고 묻자, 더글러스는 선생님 손이에요, 고마워요 하고 조용히 대답해요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "재진술: 다른 그림 = a hand",
+     "d": "궁금하게 만든 말을 다음 단락이 구체적으로 밝혀 준다."
+    },
+    {
+     "t": "So = 인과형 연결어",
+     "d": "관심을 끌었다 → 그래서 모두 이야기했다. 원인 뒤에 결과."
+    },
+    {
+     "t": "여러 사례 → 한마디 요약",
+     "d": "학생들의 여러 대답을 The class was so responsive로 묶어 받는다."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, something different가 a hand로 밝혀지는 재진술을 찾아요. 둘째, So는 원인 뒤에 결과를 잇는 인과형 연결어예요. 셋째, 여러 사례가 나온 뒤에는 그걸 한마디로 묶는 문장이 와요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 다른 그림이 손이었다고 밝히는 B, So로 모두의 반응이 이어지는 C, 그 반응을 묶고 이야기를 맺는 A. 정답은 3번이에요. 따뜻한 글이었죠? 수고했어요!"
+  }
+ ]
+}

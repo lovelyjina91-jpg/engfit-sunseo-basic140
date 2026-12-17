@@ -1,0 +1,103 @@
+{
+ "no": 3,
+ "type": "order",
+ "src": "2017 고1 6월",
+ "ans": 2,
+ "order": "B - A - C",
+ "given": "In early 19th century London, a young man named Charles Dickens had a strong desire to be a writer. But <b class=\"s k\">everything seemed to be against him</b>.",
+ "A": "<b class=\"s c\">Moreover</b>, he had so <b class=\"s k\">little confidence</b> in his ability to write that he mailed his writings secretly at night to editors so that nobody would laugh at him. Story after story was refused.",
+ "B": "<b class=\"s p\">He</b> had <b class=\"s k\">never been able to attend school</b> for more than four years. His father had been in jail because he couldn't pay his debts, and this young man often knew the pain of hunger.",
+ "C": "<b class=\"s c\">But</b> one day, one editor <b class=\"s k\">recognized and praised him</b>. The praise that he received from getting one story in print changed his whole life. His works have been widely read and still enjoy great popularity.",
+ "note": "",
+ "chain": [
+  [
+   "B",
+   "주어진 글의 <em>everything ~ against him</em>을 (B)가 '학교 4년도 못 다님'으로 구체화한다"
+  ],
+  [
+   "A",
+   "(A) <em>Moreover</em>로 악조건(<em>little confidence</em>)을 하나 더 추가한다"
+  ],
+  [
+   "C",
+   "(C) <em>But</em>으로 반전 — 편집자가 <em>recognized and praised him</em>, 성공으로 전환"
+  ]
+ ],
+ "notes": [
+  {
+   "t": "일반 → 구체 (G-S)",
+   "d": "everything ~ against him이라는 큰 말 뒤에 학교, 가난 같은 구체적 사실이 와요."
+  },
+  {
+   "t": "Moreover = 추가형 연결어",
+   "d": "같은 방향의 내용을 하나 더 얹어요. 악조건 + 악조건."
+  },
+  {
+   "t": "But = 흐름의 반전",
+   "d": "나쁜 상황이 쌓인 뒤 But one day로 성공 이야기로 바뀌어요."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "3번, 글의 순서 문제예요. 2017년 고1 6월 모의고사고, 정답은 2번이에요. B, A, C 순서예요. 작가 찰스 디킨스의 젊은 시절 이야기인데요, 같이 단서를 찾아봐요."
+  },
+  {
+   "kind": "given",
+   "hl": "everything seemed to be against him",
+   "tip": "불리한 상황이 구체적으로 이어져요",
+   "say": "주어진 글이에요. 19세기 초 런던에 작가가 되고 싶은 젊은이 찰스 디킨스가 있었어요. 그런데 마지막에 everything seemed to be against him, 모든 게 그에게 불리해 보였대요. 이렇게 크게 말했으니, 다음엔 뭐가 불리했는지 구체적으로 나와야겠죠."
+  },
+  {
+   "kind": "step",
+   "i": 0,
+   "para": "B",
+   "hl": [
+    "never been able to attend school"
+   ],
+   "say": "첫 번째는 B예요. He had never been able to attend school, 그는 학교를 4년 넘게 다녀 본 적이 없었어요. 아버지는 빚 때문에 감옥에 갔고, 배고픔도 자주 겪었대요. 모든 게 불리했다는 말의 구체적인 내용이 바로 B예요."
+  },
+  {
+   "kind": "step",
+   "i": 1,
+   "para": "A",
+   "hl": [
+    "Moreover",
+    "little confidence"
+   ],
+   "say": "두 번째는 A예요. A는 Moreover, 게다가로 시작해요. 앞의 어려움에 하나를 더 보태는 말이죠. 그는 little confidence, 자신감이 너무 없어서 밤에 몰래 원고를 보냈고, 작품은 계속 거절당했어요. 악조건 위에 악조건이 쌓인 거예요."
+  },
+  {
+   "kind": "step",
+   "i": 2,
+   "para": "C",
+   "hl": [
+    "But one day",
+    "recognized and praised him"
+   ],
+   "say": "마지막은 C예요. But one day, 그러던 어느 날 한 편집자가 recognized and praised him, 그를 알아보고 칭찬했어요. But으로 흐름이 확 바뀌죠. 어려움이 다 나온 뒤에 반전이 와야 하니까 C가 마지막이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "일반 → 구체 (G-S)",
+     "d": "everything ~ against him이라는 큰 말 뒤에 학교, 가난 같은 구체적 사실이 와요."
+    },
+    {
+     "t": "Moreover = 추가형 연결어",
+     "d": "같은 방향의 내용을 하나 더 얹어요. 악조건 + 악조건."
+    },
+    {
+     "t": "But = 흐름의 반전",
+     "d": "나쁜 상황이 쌓인 뒤 But one day로 성공 이야기로 바뀌어요."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 일반적인 큰 말 뒤에는 구체적인 사실이 와요. 둘째, Moreover는 같은 방향의 내용을 하나 더 얹는 추가형 연결어예요. 셋째, But은 흐름을 반대로 뒤집는 신호예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리해 볼게요. 불리한 상황을 구체화한 B, Moreover로 하나 더 보탠 A, But으로 반전되는 C. 그래서 정답은 2번이에요. 오늘도 잘했어요!"
+  }
+ ]
+}

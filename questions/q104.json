@@ -1,0 +1,77 @@
+{
+ "no": 104,
+ "type": "insert",
+ "src": "2022 고1 11월",
+ "ans": 3,
+ "given": "If we could magically remove the glasses, we would find the two water bodies would not mix well.",
+ "passage": "Take two glasses of water. Put a little bit of orange juice into one and a little bit of lemon juice into the other. ( ① ) What you have are essentially two glasses of water but with a completely different chemical makeup. ( ② ) If we take the glass containing orange juice and heat it, we will still have two different glasses of water with different chemical makeups, but now they will also have different temperatures. ( ③ ) Perhaps they would mix a little where they met; however, they would remain separate because of their different chemical makeups and temperatures. ( ④ ) The warmer water would float on the surface of the cold water because of its lighter weight. ( ⑤ ) In the ocean we have bodies of water that differ in temperature and salt content; for this reason, they do not mix.",
+ "note": "",
+ "chain": [
+  "주어진 문장: 유리잔을 없애면(remove the glasses) 두 물이 잘 섞이지 않을 것이다",
+  "③ 앞: 아직 두 개의 다른 유리잔(two different glasses) 상태 — 잔이 그대로 있음",
+  "③ 뒤: they would mix a little where they met = 잔이 없어져 두 물이 만난 뒤의 이야기 → 그래서 ③번"
+ ],
+ "notes": [
+  {
+   "t": "가정법 과거: If + 과거, would + 동사원형",
+   "d": "If we could remove ~, we would find ~: 만약 ~할 수 있다면 ~할 텐데 (상상)."
+  },
+  {
+   "t": "대명사 they가 가리키는 대상",
+   "d": "③ 뒤 they = 잔에서 나온 두 물(the two water bodies). 잔 안에서는 못 만난다."
+  },
+  {
+   "t": "논리의 끊김 찾기",
+   "d": "잔 속의 물(③ 앞)이 갑자기 '만난 곳에서 섞인다'(③ 뒤)로 바뀐다 → 빈틈!"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "104번, 문장 삽입 문제예요. 2022년 고1 11월 모의고사고, 정답은 3번이에요. 상상 실험 지문이에요. 같이 따라가 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "If we could [[magically remove the glasses]], we would find [[the two water bodies would not mix well]].",
+   "why": "[[remove the glasses]] 잔을 없앤다 → 이제야 두 물이 '만날' 수 있어요",
+   "say": "주어진 문장이에요. 만약 마법처럼 유리잔을 없앨 수 있다면, 두 물이 잘 섞이지 않는다는 걸 알게 될 것이다. 핵심은 remove the glasses, 잔을 없앤다예요. 잔이 있으면 두 물은 만날 수 없죠. 잔을 없애야 섞이는지 아닌지 이야기할 수 있어요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 앞",
+   "text": "If we take the glass containing orange juice and heat it, we will still [[have two different glasses]] of water with different chemical makeups, but now they will also have different temperatures. ##( ③ )##",
+   "why": "③ 앞: 아직 잔이 두 개 그대로 — 화학 성분도, 온도도 다른 두 잔",
+   "say": "지문을 보세요. 물 두 잔에 오렌지 주스와 레몬 주스를 넣는다. 오렌지 주스를 넣은 잔을 데우면, 여전히 성분이 다른 두 잔의 물이 있지만 이제 온도도 다르다. 여기까지는 아직 잔 두 개가 그대로 있어요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ③ 뒤",
+   "text": "##( ③ )## Perhaps [[they would mix a little where they met]]; however, they would remain separate because of their different chemical makeups and temperatures.",
+   "why": "③ 뒤: '만난 곳에서 조금 섞인다' — 잔이 없어진 뒤의 이야기!",
+   "say": "그런데 3번 뒤를 보세요. 아마 두 물은 만난 곳에서 조금 섞이겠지만, 성분과 온도가 달라서 분리된 채로 남을 것이다. 잔 안에 있는 물이 어떻게 만나죠? 그 사이에 잔을 없앤다는 주어진 문장이 있어야 해요. 정답은 3번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "가정법 과거: If + 과거, would + 동사원형",
+     "d": "If we could remove ~, we would find ~: 만약 ~할 수 있다면 ~할 텐데 (상상)."
+    },
+    {
+     "t": "대명사 they가 가리키는 대상",
+     "d": "③ 뒤 they = 잔에서 나온 두 물(the two water bodies). 잔 안에서는 못 만난다."
+    },
+    {
+     "t": "논리의 끊김 찾기",
+     "d": "잔 속의 물(③ 앞)이 갑자기 '만난 곳에서 섞인다'(③ 뒤)로 바뀐다 → 빈틈!"
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 가정법 과거. If 더하기 과거, would 더하기 동사원형은 만약 무엇이라면 무엇할 텐데라는 상상이에요. 둘째, 3번 뒤의 they는 잔에서 나온 두 물을 가리켜요. 셋째, 논리가 갑자기 끊긴 곳을 찾으세요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 3번 앞은 잔 두 개, 주어진 문장에서 잔을 없애고, 3번 뒤에서 드디어 두 물이 만나요. 잔이 사라지는 순간이 바로 빈틈이었어요. 정답은 3번이에요. 수고했어요!"
+  }
+ ]
+}

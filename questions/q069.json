@@ -1,0 +1,77 @@
+{
+ "no": 69,
+ "type": "insert",
+ "src": "2018 고1 9월",
+ "ans": 4,
+ "given": "However, thinking about it this way overlooks debt among people in low-income brackets who have no other way than debt to acquire basic necessities of life.",
+ "passage": "Have you heard someone say, “He has no one to blame but himself” for some problem? In everyday life we often blame people for “creating” their own problems. ( ① ) Although individual behavior can contribute to social problems, our individual experiences are often largely beyond our own control. ( ② ) They are determined by society as a whole — by its historical development and its organization. ( ③ ) If a person sinks into debt because of overspending or credit card abuse, other people often consider the problem to be the result of the individual’s personal failings. ( ④ ) By contrast, at middle- and upper-income levels, overspending takes on a variety of meanings typically influenced by what people think of as essential for their well-being and associated with the so-called “good life” that is so heavily marketed. ( ⑤ ) But across income and wealth levels, larger-scale economic and social problems may affect the person’s ability to pay for consumer goods and services.",
+ "note": "",
+ "chain": [
+  "④ 앞: 빚은 개인의 실패 탓이라고 생각한다 = 주어진 문장의 this way",
+  "주어진 문장: 이런 생각은 저소득층의 빚(필수품 때문)을 간과한다",
+  "④ 뒤: By contrast, at middle- and upper-income levels = 저소득층과 대조 → ④번"
+ ],
+ "notes": [
+  {
+   "t": "this way = 바로 앞의 생각 방식",
+   "d": "thinking about it this way는 '빚은 개인 실패 탓'이라는 앞 문장을 가리킨다."
+  },
+  {
+   "t": "By contrast = 대조 (짝 찾기)",
+   "d": "중·상위 소득층과 대조되는 저소득층(low-income)이 바로 앞에 있어야 한다."
+  },
+  {
+   "t": "어휘: overlook / necessity",
+   "d": "overlook 간과하다, necessities of life 생활필수품, bracket 계층."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "69번, 문장 삽입 문제예요. 2018년 고1 9월 모의고사고, 정답은 4번이에요. 빚을 개인 탓으로만 볼 수 있는지에 대한 글이에요. 주어진 문장부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "{{However}}, thinking about it {{this way}} [[overlooks debt among people in low-income brackets]] who have no other way than debt to acquire basic necessities of life.",
+   "why": "{{this way}} → 앞에 '생각 방식'이 있어야 / [[low-income]] → 저소득층 이야기",
+   "say": "주어진 문장은, 하지만 이런 식으로 생각하는 것은, 생활필수품을 얻으려면 빚을 질 수밖에 없는 저소득층의 빚을 간과한다, 예요. 단서는 두 개예요. this way, 이런 식. 앞에 어떤 생각 방식이 나와야 해요. 그리고 low-income, 저소득층이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 앞",
+   "text": "If a person sinks into debt because of overspending or credit card abuse, other people often consider the problem to be [[the result of the individual’s personal failings]]. ##( ④ )##",
+   "why": "④ 앞: 빚 = 개인의 실패 탓 → 이것이 this way!",
+   "say": "4번 앞을 보세요. 누군가 과소비나 신용카드 남용으로 빚을 지면, 사람들은 그것을 개인의 실패 탓이라고 생각한다. 바로 이 생각이 주어진 문장의 this way, 이런 식의 생각이에요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ④ 뒤",
+   "text": "##( ④ )## {{By contrast}}, at [[middle- and upper-income levels]], overspending takes on a variety of meanings ... ( ⑤ ) ...",
+   "why": "{{By contrast}} → 중·상위 소득층과 대조될 '저소득층'이 바로 앞에 필요!",
+   "say": "그리고 4번 뒤는 By contrast, 대조적으로, 중간과 상위 소득층에서는 과소비가 여러 의미를 가진다, 예요. 무엇과 대조할까요? 4번 앞에는 소득층 이야기가 없어요. 주어진 문장의 저소득층이 먼저 나와야 By contrast가 자연스러워요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "this way = 바로 앞의 생각 방식",
+     "d": "thinking about it this way는 '빚은 개인 실패 탓'이라는 앞 문장을 가리킨다."
+    },
+    {
+     "t": "By contrast = 대조 (짝 찾기)",
+     "d": "중·상위 소득층과 대조되는 저소득층(low-income)이 바로 앞에 있어야 한다."
+    },
+    {
+     "t": "어휘: overlook / necessity",
+     "d": "overlook 간과하다, necessities of life 생활필수품, bracket 계층."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, this way는 바로 앞의 생각 방식을 가리켜요. 둘째, By contrast는 대조예요. 비교할 짝이 바로 앞에 있어야 해요. 저소득층과 중상위 소득층처럼요. 셋째, overlook은 간과하다, necessities는 필수품이에요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 4번 앞의 개인 실패 탓이라는 생각이 this way가 되고, 4번 뒤 중상위 소득층은 저소득층과 대조돼요. 정답은 4번이에요. 수고했어요!"
+  }
+ ]
+}

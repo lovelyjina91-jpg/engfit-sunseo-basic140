@@ -1,0 +1,77 @@
+{
+ "no": 57,
+ "type": "insert",
+ "src": "2017 고1 3월",
+ "ans": 2,
+ "given": "When you hit puberty, however, sometimes these forever-friendships go through growing pains.",
+ "passage": "Childhood friends — friends you've known forever — are really special. ( ① ) They know everything about you, and you've shared lots of firsts. ( ② ) You find that you have less in common than you used to. ( ③ ) Maybe you're into rap and she's into pop, or you go to different schools and have different groups of friends. ( ④ ) Change can be scary, but remember: Friends, even best friends, don't have to be exactly alike. ( ⑤ ) Having friends with other interests keeps life interesting — just think of what you can learn from each other.",
+ "note": "* puberty: 사춘기",
+ "chain": [
+  "주어진 문장의 however: 앞에는 '좋은 점', 뒤에는 '문제(growing pains)'가 와야 한다",
+  "② 앞: 어린 시절 친구는 특별하다 · shared lots of firsts (좋은 점)",
+  "② 뒤: have less in common (멀어지는 문제) → 그래서 ②번"
+ ],
+ "notes": [
+  {
+   "t": "however = 반대 전환(X → Y)",
+   "d": "주어진 문장에 however가 있으면, 앞뒤 내용이 정반대로 바뀌는 자리를 찾는다."
+  },
+  {
+   "t": "these + 명사 = 앞에 나온 말을 다시 가리킴",
+   "d": "these forever-friendships = 앞의 Childhood friends. 지시어 뒤의 말이 이미 나왔어야 한다."
+  },
+  {
+   "t": "문장 삽입은 '논리의 끊김'을 찾는다",
+   "d": "② 앞(좋다)과 ② 뒤(공통점이 줄었다)가 갑자기 바뀐다 → 이 틈에 들어갈 문장이 정답."
+  }
+ ],
+ "slides": [
+  {
+   "kind": "title",
+   "say": "57번, 문장 삽입 문제예요. 2017년 고1 3월 모의고사고, 정답은 2번이에요. 주어진 문장의 단서부터 볼게요."
+  },
+  {
+   "kind": "panel",
+   "label": "주어진 문장",
+   "text": "When you hit puberty, {{however}}, sometimes [[these forever-friendships]] go through [[growing pains]].",
+   "why": "{{however}} → 앞은 좋은 이야기, 뒤는 문제! / [[these]] → 앞에 '오래된 친구' 이야기가 있어야 해요",
+   "say": "주어진 문장을 보세요. 사춘기가 되면, 하지만, 이 영원한 우정들도 성장통을 겪는다. 여기서 단서가 두 개예요. 첫째, however. 앞에는 좋은 이야기, 뒤에는 반대로 문제가 나와야 해요. 둘째, these forever-friendships. these가 있으니까 앞에 오래된 친구 이야기가 이미 나왔어야 해요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 앞",
+   "text": "[[Childhood friends]] — friends you've known forever — are really special. ( ① ) They know everything about you, and you've [[shared lots of firsts]]. ##( ② )##",
+   "why": "② 앞: 어린 시절 친구는 특별하다 — 좋은 이야기 + these가 가리킬 '친구들'",
+   "say": "지문 앞부분이에요. 어린 시절 친구는 정말 특별하다. 너에 대해 다 알고, 처음 해 본 일들을 많이 함께했다. 모두 좋은 이야기죠. 그리고 these forever-friendships가 가리킬 Childhood friends도 여기 나와요."
+  },
+  {
+   "kind": "panel",
+   "label": "지문 · ② 뒤",
+   "text": "##( ② )## You find that you [[have less in common]] than you used to. ( ③ ) Maybe you're into rap and she's into pop ...",
+   "why": "② 뒤: 공통점이 줄었다 — 갑자기 '문제'로 바뀜 → 이 틈이 바로 however 자리!",
+   "say": "그런데 2번 뒤를 보세요. 예전보다 공통점이 적다는 걸 알게 된다. 좋은 이야기에서 갑자기 문제로 바뀌었어요. 이렇게 흐름이 뚝 끊기는 곳이 바로 however가 들어갈 자리예요. 그래서 정답은 2번이에요."
+  },
+  {
+   "kind": "notes",
+   "points": [
+    {
+     "t": "however = 반대 전환(X → Y)",
+     "d": "주어진 문장에 however가 있으면, 앞뒤 내용이 정반대로 바뀌는 자리를 찾는다."
+    },
+    {
+     "t": "these + 명사 = 앞에 나온 말을 다시 가리킴",
+     "d": "these forever-friendships = 앞의 Childhood friends. 지시어 뒤의 말이 이미 나왔어야 한다."
+    },
+    {
+     "t": "문장 삽입은 '논리의 끊김'을 찾는다",
+     "d": "② 앞(좋다)과 ② 뒤(공통점이 줄었다)가 갑자기 바뀐다 → 이 틈에 들어갈 문장이 정답."
+    }
+   ],
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, however는 반대 전환이에요. 앞뒤 내용이 정반대로 바뀌는 자리를 찾으세요. 둘째, these 더하기 명사는 앞에 나온 말을 다시 가리켜요. 셋째, 문장 삽입은 논리가 끊긴 곳을 찾는 문제예요. 화면을 멈추고 노트에 적어 보세요."
+  },
+  {
+   "kind": "wrap",
+   "say": "정리할게요. 2번 앞은 좋은 우정, 2번 뒤는 공통점이 줄어드는 문제. 그 사이를 however 문장이 이어 줘요. 정답은 2번이에요. 수고했어요!"
+  }
+ ]
+}
