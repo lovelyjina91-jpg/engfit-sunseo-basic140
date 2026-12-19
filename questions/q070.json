@@ -35,21 +35,21 @@
    "label": "주어진 문장",
    "text": "{{So}} [[a patient]] whose heart has stopped can [[no longer be regarded as dead]].",
    "why": "{{So}} → 앞에 원인! / [[no longer]] → 부정문, 뒤에 Instead가 올 수 있어요",
-   "say": "주어진 문장은, 그래서 심장이 멈춘 환자는 더 이상 죽은 것으로 여겨질 수 없다, 예요. 단서는 So, 그래서. 앞에 그 원인이 있어야 해요. 그리고 a patient, 한 환자가 처음 나오고, no longer라는 부정문이라는 점도 기억하세요."
+   "say": "주어진 문장은, 그래서 심장이 멈춘 환자는 더 이상 죽은 것으로 여겨질 수 없다, 예요. 단서는 「그래서」. 앞에 그 원인이 있어야 해요. 그리고 「한 환자」가 처음 나오고, 「더 이상 ~아니다」라는 부정문이라는 점도 기억하세요."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 앞",
    "text": "It is commonly known that when people’s hearts stop ..., they are dead. ( ③ ) But in the last half-century, doctors have proved time and time again that they can [[revive many patients whose hearts have stopped beating]] ... ##( ④ )##",
    "why": "④ 앞: 심장이 멈춘 환자도 되살릴 수 있다 = 원인!",
-   "say": "지문을 보세요. 원래는 심장이 멈추면 죽었다고 여겼어요. But, 그런데 지난 50년 동안 의사들은 심폐소생술 같은 기술로 심장이 멈춘 환자를 되살릴 수 있다는 걸 여러 번 증명했어요. 이것이 바로 원인이에요."
+   "say": "지문을 보세요. 원래는 심장이 멈추면 죽었다고 여겼어요. 「그런데」 지난 50년 동안 의사들은 심폐소생술 같은 기술로 심장이 멈춘 환자를 되살릴 수 있다는 걸 여러 번 증명했어요. 이것이 바로 원인이에요."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 뒤",
    "text": "##( ④ )## {{Instead}}, {{the patient}} is said to be [[‘clinically dead’]]. ( ⑤ ) Someone who is only clinically dead can often be brought back to life.",
    "why": "{{Instead}} → 부정문(no longer ... dead) 뒤에 '대신' / {{the patient}} = a patient",
-   "say": "4번 뒤는 Instead, 그 대신, 그 환자는 임상적으로 사망했다고 말한다, 예요. 무엇 대신일까요? 죽었다고 볼 수 없다는 주어진 문장 대신이에요. 그리고 the patient는 주어진 문장의 a patient를 다시 받아요. 그래서 4번이에요."
+   "say": "4번 뒤는 「그 대신」, 그 환자는 임상적으로 사망했다고 말한다, 예요. 무엇 대신일까요? 죽었다고 볼 수 없다는 주어진 문장 대신이에요. 그리고 「그 환자」는 주어진 문장의 「한 환자」를 다시 받아요. 그래서 4번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "주어진 문장의 a patient가 처음 나오고, 뒤에서 the patient로 다시 받는다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, So는 인과형이에요. 앞은 원인, 뒤는 결과. 둘째, 부정문 뒤에 Instead가 오면 그 대신이라는 뜻이에요. 셋째, 처음 나온 a patient가 다시 나올 때는 the patient가 돼요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「그래서」는 인과형이에요. 앞은 원인, 뒤는 결과. 둘째, 부정문 뒤에 「그 대신」이 오면 대신 무엇을 하는지 말해요. 셋째, 관사 에이로 처음 나온 환자가 다시 나올 때는 관사 더가 붙어요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 되살릴 수 있다는 원인 뒤에 So 결과 문장, 그리고 Instead와 the patient가 그 문장을 이어받아요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 되살릴 수 있다는 원인 뒤에 「그래서」 결과 문장, 그리고 「그 대신」과 「그 환자」가 그 문장을 이어받아요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }

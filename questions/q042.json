@@ -40,13 +40,13 @@
  "slides": [
   {
    "kind": "title",
-   "say": "42번, 글의 순서 문제예요. 2022년 고1 3월 모의고사고, 정답은 2번이에요. B, A, C 순서예요. 음악과 연주에 관한 글이에요."
+   "say": "42번, 글의 순서 문제예요. 2022년 고1 3월 모의고사고, 정답은 2번이에요. 비, 에이, 씨 순서예요. 음악과 연주에 관한 글이에요."
   },
   {
    "kind": "given",
    "hl": "good music and bad music",
    "tip": "좋은 음악과 나쁜 음악 부연",
-   "say": "주어진 글이에요. 슈만은 도덕의 법칙이 곧 예술의 법칙이라고 했대요. 이 말의 뜻은 there is good music and bad music, 좋은 음악과 나쁜 음악이 있다는 거예요. 이 둘을 설명하는 단락이 먼저 오겠죠."
+   "say": "주어진 글이에요. 슈만은 도덕의 법칙이 곧 예술의 법칙이라고 했대요. 이 말의 뜻은 좋은 음악과 나쁜 음악이 있다는 거예요. 이 둘을 설명하는 단락이 먼저 오겠죠."
   },
   {
    "kind": "step",
@@ -57,7 +57,7 @@
     "Bad music",
     "on the other hand"
    ],
-   "say": "첫 번째는 B예요. The greatest music, 가장 위대한 음악은 비극적이어도 우리를 더 높은 세계로 데려가요. Bad music, on the other hand, 반면에 나쁜 음악은 우리를 격하시킨대요. 주어진 글의 좋은 음악과 나쁜 음악을 그대로 나눠서 설명하죠."
+   "say": "첫 번째는 비예요. 가장 위대한 음악은 비극적이어도 우리를 더 높은 세계로 데려가요. <<Bad music, on the other hand, degrades us.>> 반면에 나쁜 음악은 우리를 격하시킨대요. 주어진 글의 좋은 음악과 나쁜 음악을 그대로 나눠서 설명하죠."
   },
   {
    "kind": "step",
@@ -67,7 +67,7 @@
     "It's the same with performances",
     "the performers"
    ],
-   "say": "두 번째는 A예요. It is the same with performances, 연주도 마찬가지래요. 음악 이야기에서 연주 이야기로 넘어가는 거예요. B 뒤에 바로 C가 올 수 없는 이유가 여기 있어요. C의 these doubtful characters가 가리킬 사람이 B에는 없거든요. A에서 the performers, 자기 생각만 하는 연주자들이 나와요."
+   "say": "두 번째는 에이예요. <<It's the same with performances: a bad performance isn't necessarily the result of incompetence.>> 연주도 마찬가지래요. 음악 이야기에서 연주 이야기로 넘어가는 거예요. 비 뒤에 바로 씨가 올 수 없는 이유가 여기 있어요. 씨의 「이 의심스러운 사람들」이 가리킬 사람이 비에는 없거든요. 에이에서 자기 생각만 하는 연주자들이 나와요."
   },
   {
    "kind": "step",
@@ -76,7 +76,7 @@
    "hl": [
     "These doubtful characters"
    ],
-   "say": "마지막은 C예요. These doubtful characters, 이 의심스러운 사람들은 작곡가의 말을 듣지 않고 그냥 뽐내기만 한대요. A의 the performers를 these로 받은 거예요. 연주자의 기본 임무는 음악의 의미를 이해하고 정직하게 전하는 것이라고 마무리해요."
+   "say": "마지막은 씨예요. <<These doubtful characters aren't really listening to what the composer is saying — they're just showing off, hoping that they'll have a great 'success' with the public.>> 이 의심스러운 사람들은 작곡가의 말을 듣지 않고 그냥 뽐내기만 한대요. 에이의 연주자들을 「이」로 받은 거예요. 연주자의 기본 임무는 음악의 의미를 이해하고 정직하게 전하는 것이라고 마무리해요."
   },
   {
    "kind": "notes",
@@ -94,11 +94,11 @@
      "d": "These doubtful characters = A의 the performers."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, on the other hand는 반면에라는 대조의 연결어예요. 둘째, It is the same with는 같은 원리를 다른 대상으로 옮기는 다리 문장이에요. 셋째, These doubtful characters처럼 사람을 가리키는 지시어는 앞에 그 사람이 있어야 해요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「반면에」는 대조의 연결어예요. 둘째, 「~도 마찬가지다」는 같은 원리를 다른 대상으로 옮기는 다리 문장이에요. 셋째, 「이 의심스러운 사람들」처럼 사람을 가리키는 지시어는 앞에 그 사람이 있어야 해요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 좋은 음악과 나쁜 음악을 나누는 B, 연주로 넘어가는 A, 연주자를 these로 받는 C. 정답은 2번이에요. 수고했어요!"
+   "say": "정리할게요. 좋은 음악과 나쁜 음악을 나누는 비, 연주로 넘어가는 에이, 연주자를 「이」로 받는 씨. 정답은 2번이에요. 수고했어요."
   }
  ]
 }

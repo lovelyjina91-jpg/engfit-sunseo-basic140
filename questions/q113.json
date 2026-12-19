@@ -34,7 +34,7 @@
    "label": "지문 · 주제",
    "text": "Today [[car sharing]] movements have appeared all over the world. In many cities, [[car sharing has made a strong impact]] on how city residents travel. ① Even in strong car-ownership cultures such as North America, [[car sharing]] has gained popularity. ...",
    "why": "주제: [[car sharing]] 차량 공유가 도시의 이동 방식을 바꾸고 있다",
-   "say": "첫 두 문장을 보세요. 요즘 차량 공유 운동이 전 세계에 나타났고, 많은 도시에서 car sharing has made a strong impact, 차량 공유가 강한 영향을 주었다고 해요. 그러니까 이 글의 주제는 차량 공유예요. 1번도 차가 많은 북미에서조차 차량 공유가 인기를 얻었다고 이어 가죠."
+   "say": "첫 두 문장을 보세요. 요즘 차량 공유 운동이 전 세계에 나타났고, 많은 도시에서 차량 공유가 강한 영향을 주었다고 해요. 그러니까 이 글의 주제는 차량 공유예요. 1번도 차가 많은 북미에서조차 차량 공유가 인기를 얻었다고 이어 가죠."
   },
   {
    "kind": "panel",
@@ -48,7 +48,7 @@
    "label": "정답 문장",
    "text": "##④ The best thing about [[driverless cars]] is that people won’t need a license to operate them.##",
    "why": "[[driverless cars]] 무인 자동차 ≠ 차량 공유. ‘차’라는 소재만 같고 주제는 다르다!",
-   "say": "그런데 4번을 보세요. The best thing about driverless cars, 무인 자동차의 가장 좋은 점은 면허가 필요 없다는 것이다. 무인 자동차는 차량 공유와 상관없는 이야기예요. 자동차라는 소재만 같을 뿐 주제에서 벗어났죠. 이렇게 비슷한 단어로 속이는 문장이 무관한 문장의 대표 함정이에요."
+   "say": "그런데 4번을 보세요. <<The best thing about driverless cars is that people won’t need a license to operate them.>> 무인 자동차의 가장 좋은 점은 면허가 필요 없다는 것이다. 무인 자동차는 차량 공유와 상관없는 이야기예요. 자동차라는 소재만 같을 뿐 주제에서 벗어났죠. 이렇게 비슷한 단어로 속이는 문장이 무관한 문장의 대표 함정이에요."
   },
   {
    "kind": "notes",
@@ -66,11 +66,11 @@
      "d": "membership exceeds one in five adults = 회원 수가 성인 5명 중 1명을 넘는다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 주제문은 글의 첫머리에서 찾고, 그 핵심어를 끝까지 들고 가요. 둘째, 같은 소재라도 다른 주제로 빠지면 무관한 문장이에요. 셋째, exceed는 넘다, 초과하다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 주제문은 글의 첫머리에서 찾고, 그 핵심어를 끝까지 들고 가요. 둘째, 같은 소재라도 다른 주제로 빠지면 무관한 문장이에요. 셋째, 넘다, 초과하다라는 낱말을 알아 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 이 글은 처음부터 끝까지 차량 공유 이야기인데, 4번만 무인 자동차 이야기로 빠졌어요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 이 글은 처음부터 끝까지 차량 공유 이야기인데, 4번만 무인 자동차 이야기로 빠졌어요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }

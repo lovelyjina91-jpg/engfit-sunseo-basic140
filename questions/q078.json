@@ -35,7 +35,7 @@
    "label": "주어진 문장",
    "text": "{{In addition to}} [[positive comments]], the director and manager will undoubtedly have [[comments about what still needs work]].",
    "why": "{{In addition to}} 긍정 의견 → 앞은 긍정! / 뒤에는 '부족한 점' 의견",
-   "say": "주어진 문장은 긍정적인 의견에 더해, 감독들은 분명 아직 손봐야 할 점에 대한 의견도 낼 것이다. In addition to positive comments, 긍정적인 의견에 더하여. 그러니까 앞에는 긍정적인 의견 이야기가 있어야 해요. 그리고 뒤에는 comments about what still needs work, 부족한 점에 대한 의견이 이어지겠죠."
+   "say": "주어진 문장은 긍정적인 의견에 더해, 감독들은 분명 아직 손봐야 할 점에 대한 의견도 낼 것이다. <<In addition to positive comments, the director and manager will undoubtedly have comments about what still needs work.>> 그러니까 앞에는 긍정적인 의견 이야기가 있어야 해요. 그리고 뒤에는 부족한 점에 대한 의견이 이어지겠죠."
   },
   {
    "kind": "panel",
@@ -49,7 +49,7 @@
    "label": "지문 · ③ 뒤",
    "text": "##( ③ )## Sometimes, {{these}} [[negative comments]] can seem overwhelming and stressful. ( ④ ) Time pressures to make these last-minute changes ...",
    "why": "{{these}} negative comments → 앞에 부정 의견이 필요 = 주어진 문장 → ③번!",
-   "say": "3번 뒤를 보세요. 때때로 these negative comments, 이 부정적인 의견들이 부담스럽고 스트레스가 될 수 있다. these가 있으니까 부정적인 의견이 앞에 먼저 나와야 하는데, 지문에는 없어요. 주어진 문장의 아직 손봐야 할 점에 대한 의견이 바로 그거예요. 그래서 정답은 3번이에요."
+   "say": "3번 뒤를 보세요. 때때로 이 부정적인 의견들이 부담스럽고 스트레스가 될 수 있다. 「이」가 있으니까 부정적인 의견이 앞에 먼저 나와야 하는데, 지문에는 없어요. 주어진 문장의 아직 손봐야 할 점에 대한 의견이 바로 그거예요. 그래서 정답은 3번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "아직 손봐야 할 점에 대한 의견 = negative comments."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, In addition to A는 A에 더하여. A는 앞에 나온 내용이에요. 둘째, these 더하기 명사는 바로 앞에 나온 말을 가리켜요. 셋째, 재진술. what still needs work가 negative comments로 바뀌어 나와요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「~에 더하여」 앞의 내용은 이미 나온 내용이에요. 둘째, 「이」 더하기 명사는 바로 앞에 나온 말을 가리켜요. 셋째, 재진술. 아직 손봐야 할 점이 부정적인 의견으로 바뀌어 나와요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 3번 앞은 긍정적인 의견, 3번 뒤는 these negative comments. 부정적인 의견을 처음 꺼내는 주어진 문장이 그 사이에 들어가요. 정답은 3번이에요. 수고했어요!"
+   "say": "정리할게요. 3번 앞은 긍정적인 의견, 3번 뒤는 「이 부정적인 의견들」. 부정적인 의견을 처음 꺼내는 주어진 문장이 그 사이에 들어가요. 정답은 3번이에요. 수고했어요."
   }
  ]
 }

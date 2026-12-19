@@ -35,21 +35,21 @@
    "label": "주어진 문장",
    "text": "{{Because of these obstacles}}, most research missions in space are accomplished through [[the use of spacecraft without crews aboard]].",
    "why": "{{these obstacles}} → 앞에 장애물들! / [[without crews]] → 뒤에 무인 탐사 이야기",
-   "say": "주어진 문장은 이러한 장애물들 때문에, 대부분의 우주 연구 임무는 승무원이 타지 않은 우주선으로 이루어진다. 단서는 두 개예요. 첫째, Because of these obstacles, 이 장애물들 때문에. 앞에 장애물들이 먼저 나와야 해요. 둘째, spacecraft without crews, 무인 우주선이라는 새 이야기를 꺼내요."
+   "say": "주어진 문장은 이러한 장애물들 때문에, 대부분의 우주 연구 임무는 승무원이 타지 않은 우주선으로 이루어진다. 단서는 두 개예요. 첫째, 「이러한 장애물들 때문에」. 앞에 장애물들이 먼저 나와야 해요. 둘째, 무인 우주선이라는 새 이야기를 꺼내요."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 앞",
    "text": "[[One obstacle]] is that such a trip would take years. ... ( ② ) [[Another obstacle]] is the harsh conditions on other planets, such as extreme heat and cold. ( ③ ) Some planets [[do not even have surfaces to land on]]. ##( ④ )##",
    "why": "④ 앞: 장애물 열거 (오랜 여행, 혹독한 환경, 표면 없음)",
-   "say": "지문을 보세요. 지금은 사람을 다른 행성에 보낼 수 없다. One obstacle, 첫 번째 장애물은 여행이 몇 년이나 걸린다는 것. Another obstacle, 또 다른 장애물은 극심한 더위와 추위 같은 혹독한 환경. 게다가 어떤 행성은 착륙할 표면조차 없다. 4번 앞까지 장애물이 쭉 나열돼요."
+   "say": "지문을 보세요. 지금은 사람을 다른 행성에 보낼 수 없다. 「첫 번째 장애물」은 여행이 몇 년이나 걸린다는 것. 「또 다른 장애물」은 극심한 더위와 추위 같은 혹독한 환경. 게다가 어떤 행성은 착륙할 표면조차 없다. 4번 앞까지 장애물이 쭉 나열돼요."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 뒤",
    "text": "##( ④ )## {{These explorations}} [[pose no risk to human life]] and are less expensive than ones involving astronauts. ( ⑤ ) The spacecraft carry instruments ...",
    "why": "{{These explorations}} = 무인 우주선 탐사 → ④번!",
-   "say": "4번 뒤를 보세요. These explorations, 이 탐사들은 사람의 생명에 위험이 없고 비용도 더 적다. 이 탐사들이 뭘까요? 사람이 위험하지 않다는 건 사람이 안 타는 탐사, 바로 무인 우주선 탐사예요. 그 말이 주어진 문장에 있어요. 그래서 정답은 4번이에요."
+   "say": "4번 뒤를 보세요. <<These explorations pose no risk to human life and are less expensive than ones involving astronauts.>> 이 탐사들은 사람의 생명에 위험이 없고 비용도 더 적다. 이 탐사들이 뭘까요? 사람이 위험하지 않다는 건 사람이 안 타는 탐사, 바로 무인 우주선 탐사예요. 그 말이 주어진 문장에 있어요. 그래서 정답은 4번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "'이 탐사들' = 승무원 없는 우주선 탐사. 앞에 그 말이 있어야 한다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Because of these 명사는 인과 관계예요. 앞에 원인이 다 나오고 결과가 이어져요. 둘째, One 그리고 Another는 열거예요. 열거가 끝나는 곳을 찾으세요. 셋째, These explorations가 무엇을 가리키는지 확인하세요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「이러한 무엇 때문에」는 인과 관계예요. 앞에 원인이 다 나오고 결과가 이어져요. 둘째, 「하나는」 그리고 「또 다른 하나는」은 열거예요. 열거가 끝나는 곳을 찾으세요. 셋째, 「이 탐사들」이 무엇을 가리키는지 확인하세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 4번 앞은 장애물 목록, 4번 뒤는 these explorations의 장점. 장애물 때문에 무인 우주선을 쓴다는 문장이 그 사이에 들어가요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 4번 앞은 장애물 목록, 4번 뒤는 「이 탐사들」의 장점. 장애물 때문에 무인 우주선을 쓴다는 문장이 그 사이에 들어가요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }

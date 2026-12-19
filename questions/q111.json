@@ -49,7 +49,7 @@
    "label": "지문 · ⑤ 뒤",
    "text": "##( ⑤ )## {{Specifically}}, a global food system that depends on just a narrow selection of plants has a greater chance of [[not being able to survive diseases, pests and climate extremes]].",
    "why": "{{Specifically}} 구체적으로 → 앞의 '재해에 더 위험하다'를 자세히 설명",
-   "say": "5번 뒤를 보세요. Specifically, 구체적으로, 적은 종류의 식물에 의존하는 식량 체계는 질병과 해충, 극한 기후를 견디지 못할 가능성이 크다. 이건 재해에 더 위험하다는 말을 자세히 푼 거예요. 그래서 정답은 5번이에요."
+   "say": "5번 뒤를 보세요. <<Specifically, a global food system that depends on just a narrow selection of plants has a greater chance of not being able to survive diseases, pests and climate extremes.>> 구체적으로, 적은 종류의 식물에 의존하는 식량 체계는 질병과 해충, 극한 기후를 견디지 못할 가능성이 크다. 이건 재해에 더 위험하다는 말을 자세히 푼 거예요. 그래서 정답은 5번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "더 위험하다(at risk)를 살아남지 못할 가능성으로 다시 말한다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Specifically는 구체적으로, 앞의 일반적인 말을 자세히 풀어 줘요. 둘째, that strategy는 앞에 나온 대량 생산 전략을 가리켜요. 셋째, at risk를 살아남지 못할 가능성으로 다시 말한 재진술이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「구체적으로」는 앞의 일반적인 말을 자세히 풀어 줘요. 둘째, 「그 전략」은 앞에 나온 대량 생산 전략을 가리켜요. 셋째, 위험하다를 살아남지 못할 가능성으로 다시 말한 재진술이에요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 5번 앞은 전략의 공헌, 주어진 문장은 공헌은 제쳐 두고 위험, 5번 뒤는 그 위험의 구체적 설명이에요. 정답은 5번이에요. 수고했어요!"
+   "say": "정리할게요. 5번 앞은 전략의 공헌, 주어진 문장은 공헌은 제쳐 두고 위험, 5번 뒤는 그 위험의 구체적 설명이에요. 정답은 5번이에요. 수고했어요."
   }
  ]
 }

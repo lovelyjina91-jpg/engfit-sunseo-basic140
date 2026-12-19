@@ -34,14 +34,14 @@
    "label": "지문 · 주제",
    "text": "Of the many forest plants that can cause poisoning, [[wild mushrooms may be among the most dangerous]]. ① {{This is because}} people sometimes [[confuse the poisonous and edible varieties]] ...",
    "why": "주제: [[야생 버섯]]은 가장 위험하다 — 독버섯과 식용 버섯을 혼동하니까",
-   "say": "첫 문장을 보세요. 중독을 일으키는 많은 숲 식물 중에서 wild mushrooms may be among the most dangerous, 야생 버섯이 가장 위험한 것 중 하나라고 해요. 1번 This is because, 그 이유는 사람들이 독버섯과 먹을 수 있는 버섯을 헷갈리거나, 확인 없이 먹기 때문이에요."
+   "say": "첫 문장을 보세요. 중독을 일으키는 많은 숲 식물 중에서 야생 버섯이 가장 위험한 것 중 하나라고 해요. 1번 「그 이유는」 사람들이 독버섯과 먹을 수 있는 버섯을 헷갈리거나, 확인 없이 먹기 때문이에요."
   },
   {
    "kind": "panel",
    "label": "흐름 확인",
    "text": "② Many people enjoy hunting [[wild species of mushrooms]] in the spring season ... ③ {{However}}, some [[wild mushrooms are dangerous]], leading people to lose their lives ... ⑤ To be safe, a person must be able to [[identify edible mushrooms]] before eating any wild one.",
    "why": "② 봄에 야생 버섯 채취 · ③ However 일부는 치명적 · ⑤ 먹기 전에 식별 → 모두 ‘야생 버섯의 위험’",
-   "say": "2번, 많은 사람이 봄에 야생 버섯 따기를 즐겨요. 맛있고 귀하니까요. 3번 However, 하지만 어떤 야생 버섯은 위험해서 목숨을 잃게 하기도 해요. 5번, 안전하려면 야생 버섯을 먹기 전에 먹을 수 있는 버섯인지 알아볼 수 있어야 해요. 모두 야생 버섯의 위험과 안전 이야기예요."
+   "say": "2번, 많은 사람이 봄에 야생 버섯 따기를 즐겨요. 맛있고 귀하니까요. 3번 「하지만」 어떤 야생 버섯은 위험해서 목숨을 잃게 하기도 해요. 5번, 안전하려면 야생 버섯을 먹기 전에 먹을 수 있는 버섯인지 알아볼 수 있어야 해요. 모두 야생 버섯의 위험과 안전 이야기예요."
   },
   {
    "kind": "panel",
@@ -66,11 +66,11 @@
      "d": "identify edible mushrooms = 먹을 수 있는 버섯을 알아보다. identification은 명사."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, This is because는 앞 문장의 이유를 말해요. 둘째, 같은 소재라도 다른 주제면 무관한 문장이에요. 셋째, identify는 식별하다, 알아보다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「그 이유는 ~때문이다」는 앞 문장의 이유를 말해요. 둘째, 같은 소재라도 다른 주제면 무관한 문장이에요. 셋째, 식별하다, 알아보다라는 낱말을 알아 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 야생 버섯은 위험하니 먹기 전에 잘 알아봐야 한다는 글인데, 4번만 버섯 재배 이야기였어요. 정답은 4번이에요. 잘했어요!"
+   "say": "정리할게요. 야생 버섯은 위험하니 먹기 전에 잘 알아봐야 한다는 글인데, 4번만 버섯 재배 이야기였어요. 정답은 4번이에요. 잘했어요."
   }
  ]
 }
