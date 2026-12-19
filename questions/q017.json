@@ -40,13 +40,13 @@
  "slides": [
   {
    "kind": "title",
-   "say": "17번, 글의 순서 문제예요. 2019년 고1 3월 모의고사고, 정답은 4번이에요. C, A, B 순서죠. 인공지능 로봇과 보통 로봇을 비교하는 글이에요. 단서를 볼게요."
+   "say": "17번, 글의 순서 문제예요. 2019년 고1 3월 모의고사고, 정답은 4번이에요. 씨, 에이, 비 순서죠. 인공지능 로봇과 보통 로봇을 비교하는 글이에요. 단서를 볼게요."
   },
   {
    "kind": "given",
    "hl": "an AI robot and a normal robot",
    "tip": "두 로봇 중 하나씩 구체화돼요",
-   "say": "주어진 글이에요. an AI robot and a normal robot, 인공지능 로봇과 보통 로봇의 기본적인 차이는 스스로 결정하고, 배우고, 환경에 적응하는 능력이래요. 두 로봇이 나왔으니 하나씩 자세히 설명하겠죠."
+   "say": "주어진 글이에요. 인공지능 로봇과 보통 로봇의 기본적인 차이는 스스로 결정하고, 배우고, 환경에 적응하는 능력이래요. 두 로봇이 나왔으니 하나씩 자세히 설명하겠죠."
   },
   {
    "kind": "step",
@@ -56,7 +56,7 @@
     "To be a bit more specific",
     "the normal robot"
    ],
-   "say": "첫 번째는 C예요. To be a bit more specific, 좀 더 구체적으로 말하면 the normal robot, 보통 로봇은 결정론적으로 행동한대요. 같은 입력이면 늘 같은 결과를 낸다는 거죠. 주어진 글의 큰 설명을 구체적으로 풀기 시작해요."
+   "say": "첫 번째는 씨예요. <<To be a bit more specific, the normal robot shows deterministic behaviors.>> 좀 더 구체적으로 말하면 보통 로봇은 결정론적으로 행동한대요. 같은 입력이면 늘 같은 결과를 낸다는 거죠. 주어진 글의 큰 설명을 구체적으로 풀기 시작해요."
   },
   {
    "kind": "step",
@@ -66,7 +66,7 @@
     "For instance",
     "An AI robot, however"
    ],
-   "say": "두 번째는 A예요. For instance, 예를 들어 장애물을 만나면 보통 로봇은 늘 왼쪽으로 돌아간대요. C의 예시죠. 그런데 중간에 An AI robot, however, 하지만 인공지능 로봇은 결정하고 경험에서 배울 수 있대요. 여기서 이야기가 AI 로봇으로 넘어가요."
+   "say": "두 번째는 에이예요. 「예를 들어」 장애물을 만나면 보통 로봇은 늘 왼쪽으로 돌아간대요. 씨의 예시죠. 그런데 중간에 이런 문장이 나와요. <<An AI robot, however, can do two things the normal robot cannot: make decisions and learn from experience.>> 하지만 인공지능 로봇은 결정하고 경험에서 배울 수 있대요. 여기서 이야기가 인공지능 로봇으로 넘어가요."
   },
   {
    "kind": "step",
@@ -76,7 +76,7 @@
     "It will adapt to circumstances",
     "The AI robot"
    ],
-   "say": "마지막은 B예요. It will adapt to circumstances, 그것은 상황에 적응한대요. It은 A의 끝에 나온 AI 로봇이에요. The AI robot, 인공지능 로봇은 장애물을 밀거나 새 길을 만들 수도 있대요. A에서 꺼낸 AI 로봇을 B가 부연하는 거예요."
+   "say": "마지막은 비예요. <<It will adapt to circumstances, and may do something different each time a situation is faced.>> 그것은 상황에 적응한대요. 「그것」은 에이의 끝에 나온 인공지능 로봇이에요. 인공지능 로봇은 장애물을 밀거나 새 길을 만들 수도 있대요. 에이에서 꺼낸 인공지능 로봇을 비가 부연하는 거예요."
   },
   {
    "kind": "notes",
@@ -94,11 +94,11 @@
      "d": "B의 It = 바로 앞 A 끝의 AI robot. 가장 가까운 명사를 찾아요."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, To be a bit more specific은 일반적인 말 뒤에 구체적인 설명을 붙여요. 둘째, 단락 중간의 however도 화제를 바꾸는 신호예요. 셋째, 대명사 It은 바로 앞에 나온 가장 가까운 명사를 가리켜요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「좀 더 구체적으로 말하면」은 일반적인 말 뒤에 구체적인 설명을 붙여요. 둘째, 단락 중간의 「하지만」도 화제를 바꾸는 신호예요. 셋째, 대명사 「그것」은 바로 앞에 나온 가장 가까운 명사를 가리켜요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 보통 로봇을 구체화한 C, 예시 뒤 AI 로봇으로 전환하는 A, 그 AI 로봇을 It으로 받는 B. 그래서 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 보통 로봇을 구체화한 씨, 예시 뒤 인공지능 로봇으로 전환하는 에이, 그 로봇을 「그것」으로 받는 비. 그래서 정답은 4번이에요. 수고했어요."
   }
  ]
 }

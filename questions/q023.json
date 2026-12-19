@@ -40,7 +40,7 @@
  "slides": [
   {
    "kind": "title",
-   "say": "23번, 글의 순서 문제예요. 2019년 고1 11월 모의고사고, 정답은 2번이에요. B, A, C 순서죠. 작은 부탁이 큰 부탁으로 이어지는 심리에 관한 글이에요."
+   "say": "23번, 글의 순서 문제예요. 2019년 고1 11월 모의고사고, 정답은 2번이에요. 비, 에이, 씨 순서죠. 작은 부탁이 큰 부탁으로 이어지는 심리에 관한 글이에요."
   },
   {
    "kind": "given",
@@ -49,7 +49,7 @@
     "a bigger request"
    ],
    "tip": "작은 부탁 다음에 큰 부탁!",
-   "say": "주어진 글이에요. 사람들이 받아들일 a small request, 작은 부탁을 하면, 나중에 a bigger request, 더 큰 부탁을 받아들일 가능성이 자연스럽게 커진대요. 이런 원리 뒤에는 예시가 오겠죠."
+   "say": "주어진 글이에요. 사람들이 받아들일 작은 부탁을 하면, 나중에 더 큰 부탁을 받아들일 가능성이 자연스럽게 커진대요. 이런 원리 뒤에는 예시가 오겠죠."
   },
   {
    "kind": "step",
@@ -59,7 +59,7 @@
     "For instance",
     "a salesperson"
    ],
-   "say": "첫 번째는 B예요. For instance, 예를 들어 a salesperson, 한 판매원이 동물 학대를 막는 청원서에 서명해 달라고 할 수 있대요. 아주 작은 부탁이라 대부분 들어주죠. For instance로 예시가 시작되고, 판매원이 a로 처음 등장해요."
+   "say": "첫 번째는 비예요. <<For instance, a salesperson might request you to sign a petition to prevent cruelty against animals.>> 예를 들어 한 판매원이 동물 학대를 막는 청원서에 서명해 달라고 할 수 있대요. 아주 작은 부탁이라 대부분 들어주죠. 「예를 들어」로 예시가 시작되고, 판매원이 관사 에이와 함께 처음 등장해요."
   },
   {
    "kind": "step",
@@ -70,7 +70,7 @@
     "the salesperson",
     "purchase the cosmetics"
    ],
-   "say": "두 번째는 A예요. After this, 그 후에 the salesperson, 그 판매원이 동물 실험을 하지 않은 화장품을 사겠냐고 물어요. a salesperson이 the salesperson으로 다시 나왔죠. 서명했던 사람들은 purchase the cosmetics, 화장품을 살 가능성이 높대요. 이게 큰 부탁이에요."
+   "say": "두 번째는 에이예요. <<After this, the salesperson asks you if you are interested in buying any cruelty-free cosmetics from their store.>> 그 후에 그 판매원이 동물 실험을 하지 않은 화장품을 사겠냐고 물어요. 관사 에이로 나온 판매원이 관사 더와 함께 다시 나왔죠. 서명했던 사람들은 화장품을 살 가능성이 높대요. 이게 큰 부탁이에요."
   },
   {
    "kind": "step",
@@ -80,7 +80,7 @@
     "They make such purchases",
     "consistent"
    ],
-   "say": "마지막은 C예요. They make such purchases, 그들은 그런 구매를 한대요. such purchases는 A의 화장품 구매예요. 이유는 사람들이 말과 행동에서 consistent, 일관되고 싶어 하기 때문이래요. 한 번 예라고 하면 계속 예라고 하는 거죠."
+   "say": "마지막은 씨예요. 「그들은 그런 구매를 한다」로 시작해요. 「그런 구매」는 에이의 화장품 구매예요. 이유는 사람들이 말과 행동에서 일관되고 싶어 하기 때문이래요. 한 번 예라고 하면 계속 예라고 하는 거죠."
   },
   {
    "kind": "notes",
@@ -98,11 +98,11 @@
      "d": "such purchases = purchase the cosmetics. 앞 행동을 다시 받아요."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, a로 처음 나온 사람은 다음에 the로 다시 나와요. 둘째, After this는 시간 순서대로 다음 일이 온다는 신호예요. 셋째, such와 명사는 앞에 나온 행동을 다시 받는 재진술이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 관사 에이로 처음 나온 사람은 다음에 관사 더와 함께 다시 나와요. 둘째, 「그 후에」는 시간 순서대로 다음 일이 온다는 신호예요. 셋째, 「그런」과 명사는 앞에 나온 행동을 다시 받는 재진술이에요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 작은 부탁의 예시인 B, After this로 큰 부탁을 하는 A, 그 구매를 such purchases로 받는 C. 그래서 정답은 2번이에요. 잘했어요!"
+   "say": "정리할게요. 작은 부탁의 예시인 비, 「그 후에」로 큰 부탁을 하는 에이, 그 구매를 「그런 구매」로 받는 씨. 그래서 정답은 2번이에요. 잘했어요."
   }
  ]
 }

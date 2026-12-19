@@ -40,13 +40,13 @@
  "slides": [
   {
    "kind": "title",
-   "say": "22번, 글의 순서 문제예요. 2019년 고1 9월 모의고사고, 정답은 3번이에요. B, C, A 순서입니다. 성공에 대한 두 종류의 낙관주의 이야기예요. 단서를 볼게요."
+   "say": "22번, 글의 순서 문제예요. 2019년 고1 9월 모의고사고, 정답은 3번이에요. 비, 씨, 에이 순서입니다. 성공에 대한 두 종류의 낙관주의 이야기예요. 단서를 볼게요."
   },
   {
    "kind": "given",
    "hl": "vital difference",
    "tip": "difference를 다시 풀어 줘요",
-   "say": "주어진 글이에요. 성공하려면 vital difference, 중요한 차이를 이해해야 한대요. 성공할 거라고 믿는 것과, 쉽게 성공할 거라고 믿는 것의 차이요. 이 difference를 다음 단락이 다시 설명할 거예요."
+   "say": "주어진 글이에요. 성공하려면 중요한 차이를 이해해야 한대요. 성공할 거라고 믿는 것과, 쉽게 성공할 거라고 믿는 것의 차이요. 이 차이를 다음 단락이 다시 설명할 거예요."
   },
   {
    "kind": "step",
@@ -57,7 +57,7 @@
     "the difference",
     "realistic optimist"
    ],
-   "say": "첫 번째는 B예요. Put another way, 다시 말하면 it's the difference, 그것은 realistic optimist, 현실적 낙관주의자와 비현실적 낙관주의자의 차이래요. 주어진 글의 차이를 같은 말로 다시 풀어 준 재진술이에요. 현실적 낙관주의자는 계획을 세워 성공을 만들어 낸대요."
+   "say": "첫 번째는 비예요. <<Put another way, it's the difference between being a realistic optimist, and an unrealistic optimist.>> 다시 말하면 그것은 현실적 낙관주의자와 비현실적 낙관주의자의 차이래요. 주어진 글의 차이를 같은 말로 다시 풀어 준 재진술이에요. 현실적 낙관주의자는 계획을 세워 성공을 만들어 낸대요."
   },
   {
    "kind": "step",
@@ -67,7 +67,7 @@
     "They recognize",
     "deal with obstacles"
    ],
-   "say": "두 번째는 C예요. They recognize, 그들은 인식한대요. 이 They는 B의 현실적 낙관주의자들이에요. 그들은 how they will deal with obstacles, 장애물을 어떻게 다룰지 진지하게 생각하고, 그 준비가 자신감을 높여 준대요. 같은 편의 설명이 이어지는 거죠."
+   "say": "두 번째는 씨예요. 「그들은 인식한다」로 시작해요. 이 「그들」은 비의 현실적 낙관주의자들이에요. 그들은 장애물을 어떻게 다룰지 진지하게 생각하고, 그 준비가 자신감을 높여 준대요. 같은 편의 설명이 이어지는 거죠."
   },
   {
    "kind": "step",
@@ -77,7 +77,7 @@
     "Unrealistic optimists",
     "on the other hand"
    ],
-   "say": "마지막은 A예요. Unrealistic optimists, on the other hand, 반면에 비현실적 낙관주의자들은 성공이 저절로 찾아온다고 믿는대요. on the other hand로 반대편 이야기가 시작돼요. 현실적 낙관주의자 설명이 다 끝난 뒤에 와야 하니까 A가 마지막이에요."
+   "say": "마지막은 에이예요. <<Unrealistic optimists, on the other hand, believe that success will happen to them — that the universe will reward them for all their positive thinking, or that somehow they will be transformed overnight into the kind of person for whom obstacles don't exist anymore.>> 반면에 비현실적 낙관주의자들은 성공이 저절로 찾아온다고 믿는대요. 「반면에」로 반대편 이야기가 시작돼요. 현실적 낙관주의자 설명이 다 끝난 뒤에 와야 하니까 에이가 마지막이에요."
   },
   {
    "kind": "notes",
@@ -95,11 +95,11 @@
      "d": "X 설명이 끝난 뒤 반대편 Y로 넘어가요. A·B·C Group."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Put another way는 다시 말해서, 앞 내용을 다른 말로 바꾸는 동격형 연결어예요. 둘째, 대명사 They는 같은 편 설명이 이어진다는 표시예요. 셋째, on the other hand는 한쪽 설명이 끝난 뒤 반대편을 꺼내요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「다시 말하면」은 앞 내용을 다른 말로 바꾸는 동격형 연결어예요. 둘째, 대명사 「그들」은 같은 편 설명이 이어진다는 표시예요. 셋째, 「반면에」는 한쪽 설명이 끝난 뒤 반대편을 꺼내요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 차이를 재진술한 B, 현실적 낙관주의자를 They로 받는 C, on the other hand로 반대편을 보여 주는 A. 그래서 정답은 3번이에요. 수고했어요!"
+   "say": "정리할게요. 차이를 재진술한 비, 현실적 낙관주의자를 「그들」로 받는 씨, 「반면에」로 반대편을 보여 주는 에이. 그래서 정답은 3번이에요. 수고했어요."
   }
  ]
 }
