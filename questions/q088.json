@@ -35,21 +35,21 @@
    "label": "주어진 문장",
    "text": "{{More recently}}, agriculture has in many places [[lost its local character]], and has become incorporated into [[the global economy]].",
    "why": "{{More recently}} → 앞은 과거 이야기! / [[global economy]] → 뒤에 결과",
-   "say": "주어진 문장은 더 최근에는, 많은 곳에서 농업이 지역적 특성을 잃고 세계 경제에 편입되었다. 단서는 More recently, 더 최근에는이에요. 앞에는 과거 이야기가 있어야 해요. 그리고 global economy, 세계 경제에 편입되었다는 변화가 뒤에서 어떤 결과를 낳는지 이어질 거예요."
+   "say": "주어진 문장은 더 최근에는, 많은 곳에서 농업이 지역적 특성을 잃고 세계 경제에 편입되었다. 단서는 「더 최근에는」이에요. 앞에는 과거 이야기가 있어야 해요. 그리고 세계 경제에 편입되었다는 변화가 뒤에서 어떤 결과를 낳는지 이어질 거예요."
   },
   {
    "kind": "panel",
    "label": "지문 · ③ 앞",
    "text": "{{Earlier}} agricultural systems were integrated with ... ( ① ) Generally, people planted [[a variety of crops]] in different areas ... ( ② ) These systems could only be maintained at low population levels, and were relatively [[non-destructive]] (but not always). ##( ③ )##",
    "why": "③ 앞: 과거 농업 = 다양한 작물, 덜 파괴적",
-   "say": "지문을 보세요. Earlier agricultural systems, 과거의 농업은 기술, 믿음, 전통과 함께 발전했다. 사람들은 안정적인 식량을 얻으려고 여러 곳에 다양한 작물을 심었다. 이런 방식은 인구가 적을 때만 유지되었고, 비교적 파괴적이지 않았다. 3번 앞까지는 과거 농업 이야기예요."
+   "say": "지문을 보세요. 과거의 농업은 기술, 믿음, 전통과 함께 발전했다. 사람들은 안정적인 식량을 얻으려고 여러 곳에 다양한 작물을 심었다. 이런 방식은 인구가 적을 때만 유지되었고, 비교적 파괴적이지 않았다. 3번 앞까지는 과거 농업 이야기예요."
   },
   {
    "kind": "panel",
    "label": "지문 · ③ 뒤",
    "text": "##( ③ )## {{This}} has led to [[increased pressure on agricultural land]] for exchange commodities and export goods. ( ④ ) More land is being diverted ... to “cash crops” for export ...",
    "why": "{{This}} = 세계 경제 편입 → 압박 증가(결과) → ③번!",
-   "say": "3번 뒤를 보세요. This has led to, 이것은 교환 상품과 수출품을 위한 농지에 대한 압박이 커지는 결과로 이어졌다. 그런데 과거의 덜 파괴적인 농업이 압박을 키웠다는 건 말이 안 되죠. This는 세계 경제에 편입된 변화를 가리켜요. 그 뒤로 환금 작물, 수출용 농업 이야기가 계속돼요. 그래서 정답은 3번이에요."
+   "say": "3번 뒤를 보세요. <<This has led to increased pressure on agricultural land for exchange commodities and export goods.>> 이것은 교환 상품과 수출품을 위한 농지에 대한 압박이 커지는 결과로 이어졌다. 그런데 과거의 덜 파괴적인 농업이 압박을 키웠다는 건 말이 안 되죠. 「이것」은 세계 경제에 편입된 변화를 가리켜요. 그 뒤로 환금 작물, 수출용 농업 이야기가 계속돼요. 그래서 정답은 3번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "~에 편입되다. incorporate 포함시키다. 고1 필수 어휘."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, Earlier와 More recently의 시간 대조. 과거에서 최근으로 바뀌는 전환점을 찾으세요. 둘째, This has led to는 인과 관계예요. This가 가리키는 원인이 바로 앞에 있어야 해요. 셋째, be incorporated into는 편입되다라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「과거의」와 「더 최근에는」의 시간 대조. 과거에서 최근으로 바뀌는 전환점을 찾으세요. 둘째, 「이것은 ~로 이어졌다」는 인과 관계예요. 「이것」이 가리키는 원인이 바로 앞에 있어야 해요. 셋째, 편입되다라는 표현을 알아 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 3번 앞은 과거의 농업, 3번 뒤는 This로 시작하는 최근의 결과. 최근의 변화를 꺼내는 More recently 문장이 3번에 들어가요. 정답은 3번이에요. 수고했어요!"
+   "say": "정리할게요. 3번 앞은 과거의 농업, 3번 뒤는 「이것」으로 시작하는 최근의 결과. 최근의 변화를 꺼내는 「더 최근에는」 문장이 3번에 들어가요. 정답은 3번이에요. 수고했어요."
   }
  ]
 }

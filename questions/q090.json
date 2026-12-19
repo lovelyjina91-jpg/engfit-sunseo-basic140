@@ -35,21 +35,21 @@
    "label": "주어진 문장",
    "text": "[[Before a trip, research]] how [[the native inhabitants]] dress, work, and eat.",
    "why": "구체적인 준비 방법 / [[the native inhabitants]] = 원주민 첫 등장 → 뒤에서 they로",
-   "say": "주어진 문장은 여행 전에, 그곳 원주민들이 어떻게 옷을 입고, 일하고, 먹는지 조사하라. 이건 아주 구체적인 준비 방법이에요. 그리고 the native inhabitants, 원주민들이라는 새로운 사람들이 처음 등장해요. 뒤에서 이 사람들을 they로 받을 수 있겠죠."
+   "say": "주어진 문장은 여행 전에, 그곳 원주민들이 어떻게 옷을 입고, 일하고, 먹는지 조사하라. 이건 아주 구체적인 준비 방법이에요. 그리고 원주민들이라는 새로운 사람들이 처음 등장해요. 뒤에서 이 사람들을 「그들」로 받을 수 있겠죠."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 앞",
    "text": "Today, the gap between the skills we once had and the skills we now have grows ever wider ... ( ③ ) {{Therefore}}, when you head off into the wilderness, [[it is important to fully prepare for the environment]]. ##( ④ )##",
    "why": "④ 앞: 환경에 대비하라 (일반) → 구체적인 방법이 필요",
-   "say": "지문을 보세요. 인류는 환경에 적응하는 능력 덕분에 살아남았다. 그런데 오늘날 현대 기술에 의존하면서 예전 기술과 지금 기술의 차이가 점점 커진다. Therefore, 그러므로 야생으로 떠날 때는 환경에 충분히 대비하는 것이 중요하다. 이건 일반적인 조언이에요. 어떻게 대비할지 구체적인 방법이 이어져야겠죠."
+   "say": "지문을 보세요. 인류는 환경에 적응하는 능력 덕분에 살아남았다. 그런데 오늘날 현대 기술에 의존하면서 예전 기술과 지금 기술의 차이가 점점 커진다. 「그러므로」 야생으로 떠날 때는 환경에 충분히 대비하는 것이 중요하다. 이건 일반적인 조언이에요. 어떻게 대비할지 구체적인 방법이 이어져야겠죠."
   },
   {
    "kind": "panel",
    "label": "지문 · ④ 뒤",
    "text": "##( ④ )## How {{they}} [[have adapted to their way of life]] will help you to understand the environment and allow you to select the best gear and learn the correct skills.",
    "why": "{{they}} = the native inhabitants → ④번!",
-   "say": "4번 뒤를 보세요. How they have adapted, 그들이 자기 생활 방식에 어떻게 적응했는지가 환경을 이해하고 알맞은 장비를 고르는 데 도움이 된다. 여기서 they는 누구일까요? 앞 문장에는 you밖에 없어요. they는 주어진 문장의 원주민들이에요. 그래서 정답은 4번이에요."
+   "say": "4번 뒤를 보세요. <<How they have adapted to their way of life will help you to understand the environment and allow you to select the best gear and learn the correct skills.>> 그들이 자기 생활 방식에 어떻게 적응했는지가 환경을 이해하고 알맞은 장비를 고르는 데 도움이 된다. 여기서 「그들」은 누구일까요? 앞 문장에는 「당신」밖에 없어요. 「그들」은 주어진 문장의 원주민들이에요. 그래서 정답은 4번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "현대인은 생존 기술이 부족하다 → 그러므로 철저히 준비해야 한다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 대명사 they가 가리킬 원주민은 주어진 문장에만 있어요. 둘째, 일반에서 구체로. 대비하라는 일반적인 말 뒤에 원주민을 조사하라는 구체적인 방법이 와요. 셋째, Therefore는 그러므로, 인과의 연결어예요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 대명사 「그들」이 가리킬 원주민은 주어진 문장에만 있어요. 둘째, 일반에서 구체로. 대비하라는 일반적인 말 뒤에 원주민을 조사하라는 구체적인 방법이 와요. 셋째, 「그러므로」는 인과의 연결어예요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 4번 앞은 환경에 대비하라는 일반적인 조언, 4번 뒤는 they가 적응한 방식. 원주민을 조사하라는 구체적인 방법이 4번에 들어가요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 4번 앞은 환경에 대비하라는 일반적인 조언, 4번 뒤는 「그들」이 적응한 방식. 원주민을 조사하라는 구체적인 방법이 4번에 들어가요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }

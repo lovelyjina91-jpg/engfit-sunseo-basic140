@@ -35,7 +35,7 @@
    "label": "주어진 문장",
    "text": "{{It is the reason}} that [[individuals with certain forms of blindness]] do not entirely lose their circadian rhythm.",
    "why": "{{It}} = 앞 문장(원인) / [[blindness]] → 시각 장애인이 처음 등장",
-   "say": "주어진 문장은 그것이 바로 특정한 형태의 시각 장애가 있는 사람들이 24시간 주기 리듬을 완전히 잃지 않는 이유다. 단서는 두 개. 첫째, It is the reason, 그것이 이유다. It은 앞 문장 내용을 받으니까 앞에 원인이 있어야 해요. 둘째, individuals with blindness, 시각 장애가 있는 사람들이 처음 등장해요."
+   "say": "주어진 문장은 그것이 바로 특정한 형태의 시각 장애가 있는 사람들이 24시간 주기 리듬을 완전히 잃지 않는 이유다. 단서는 두 개. 첫째, 「그것이 이유다」. 「그것」은 앞 문장 내용을 받으니까 앞에 원인이 있어야 해요. 둘째, 시각 장애가 있는 사람들이 처음 등장해요."
   },
   {
    "kind": "panel",
@@ -49,7 +49,7 @@
    "label": "지문 · ③ 뒤",
    "text": "##( ③ )## Despite not receiving light cues due to {{their}} [[blindness]], other phenomena act as their resetting triggers.",
    "why": "{{their}} blindness = 시각 장애인의 → 주어진 문장이 앞에 → ③번!",
-   "say": "3번 뒤를 보세요. Despite not receiving light cues due to their blindness, 그들의 시각 장애 때문에 빛 신호를 받지 못함에도, 다른 현상들이 재설정 계기가 된다. their blindness, 그들의 시각 장애라고 했는데 앞에는 시각 장애인이 나온 적이 없어요. 주어진 문장이 먼저 그 사람들을 소개해야 해요. 그래서 정답은 3번이에요."
+   "say": "3번 뒤를 보세요. <<Despite not receiving light cues due to their blindness, other phenomena act as their resetting triggers.>> 그들의 시각 장애 때문에 빛 신호를 받지 못함에도, 다른 현상들이 재설정 계기가 된다. 「그들의 시각 장애」라고 했는데 앞에는 시각 장애인이 나온 적이 없어요. 주어진 문장이 먼저 그 사람들을 소개해야 해요. 그래서 정답은 3번이에요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "~에도 불구하고. Despite not receiving = 받지 못함에도. 뒤에 절은 못 온다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, It is the reason은 그것이 바로 이유다. 앞에 원인이 와야 해요. 둘째, 대명사 their가 가리킬 사람이 앞에 나왔는지 확인하세요. 셋째, Despite 뒤에는 명사나 동명사가 와요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「그것이 바로 이유다」. 앞에 원인이 와야 해요. 둘째, 대명사 「그들의」가 가리킬 사람이 앞에 나왔는지 확인하세요. 셋째, 「~에도 불구하고」 뒤에는 명사나 동명사가 와요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 3번 앞은 빛 말고 다른 신호도 시계를 맞출 수 있다는 원인, 3번 뒤는 their blindness. 원인과 시각 장애인을 이어 주는 문장이 3번에 들어가요. 정답은 3번이에요. 수고했어요!"
+   "say": "정리할게요. 3번 앞은 빛 말고 다른 신호도 시계를 맞출 수 있다는 원인, 3번 뒤는 「그들의 시각 장애」. 원인과 시각 장애인을 이어 주는 문장이 3번에 들어가요. 정답은 3번이에요. 수고했어요."
   }
  ]
 }

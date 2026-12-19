@@ -34,21 +34,21 @@
    "label": "지문 · 주제",
    "text": "The fast-paced evolution of Information and Communication Technologies (ICTs) has radically transformed the dynamics and business models of the tourism and hospitality industry. ① {{This}} [[leads to new levels/forms of competitiveness]] among service providers and [[transforms the customer experience through new services]].",
    "why": "주제: 정보통신기술이 관광업을 바꿔 [[새로운 경쟁]]과 [[새로운 고객 경험]]을 만든다",
-   "say": "정보통신기술의 빠른 발전이 관광업과 서비스업의 사업 방식을 크게 바꿨어요. 1번 This, 이것은 서비스 회사들 사이에 새로운 경쟁을 만들고, transforms the customer experience, 새로운 서비스로 고객 경험을 바꿔요. 기술이 관광업에 가져온 변화, 이게 주제예요."
+   "say": "정보통신기술의 빠른 발전이 관광업과 서비스업의 사업 방식을 크게 바꿨어요. 1번 「이것은」 서비스 회사들 사이에 새로운 경쟁을 만들고, 새로운 서비스로 고객 경험을 바꿔요. 기술이 관광업에 가져온 변화, 이게 주제예요."
   },
   {
    "kind": "panel",
    "label": "흐름 확인",
    "text": "② Creating unique experiences and providing convenient services to customers [[leads to satisfaction and, eventually, customer loyalty]] ... ③ {{In particular}}, the most recent technological boost received by the tourism sector is represented by [[mobile applications]]. ... ⑤ {{Indeed}}, empowering tourists with [[mobile access to services]] ... generates strong interest and considerable profits.",
    "why": "② 고객 만족과 충성도 · ③ In particular 모바일 앱 · ⑤ Indeed 모바일 서비스가 큰 수익",
-   "say": "2번, 독특한 경험과 편리한 서비스는 고객 만족과 충성도로 이어져요. 3번 In particular, 특히 관광업이 받은 가장 최근의 기술적 도약은 모바일 앱이에요. 5번 Indeed, 실제로 호텔 예약, 항공권, 관광지 추천을 모바일로 제공하면 큰 관심과 수익이 생겨요. 3번과 5번이 모바일 이야기로 이어지죠."
+   "say": "2번, 독특한 경험과 편리한 서비스는 고객 만족과 충성도로 이어져요. 3번 「특히」 관광업이 받은 가장 최근의 기술적 도약은 모바일 앱이에요. 5번 「실제로」 호텔 예약, 항공권, 관광지 추천을 모바일로 제공하면 큰 관심과 수익이 생겨요. 3번과 5번이 모바일 이야기로 이어지죠."
   },
   {
    "kind": "panel",
    "label": "정답 문장",
    "text": "##④ Increasing competitiveness among service providers [[does not necessarily mean promoting quality of customer services]].##",
    "why": "‘경쟁이 늘어도 질이 좋아지는 건 아니다’ → 기술이 가져온 긍정적 변화 흐름과 무관. ③과 ⑤의 모바일 이야기를 끊는다",
-   "say": "그런데 4번은 서비스 회사 사이 경쟁이 늘어난다고 해서 고객 서비스의 질이 꼭 좋아지는 건 아니라는 내용이에요. competitiveness라는 단어는 1번에 나왔지만, 기술이 고객 경험을 좋게 바꾼다는 흐름과 맞지 않아요. 게다가 3번 모바일 앱과 5번 모바일 서비스 사이를 끊어 버리죠."
+   "say": "그런데 4번은 서비스 회사 사이 경쟁이 늘어난다고 해서 고객 서비스의 질이 꼭 좋아지는 건 아니라는 내용이에요. 경쟁이라는 낱말은 1번에 나왔지만, 기술이 고객 경험을 좋게 바꾼다는 흐름과 맞지 않아요. 게다가 3번 모바일 앱과 5번 모바일 서비스 사이를 끊어 버리죠."
   },
   {
    "kind": "notes",
@@ -66,11 +66,11 @@
      "d": "반드시 ~인 것은 아니다. ④ does not necessarily mean ~."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, In particular는 특히라는 뜻으로 일반에서 구체로 좁혀요. 둘째, Indeed는 앞 내용을 이어받아 강하게 뒷받침해요. 셋째, not necessarily는 반드시 그런 것은 아니라는 부분 부정이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「특히」는 일반에서 구체로 좁혀요. 둘째, 「실제로」는 앞 내용을 이어받아 강하게 뒷받침해요. 셋째, 「반드시 그런 것은 아니다」라는 부분 부정을 알아 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 3번 모바일 앱, 5번 모바일 서비스로 이어지는 흐름에 4번 경쟁과 서비스 질 이야기가 끼어들었어요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 3번 모바일 앱, 5번 모바일 서비스로 이어지는 흐름에 4번 경쟁과 서비스 질 이야기가 끼어들었어요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }

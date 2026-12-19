@@ -35,21 +35,21 @@
    "label": "주어진 문장",
    "text": "The sales director kept an air horn outside his office and would come out and [[blow the horn]] every time a salesperson settled a deal.",
    "why": "[[blow the horn]] → 경적을 부는 '구체적인 방법' / 그러면 '소리'가 나겠죠?",
-   "say": "주어진 문장을 보세요. 영업부장은 사무실 밖에 경적을 두고, 직원이 거래를 성사할 때마다 나와서 경적을 불었다. 핵심은 blow the horn, 경적을 불다예요. 이건 성공을 축하하는 구체적인 방법이에요. 그러니까 앞에는 방법이 있다는 말이, 뒤에는 경적 소리 이야기가 와야 해요."
+   "say": "주어진 문장을 보세요. 영업부장은 사무실 밖에 경적을 두고, 직원이 거래를 성사할 때마다 나와서 경적을 불었다. 핵심은 경적을 불다예요. 이건 성공을 축하하는 구체적인 방법이에요. 그러니까 앞에는 방법이 있다는 말이, 뒤에는 경적 소리 이야기가 와야 해요."
   },
   {
    "kind": "panel",
    "label": "지문 · ② 앞",
    "text": "Rewarding business success doesn't always have to be done in a material way. ( ① ) A software company I once worked for had [[a great way of recognizing sales success]]. ##( ② )##",
    "why": "② 앞: '멋진 방법이 있었다' — 무슨 방법인지는 아직 안 나옴",
-   "say": "지문 앞부분이에요. 성공에 대한 보상이 꼭 물질적일 필요는 없다. 내가 일했던 소프트웨어 회사에는 판매 성공을 인정해 주는 멋진 방법이 있었다. a great way, 멋진 방법이라고만 하고 그게 뭔지는 안 나왔어요. 바로 여기서 경적 이야기가 나와야 해요."
+   "say": "지문 앞부분이에요. 성공에 대한 보상이 꼭 물질적일 필요는 없다. 내가 일했던 소프트웨어 회사에는 판매 성공을 인정해 주는 멋진 방법이 있었다. 멋진 방법이라고만 하고 그게 뭔지는 안 나왔어요. 바로 여기서 경적 이야기가 나와야 해요."
   },
   {
    "kind": "panel",
    "label": "지문 · ② 뒤",
    "text": "##( ② )## {{The noise}}, of course, interrupted anything and everything happening in the office because it was unbelievably loud. ( ③ ) However, it had an amazingly positive impact on everyone.",
    "why": "{{The noise}} = 경적 소리! 경적이 먼저 나와야 '그 소리'라고 할 수 있어요",
-   "say": "이제 2번 뒤를 보세요. The noise, 그 소리는 너무 시끄러워서 사무실의 모든 일을 방해했다. 그런데 무슨 소리죠? 앞에 경적을 불었다는 말이 없으면 갑자기 소리가 튀어나와요. 그래서 경적 문장은 2번에 들어가야 해요."
+   "say": "이제 2번 뒤를 보세요. <<The noise, of course, interrupted anything and everything happening in the office because it was unbelievably loud.>> 그 소리는 너무 시끄러워서 사무실의 모든 일을 방해했다. 그런데 무슨 소리죠? 앞에 경적을 불었다는 말이 없으면 갑자기 소리가 튀어나와요. 그래서 경적 문장은 2번에 들어가야 해요."
   },
   {
    "kind": "notes",
@@ -67,11 +67,11 @@
      "d": "in a material way: 돈·물건 같은 물질적인 방식으로. 보상이 꼭 물질일 필요는 없다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, the 더하기 명사는 앞에 나온 것을 다시 가리켜요. The noise는 경적 다음에 와야 해요. 둘째, 일반에서 구체로. 멋진 방법이 있다는 말 다음에 구체적인 방법이 나와요. 셋째, material은 물질적인이라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 관사 더 더하기 명사는 앞에 나온 것을 다시 가리켜요. 「그 소리」는 경적 다음에 와야 해요. 둘째, 일반에서 구체로. 멋진 방법이 있다는 말 다음에 구체적인 방법이 나와요. 셋째, 물질적인이라는 낱말을 알아 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 2번 앞에서 멋진 방법이 있다고 하고, 주어진 문장이 그 방법인 경적을 소개해요. 그러면 2번 뒤 The noise가 자연스럽게 이어져요. 정답은 2번이에요. 수고했어요!"
+   "say": "정리할게요. 2번 앞에서 멋진 방법이 있다고 하고, 주어진 문장이 그 방법인 경적을 소개해요. 그러면 2번 뒤 「그 소리」가 자연스럽게 이어져요. 정답은 2번이에요. 수고했어요."
   }
  ]
 }

@@ -34,14 +34,14 @@
    "label": "지문 · 주제",
    "text": "Health and the spread of disease are very closely linked to how we live and how our cities operate. The good news is that [[cities are incredibly resilient]]. Many cities have experienced epidemics in the past and have [[not only survived, but advanced]].",
    "why": "주제: 도시는 [[회복력]]이 있다 — 전염병 뒤에도 발전했다",
-   "say": "건강과 질병의 확산은 우리가 사는 방식, 도시가 돌아가는 방식과 밀접해요. 좋은 소식은 cities are incredibly resilient, 도시는 놀라울 만큼 회복력이 있다는 거예요. 많은 도시가 전염병을 겪고도 살아남았을 뿐 아니라 발전했어요. 이게 주제예요."
+   "say": "건강과 질병의 확산은 우리가 사는 방식, 도시가 돌아가는 방식과 밀접해요. 좋은 소식은 도시는 놀라울 만큼 회복력이 있다는 거예요. 많은 도시가 전염병을 겪고도 살아남았을 뿐 아니라 발전했어요. 이게 주제예요."
   },
   {
    "kind": "panel",
    "label": "흐름 확인",
    "text": "① The nineteenth and early-twentieth centuries saw destructive outbreaks of cholera ... ② Doctors ... saw [[the connection]] between poor living conditions, overcrowding, sanitation, and disease. ③ A recognition of {{this connection}} led to [[the replanning and rebuilding of cities]] ... ⑤ ... London’s pioneering sewer system ... was built ...",
    "why": "① 전염병 → ② 연관성 발견 → ③ this connection으로 도시 재건 → ⑤ 런던 하수 시설",
-   "say": "1번, 19세기와 20세기 초 유럽 도시에 콜레라 같은 전염병이 크게 번졌어요. 2번, 의사들이 열악한 환경, 과밀, 위생과 질병의 연관성을 알아냈죠. 3번 this connection, 이 연관성을 깨닫고 도시를 다시 계획하고 지었어요. 5번, 런던의 하수 처리 시스템도 그렇게 만들어졌어요. 도시가 발전한 이야기예요."
+   "say": "1번, 19세기와 20세기 초 유럽 도시에 콜레라 같은 전염병이 크게 번졌어요. 2번, 의사들이 열악한 환경, 과밀, 위생과 질병의 연관성을 알아냈죠. 3번 「이 연관성」을 깨닫고 도시를 다시 계획하고 지었어요. 5번, 런던의 하수 처리 시스템도 그렇게 만들어졌어요. 도시가 발전한 이야기예요."
   },
   {
    "kind": "panel",
@@ -66,11 +66,11 @@
      "d": "have not only survived, but advanced = 살아남았을 뿐 아니라 발전했다."
     }
    ],
-   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, this connection처럼 this 더하기 명사는 앞의 말을 가리켜요. 둘째, 주제와 반대 방향의 문장도 무관한 문장이에요. 셋째, not only A but B는 A뿐 아니라 B도라는 뜻이에요. 화면을 멈추고 노트에 적어 보세요."
+   "say": "필기할 시간이에요. 고등 필수 개념 세 가지. 첫째, 「이 연관성」처럼 「이」 더하기 명사는 앞의 말을 가리켜요. 둘째, 주제와 반대 방향의 문장도 무관한 문장이에요. 셋째, 「무엇뿐 아니라 무엇도」라는 구문을 익혀 두세요. 화면을 멈추고 책 구석에 볼펜으로 적어 보세요."
   },
   {
    "kind": "wrap",
-   "say": "정리할게요. 도시가 전염병을 이기고 발전했다는 글에서, 4번만 도시가 쇠퇴했다고 했어요. 정답은 4번이에요. 수고했어요!"
+   "say": "정리할게요. 도시가 전염병을 이기고 발전했다는 글에서, 4번만 도시가 쇠퇴했다고 했어요. 정답은 4번이에요. 수고했어요."
   }
  ]
 }
