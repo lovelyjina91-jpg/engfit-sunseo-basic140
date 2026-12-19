@@ -1,8 +1,299 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>순서는 과학이다 | 영핏</title>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>순서는 과학이다 Basic | 영핏</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<style>body{margin:0;font-family:'Pretendard',sans-serif;background:#F6F8EC;color:#1a1f2e;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;word-break:keep-all}
-.card{background:#fff;border:2px solid #1a1f2e;border-radius:14px;padding:28px 22px;max-width:420px;text-align:center}
-h1{font-size:1.25rem;margin:0 0 10px}p{margin:0;color:#5d6478;line-height:1.6}</style></head>
-<body><div class="card"><h1>순서는 과학이다</h1><p>설명을 새로 고치고 있어요.<br>조금만 기다려 주세요. 다 되면 다시 열려요.</p></div></body></html>
+<style>
+:root{--ink:#1a1f2e;--lime:#C8F03C;--lime-soft:#F3FBD9;--blue:#2B4BE0;--bg:#F6F8EC;--line:#dfe3d2;--muted:#5d6478;
+  --ok:#1f8a5b;--ok-soft:#e6f5ee;--bad:#d1453b;--bad-soft:#fdecea;--warn:#f4a100}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo',sans-serif;background:var(--bg);color:var(--ink);
+  min-height:100vh;display:flex;justify-content:center;padding-bottom:40px;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.wrap{width:100%;max-width:720px}
+button{font-family:inherit}
+.brand{display:flex;align-items:center;gap:10px;padding:14px 16px}
+.sq{width:40px;height:40px;background:var(--lime);border:2px solid var(--ink);font-weight:900;display:flex;align-items:center;justify-content:center}
+.brand b{font-size:1rem}.brand small{display:block;font:600 .64rem monospace;letter-spacing:.18em;color:var(--muted)}
+.brand .who{margin-left:auto;font-size:.82rem;color:var(--muted);font-weight:700}
+.card{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px 20px;margin:0 12px 14px;overflow:visible}
+h1{font-size:1.5rem;font-weight:900;line-height:1.3}
+.sub{color:var(--muted);font-size:.92rem;margin-top:6px;line-height:1.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 18px}
+.chip{font-size:.8rem;font-weight:700;background:var(--lime-soft);border:1px solid #cfe38a;border-radius:99px;padding:5px 11px}
+label.f{display:block;font-weight:800;font-size:.85rem;margin-bottom:6px}
+input[type=text]{width:100%;padding:14px;font-size:1.05rem;font-family:inherit;border:2px solid var(--line);border-radius:10px}
+input[type=text]:focus{border-color:var(--ink);outline:none}
+.btn{display:block;width:100%;margin-top:12px;padding:15px;font-size:1.05rem;font-weight:800;border:2px solid var(--ink);border-radius:10px;
+  background:var(--ink);color:#fff;cursor:pointer}
+.btn:disabled{background:#c9ccd4;border-color:#c9ccd4;cursor:default}
+.btn.lime{background:var(--lime);color:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.row{display:flex;gap:8px}.row .btn{margin-top:12px}
+.resume{background:#FFF7DD;border:2px solid #f2d37a;border-radius:12px;padding:14px;margin-bottom:16px;font-size:.93rem;line-height:1.5}
+.resume .row .btn{padding:11px;font-size:.95rem}
+.how{margin-top:16px;font-size:.88rem;line-height:1.7;color:#333;background:var(--lime-soft);border-radius:10px;padding:12px 14px}
+
+/* 문제 */
+.qtop{display:flex;align-items:center;gap:10px;margin:0 -8px 0;padding:8px;position:sticky;top:0;background:#fff;z-index:5}
+.qno{background:var(--ink);color:var(--lime);font-weight:900;border-radius:99px;padding:6px 12px;font-size:.9rem}
+.src{font-size:.8rem;color:var(--muted);font-weight:700}
+.timer{margin-left:auto;font:800 1.5rem/1 'Pretendard';font-variant-numeric:tabular-nums;padding:8px 12px;border-radius:10px;background:var(--lime);border:2px solid var(--ink)}
+.timer.low{background:#FFD6D2;color:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.tbar{height:6px;background:#e9ecdf;border-radius:9px;overflow:hidden;margin:4px 0 14px;position:sticky;top:62px;z-index:5}.tbar i{display:block;height:100%;background:var(--ink);transition:width 1s linear}
+.prog{font-size:.78rem;color:var(--muted);font-weight:700;margin-bottom:6px}
+.inst{font-weight:800;font-size:1rem;margin-bottom:10px;line-height:1.45}
+.given{border:2px solid var(--blue);border-radius:8px;padding:12px 14px;font-family:'Times New Roman',serif;font-size:1.08rem;line-height:1.6;margin-bottom:10px;background:#F6F8FF}
+.para{border:1.5px solid #c9cdd8;border-radius:8px;padding:10px 14px;font-family:'Times New Roman',serif;font-size:1.05rem;line-height:1.6;margin-bottom:8px}
+.para b.lab{font-family:'Pretendard';color:var(--blue)}
+.note{font-size:.85rem;color:var(--muted);text-align:right;margin:4px 0 6px}
+.choices{display:grid;gap:8px;margin-top:12px}
+.ch{text-align:left;padding:13px 14px;font-size:1.02rem;font-weight:700;background:#fff;border:2px solid var(--line);border-radius:10px;cursor:pointer}
+.ch.on{border-color:var(--ink);background:var(--lime)}
+.ch.right{border-color:var(--ok);background:var(--ok-soft)}.ch.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.skip{background:none;border:none;color:var(--muted);font-weight:800;text-decoration:underline;margin:14px auto 0;display:block;font-size:.95rem;cursor:pointer;padding:6px}
+
+/* 해설 */
+.verdict{font-size:1.25rem;font-weight:900;padding:12px 14px;border-radius:10px;margin-bottom:12px}
+.verdict.ok{background:var(--ok-soft);color:var(--ok)}.verdict.no{background:var(--bad-soft);color:var(--bad)}.verdict.sk{background:#eef0f4;color:#444}
+.verdict small{display:block;font-size:.9rem;font-weight:700;margin-top:4px;color:var(--ink)}
+video{width:100%;border-radius:10px;border:2px solid var(--ink);background:#000;display:block}
+.vhint{font-size:.82rem;color:var(--muted);margin:6px 2px 14px}
+.notes h3,.chain h3{font-size:1rem;font-weight:900;margin:4px 0 8px}
+.np{border:2px solid var(--ink);border-left:10px solid var(--lime);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.np b{display:block;font-size:1rem;margin-bottom:3px}.np span{font-size:.92rem;color:#333;line-height:1.5}
+.chain{margin-top:14px}.chain li{list-style:none;padding:8px 10px;border-radius:8px;background:#F6F8FF;margin-bottom:6px;font-size:.93rem;line-height:1.5}
+.chain li b{color:var(--blue)}
+.writeme{margin-top:14px;border:2px dashed #b7bcc8;border-radius:10px;padding:12px;font-size:.9rem;color:var(--muted);line-height:1.6}
+
+/* 결과 */
+.score{font-size:3rem;font-weight:900;text-align:center;margin:8px 0}
+.score small{font-size:1.1rem;color:var(--muted)}
+.rlist{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:14px 0}
+.rlist span{text-align:center;padding:8px 0;border-radius:8px;font-weight:800;font-size:.85rem}
+.rlist .o{background:var(--ok-soft);color:var(--ok)}.rlist .x{background:var(--bad-soft);color:var(--bad)}.rlist .s{background:#eef0f4;color:#666}
+#submit-status{text-align:center;font-weight:700;font-size:.92rem;margin:10px 0}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><div class="sq">Sq</div><div><b>순서는 과학이다</b><small>SEQUENCE LAB · BASIC 140</small></div><span class="who" id="who"></span></div>
+
+  <!-- 시작 -->
+  <section class="card" id="start">
+    <h1 id="title"></h1>
+    <p class="sub" id="subtitle"></p>
+    <div class="chips"><span class="chip" id="cnt"></span><span class="chip">⏱ 문제당 5분</span><span class="chip">🎬 문제마다 설명 영상</span></div>
+    <div class="resume hide" id="resume">
+      <p id="resume-msg"></p>
+      <div class="row"><button class="btn" id="resume-btn">이어서 풀기</button><button class="btn ghost" id="restart-btn">처음부터</button></div>
+    </div>
+    <label class="f" for="name">이름</label>
+    <input type="text" id="name" placeholder="이름을 입력하세요" autocomplete="off">
+    <button class="btn lime" id="start-btn" disabled>시작하기</button>
+    <div class="how">
+      ① 문제가 나오면 <b>5분 타이머</b>가 바로 시작돼요.<br>
+      ② 답을 고르고 <b>[정답 확인]</b>. 모르겠으면 <b>[넘어가기]</b>.<br>
+      ③ 바로 <b>설명 영상</b>이 나와요. 노트를 펴고 <b>필기 노트</b>를 적어요.
+    </div>
+  </section>
+
+  <!-- 문제 -->
+  <section class="card hide" id="quiz">
+    <div class="prog" id="prog"></div>
+    <div class="qtop"><span class="qno" id="qno"></span><span class="src" id="qsrc"></span><span class="timer" id="timer">5:00</span></div>
+    <div class="tbar"><i id="tbar" style="width:100%"></i></div>
+    <div class="inst" id="inst"></div>
+    <div id="body"></div>
+    <div class="choices" id="choices"></div>
+    <button class="btn" id="check-btn" disabled>정답 확인</button>
+    <button class="skip" id="skip-btn">넘어가기 →</button>
+  </section>
+
+  <!-- 해설 -->
+  <section class="card hide" id="exp">
+    <div class="verdict" id="verdict"></div>
+    <video id="video" controls playsinline preload="metadata"></video>
+    <p class="vhint">✏️ 영상에서 「필기 시간」이 나오면 ⏸ 멈추고 노트에 적어요. 영상이 안 나오면 아래 노트로 공부해요.</p>
+    <div class="notes"><h3>📝 필기 노트 · 고등 필수 개념</h3><div id="notes"></div></div>
+    <div class="chain"><h3>🔗 정답 근거</h3><ul id="chain"></ul></div>
+    <div class="writeme">✍️ 노트에 이렇게 적어요: <b>문항 번호 · 정답 · 근거 단어(연결어/지시어/대명사)</b> · 필기 노트 1줄씩</div>
+    <button class="btn lime" id="next-btn">다음 문제 →</button>
+  </section>
+
+  <!-- 결과 -->
+  <section class="card hide" id="result">
+    <h1>수고했어요! 🎉</h1>
+    <div class="score" id="score"></div>
+    <div class="rlist" id="rlist"></div>
+    <p class="sub" style="text-align:center">초록 = 정답 · 빨강 = 오답 · 회색 = 넘어감</p>
+    <div id="submit-status"></div>
+    <button class="btn ghost" id="kakao-btn">카톡으로 보낼 결과 복사</button>
+    <button class="btn" id="review-btn">틀린 문제 영상 다시 보기</button>
+  </section>
+</div>
+
+<script>
+/* ══════ 결과 자동 전송 (영핏 공통 · submit-code.js 그대로) ══════ */
+var ENGFIT_SUBMIT_URL = "https://script.google.com/macros/s/AKfycbz5IC3cEtaBGW10qZhrjwtjdtGugmcmYb4ZTHS4k-1LOqTRYzW-LfoAPyFB_ShjAqNp/exec";
+async function engfitSubmit(r) {
+  var body = JSON.stringify(r);
+  try {
+    var res = await fetch(ENGFIT_SUBMIT_URL, { method: "POST", body: body });
+    var j = await res.json();
+    return j.ok === true;
+  } catch (e) {
+    try {
+      await fetch(ENGFIT_SUBMIT_URL, { method: "POST", mode: "no-cors", body: body });
+      return true;
+    } catch (e2) {
+      return false;
+    }
+  }
+}
+var _engfitSent = false;
+async function engfitSubmitWithStatus(r) {
+  if (_engfitSent) return;
+  _engfitSent = true;
+  var el = document.getElementById("submit-status");
+  if (el) { el.textContent = "결과 전송 중..."; el.style.color = "#888"; }
+  var ok = await engfitSubmit(r);
+  if (el) {
+    if (ok) {
+      el.textContent = "✓ 결과가 지나티처에게 자동 전송되었어요";
+      el.style.color = "#2e7d6e";
+    } else {
+      el.textContent = "전송이 안 됐어요 — 아래 [카톡 복사] 버튼으로 보내주세요!";
+      el.style.color = "#c0392b";
+    }
+  }
+  return ok;
+}
+</script>
+<script>
+/* ══════ 세트 데이터 불러오기 (?s=01) ══════ */
+var setNo = (new URLSearchParams(location.search).get("s") || "01").replace(/[^0-9a-z]/gi, "");
+document.write('<script src="data/s' + setNo + '.js?v=1"><\/script>');
+</script>
+<script>
+var Q = SET.questions;
+var LIMIT = 300;                       // 문제당 5분
+var CIRC = ["①","②","③","④","⑤"];
+var SAVE_KEY = "engfit-progress:" + SET.id, SAVE_DAYS = 3;
+var stu = "", cur = 0, phase = "q", picks = [], res = [], left = [], timerId = null;
+var elapsedBefore = 0, segStart = 0, reviewMode = false;
+
+function $(id){ return document.getElementById(id); }
+function show(id){ ["start","quiz","exp","result"].forEach(function(s){ $(s).classList.toggle("hide", s !== id); }); window.scrollTo(0,0); }
+function LS(){ try{ localStorage.setItem("__t","1"); localStorage.removeItem("__t"); return localStorage; }catch(e){ return null; } }
+var store = LS();
+function elapsed(){ return elapsedBefore + (segStart ? Date.now() - segStart : 0); }
+function save(){ if(!store || !stu) return; try{ store.setItem(SAVE_KEY, JSON.stringify({name:stu,cur:cur,phase:phase,picks:picks,status:res,left:left,elapsed:elapsed(),at:Date.now()})); }catch(e){} }
+function load(){ if(!store) return null; try{ var s = JSON.parse(store.getItem(SAVE_KEY)); if(!s) return null;
+  if(Date.now() - s.at > SAVE_DAYS*864e5){ store.removeItem(SAVE_KEY); return null; } return s; }catch(e){ return null; } }
+function clearSave(){ if(store) try{ store.removeItem(SAVE_KEY); }catch(e){} }
+document.addEventListener("visibilitychange", function(){ if(document.visibilityState === "hidden") save(); });
+
+/* 시작 화면 */
+$("title").textContent = SET.title; $("subtitle").textContent = SET.subtitle || "";
+$("cnt").textContent = Q.length + "문제"; document.title = SET.title + " | 영핏";
+$("name").addEventListener("input", function(){ $("start-btn").disabled = !this.value.trim(); });
+$("name").addEventListener("keydown", function(e){ if(e.key === "Enter" && !$("start-btn").disabled) $("start-btn").click(); });
+var saved = load();
+if(saved){ var done = saved.status.filter(function(x){ return x; }).length;
+  $("resume").classList.remove("hide");
+  $("resume-msg").innerHTML = "<b>" + saved.name + "</b> 학생, " + Q.length + "문제 중 <b>" + (saved.cur+1) + "번째 문제</b>를 풀던 기록이 있어요."; }
+$("resume-btn").onclick = function(){ var s = saved; stu = s.name; cur = s.cur; phase = s.phase; picks = s.picks; res = s.status; left = s.left;
+  elapsedBefore = s.elapsed || 0; begin(); };
+$("restart-btn").onclick = function(){ clearSave(); saved = null; $("resume").classList.add("hide"); };
+$("start-btn").onclick = function(){ stu = $("name").value.trim(); clearSave();
+  picks = Q.map(function(){ return null; }); res = Q.map(function(){ return null; }); left = Q.map(function(){ return LIMIT; });
+  cur = 0; phase = "q"; elapsedBefore = 0; begin(); };
+function begin(){ $("who").textContent = stu; segStart = Date.now(); if(phase === "exp") showExp(); else showQ(); }
+
+/* 문제 화면 */
+function fmt(s){ return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); }
+function showQ(){
+  phase = "q"; var q = Q[cur];
+  $("prog").textContent = SET.title + " · " + (cur+1) + " / " + Q.length;
+  $("qno").textContent = "문항 " + String(q.no).padStart(3,"0"); $("qsrc").textContent = q.src;
+  $("inst").textContent = q.inst; $("body").innerHTML = q.body;
+  var box = $("choices"); box.innerHTML = "";
+  q.choices.forEach(function(c, i){
+    var b = document.createElement("button"); b.className = "ch" + (picks[cur] === i+1 ? " on" : "");
+    b.innerHTML = CIRC[i] + " " + c;
+    b.onclick = function(){ picks[cur] = i+1; Array.prototype.forEach.call(box.children, function(x){ x.classList.toggle("on", x === b); });
+      $("check-btn").disabled = false; save(); };
+    box.appendChild(b);
+  });
+  $("check-btn").disabled = !picks[cur];
+  show("quiz"); startTimer(); save();
+}
+function startTimer(){
+  stopTimer(); tick();
+  timerId = setInterval(function(){ left[cur] = Math.max(0, left[cur]-1); tick(); if(left[cur] <= 0){ stopTimer(); timeUp(); } }, 1000);
+}
+function stopTimer(){ if(timerId){ clearInterval(timerId); timerId = null; } }
+function tick(){ var s = left[cur]; $("timer").textContent = fmt(s); $("timer").classList.toggle("low", s <= 60);
+  $("tbar").style.width = (s/LIMIT*100) + "%"; }
+function timeUp(){ alert("⏰ 5분이 지났어요! 설명 영상을 볼게요."); finishQ(picks[cur] ? "pick" : "skip", true); }
+$("check-btn").onclick = function(){ finishQ("pick"); };
+$("skip-btn").onclick = function(){ if(confirm("이 문제를 넘어갈까요? 바로 설명 영상이 나와요.")) finishQ("skip"); };
+function finishQ(kind, timeout){
+  stopTimer(); var q = Q[cur];
+  if(kind === "skip"){ res[cur] = timeout ? "time" : "skip"; }
+  else res[cur] = picks[cur] === q.ans ? "ok" : "no";
+  showExp();
+}
+
+/* 해설 화면 */
+function showExp(){
+  phase = "exp"; var q = Q[cur], st = res[cur], v = $("verdict");
+  var ansTxt = "정답 " + CIRC[q.ans-1] + " " + q.choices[q.ans-1];
+  if(st === "ok"){ v.className = "verdict ok"; v.innerHTML = "⭕ 정답이에요!<small>" + ansTxt + "</small>"; }
+  else if(st === "no"){ v.className = "verdict no"; v.innerHTML = "❌ 아쉬워요<small>내 답 " + CIRC[picks[cur]-1] + " → " + ansTxt + "</small>"; }
+  else { v.className = "verdict sk"; v.innerHTML = (st === "time" ? "⏰ 시간 끝" : "⏭ 넘어감") + "<small>" + ansTxt + "</small>"; }
+  var vid = $("video"); vid.src = q.video + "?v=1219"; vid.load();
+  $("notes").innerHTML = (q.notes || []).map(function(p, i){ return '<div class="np"><b>' + (i+1) + ". " + p.t + "</b><span>" + p.d + "</span></div>"; }).join("");
+  $("chain").innerHTML = (q.chain || []).map(function(c){ return "<li>" + c + "</li>"; }).join("");
+  $("next-btn").textContent = reviewMode ? "결과로 돌아가기" : (cur === Q.length-1 ? "결과 보기 →" : "다음 문제 →");
+  show("exp"); if(!reviewMode) save();
+}
+$("next-btn").onclick = function(){
+  $("video").pause();
+  if(reviewMode){ reviewNext(); return; }
+  if(cur < Q.length-1){ cur++; showQ(); } else showResult();
+};
+
+/* 결과 */
+var detail = [];
+function showResult(){
+  phase = "result"; var score = 0, wrong = [];
+  detail = Q.map(function(q, i){ var ok = res[i] === "ok"; if(ok) score++; else wrong.push(q.no);
+    return { no: q.no, ok: ok, chosen: picks[i] && res[i] !== "skip" && res[i] !== "time" ? CIRC[picks[i]-1] : "넘어감", answer: CIRC[q.ans-1] }; });
+  $("score").innerHTML = score + " <small>/ " + Q.length + "</small>";
+  $("rlist").innerHTML = Q.map(function(q, i){ var c = res[i] === "ok" ? "o" : (res[i] === "no" ? "x" : "s"); return '<span class="' + c + '">' + q.no + "</span>"; }).join("");
+  show("result");
+  var dur = Math.round(elapsed()/1000); clearSave();
+  var payload = { quizId: SET.id, quizTitle: SET.title, student: stu, score: score, total: Q.length, wrong: wrong, durationSec: dur, detail: detail };
+  window._lastPayload = payload;
+  if(SET.preview){ $("submit-status").textContent = "시안 모드라 시트로 전송하지 않았어요 (SET.preview = true)"; $("submit-status").style.color = "#888"; }
+  else engfitSubmitWithStatus(payload);
+  var wr = Q.map(function(q,i){ return i; }).filter(function(i){ return res[i] !== "ok"; });
+  $("review-btn").classList.toggle("hide", wr.length === 0); window._review = wr;
+}
+$("kakao-btn").onclick = function(){
+  var p = window._lastPayload || {};
+  var msg = "[" + SET.title + " 결과]\n학생: " + stu + "\n점수: " + p.score + "/" + p.total + "\n틀리거나 넘긴 문제: " + ((p.wrong || []).join(", ") || "없음");
+  (navigator.clipboard ? navigator.clipboard.writeText(msg) : Promise.reject()).then(function(){ alert("복사했어요! 카톡에 붙여넣어 보내주세요."); })
+    .catch(function(){ prompt("아래 내용을 복사해서 보내주세요", msg); });
+};
+var rIdx = 0;
+$("review-btn").onclick = function(){ reviewMode = true; rIdx = 0; cur = window._review[0]; showExp(); };
+function reviewNext(){ rIdx++; if(rIdx < window._review.length){ cur = window._review[rIdx]; showExp(); } else { reviewMode = false; show("result"); } }
+</script>
+</body>
+</html>
